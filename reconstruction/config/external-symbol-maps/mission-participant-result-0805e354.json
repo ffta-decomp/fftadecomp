@@ -1,0 +1,81 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gMissionContext": {
+      "address": 33616968,
+      "kind": "data"
+    },
+    "ReadPanelOutcome": {
+      "address": 134614485,
+      "kind": "thumb"
+    },
+    "ReadPanelSelection": {
+      "address": 134614541,
+      "kind": "thumb"
+    },
+    "ReadPanelIndex": {
+      "address": 134614469,
+      "kind": "thumb"
+    },
+    "AssignMissionParticipant": {
+      "address": 134602289,
+      "kind": "thumb"
+    },
+    "PopulatePanel": {
+      "address": 134608193,
+      "kind": "thumb"
+    },
+    "SelectPanelRow": {
+      "address": 134608285,
+      "kind": "thumb"
+    },
+    "ClosePanel": {
+      "address": 134608089,
+      "kind": "thumb"
+    },
+    "ShowRootMessage": {
+      "address": 134615081,
+      "kind": "thumb"
+    },
+    "SetMessageAdvanceThreshold": {
+      "address": 134296497,
+      "kind": "thumb"
+    },
+    "ResetParticipantTiles": {
+      "address": 134616017,
+      "kind": "thumb"
+    },
+    "ResolveProgressChoiceCode": {
+      "address": 134599105,
+      "kind": "thumb"
+    },
+    "gGameContext": {
+      "address": 33562832,
+      "kind": "data"
+    },
+    "gKeys": {
+      "address": 50331648,
+      "kind": "data"
+    },
+    "CloseMessage": {
+      "address": 134296421,
+      "kind": "thumb"
+    },
+    "ShowMessage": {
+      "address": 134615289,
+      "kind": "thumb"
+    },
+    "SetSlotDisplay": {
+      "address": 134616141,
+      "kind": "thumb"
+    },
+    "SetParticipantSlot": {
+      "address": 134614565,
+      "kind": "thumb"
+    },
+    "ClearParticipantSlot": {
+      "address": 134602185,
+      "kind": "thumb"
+    }
+  }
+}

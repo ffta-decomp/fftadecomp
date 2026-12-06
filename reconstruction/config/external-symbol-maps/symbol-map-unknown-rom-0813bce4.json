@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gPresentSaveSlots": {
+      "address": 50334152,
+      "kind": "data"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gItemCodes": {
+      "address": 139579776,
+      "kind": "data"
+    },
+    "ReadUnitField": {
+      "address": 135036581,
+      "kind": "thumb"
+    },
+    "RemapClassification": {
+      "address": 135461097,
+      "kind": "thumb"
+    }
+  }
+}

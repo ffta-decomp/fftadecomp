@@ -1,0 +1,25 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ProjectRecord": {
+      "address": 134334853,
+      "kind": "thumb"
+    },
+    "SubmitRecord": {
+      "address": 134225717,
+      "kind": "thumb"
+    },
+    "SubmitAffineRecord": {
+      "address": 134224033,
+      "kind": "thumb"
+    },
+    "UpdateRecord": {
+      "address": 134912585,
+      "kind": "thumb"
+    },
+    "ContinueRecord": {
+      "address": 134913153,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "HasE9Bit6": {
+      "address": 135059949,
+      "kind": "thumb"
+    },
+    "HasE9Bit5": {
+      "address": 135059925,
+      "kind": "thumb"
+    }
+  }
+}

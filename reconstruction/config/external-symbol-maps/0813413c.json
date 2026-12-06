@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "JobChanceDefinitions": {
+      "address": 139598356,
+      "kind": "data"
+    },
+    "AbilityChanceDefinitions": {
+      "address": 139794556,
+      "kind": "data"
+    }
+  }
+}

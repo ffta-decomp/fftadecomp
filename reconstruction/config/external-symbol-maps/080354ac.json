@@ -1,0 +1,33 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gMenuPreviewRoot": {
+      "address": 50341904,
+      "kind": "data"
+    },
+    "gPreviewRecords": {
+      "address": 139619544,
+      "kind": "data"
+    },
+    "gPreviewUnitRecords": {
+      "address": 33554560,
+      "kind": "data"
+    },
+    "CreateMenuPreview": {
+      "address": 134289229,
+      "kind": "thumb"
+    },
+    "QueryPreviewValue": {
+      "address": 135038321,
+      "kind": "thumb"
+    },
+    "LoadPreviewPair": {
+      "address": 134295817,
+      "kind": "thumb"
+    },
+    "LoadPreviewRecord": {
+      "address": 134296081,
+      "kind": "thumb"
+    }
+  }
+}

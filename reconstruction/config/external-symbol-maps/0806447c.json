@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "RetailCall_08013364": {
+      "address": 134296421,
+      "kind": "thumb"
+    },
+    "gState": {
+      "address": 33616976,
+      "kind": "data"
+    }
+  }
+}

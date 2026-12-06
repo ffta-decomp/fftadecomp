@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "SaveSectorAction": {
+      "address": 33616764,
+      "kind": "data"
+    },
+    "WaitForVBlankEdges": {
+      "address": 134230985,
+      "kind": "thumb"
+    },
+    "_call_via_r1": {
+      "address": 135537225,
+      "kind": "thumb"
+    }
+  }
+}

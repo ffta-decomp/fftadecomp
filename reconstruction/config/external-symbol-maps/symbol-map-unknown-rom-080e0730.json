@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ArcTask": {
+      "address": 135135117,
+      "kind": "thumb"
+    },
+    "CreateTask": {
+      "address": 134241133,
+      "kind": "thumb"
+    }
+  }
+}

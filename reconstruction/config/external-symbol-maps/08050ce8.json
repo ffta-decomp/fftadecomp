@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "AllocateHandleMemory": {
+      "address": 134241025,
+      "kind": "thumb"
+    },
+    "ReleaseHandleAllocation": {
+      "address": 134241037,
+      "kind": "thumb"
+    },
+    "CoreDependency29_000028C8": {
+      "address": 134228169,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gChoiceEconomyState": {
+      "address": 33554432,
+      "kind": "data"
+    },
+    "gChoicePriceDefinitions": {
+      "address": 139579776,
+      "kind": "data"
+    },
+    "gChoicePriceRows": {
+      "address": 139626856,
+      "kind": "data"
+    },
+    "gItemChoiceController": {
+      "address": 33616936,
+      "kind": "data"
+    },
+    "PlayChoiceFeedbackSound": {
+      "address": 135533889,
+      "kind": "thumb"
+    }
+  }
+}

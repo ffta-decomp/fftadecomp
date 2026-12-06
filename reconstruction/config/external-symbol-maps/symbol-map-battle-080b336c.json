@@ -1,0 +1,53 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "QuantizeTransferAngle": {
+      "address": 134906929,
+      "kind": "thumb"
+    },
+    "GetTransferRegistry": {
+      "address": 134847537,
+      "kind": "thumb"
+    },
+    "GetTransferOwner": {
+      "address": 134355741,
+      "kind": "thumb"
+    },
+    "SelectTransferRange": {
+      "address": 134356113,
+      "kind": "thumb"
+    },
+    "GetTransferHandle": {
+      "address": 134355869,
+      "kind": "thumb"
+    },
+    "SetTransferHandleRange": {
+      "address": 134356101,
+      "kind": "thumb"
+    },
+    "GetDirectionalTransfer": {
+      "address": 134906861,
+      "kind": "thumb"
+    },
+    "AllocateTransferBuffer": {
+      "address": 134359105,
+      "kind": "thumb"
+    },
+    "ExtractTransferFrame": {
+      "address": 134239001,
+      "kind": "thumb"
+    },
+    "QueueActorTransfer": {
+      "address": 134220509,
+      "kind": "thumb"
+    },
+    "CollectTransferTargets": {
+      "address": 134847709,
+      "kind": "thumb"
+    },
+    "GetTargetHandleWord": {
+      "address": 134356449,
+      "kind": "thumb"
+    }
+  }
+}

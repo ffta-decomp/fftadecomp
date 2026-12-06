@@ -1,0 +1,45 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gGame": {
+      "address": 33554432,
+      "kind": "data"
+    },
+    "GetContentContext": {
+      "address": 134835581,
+      "kind": "thumb"
+    },
+    "FindUnit": {
+      "address": 135419257,
+      "kind": "thumb"
+    },
+    "FindRecord": {
+      "address": 134845793,
+      "kind": "thumb"
+    },
+    "CollectRecords": {
+      "address": 134847709,
+      "kind": "thumb"
+    },
+    "Check8240": {
+      "address": 135037505,
+      "kind": "thumb"
+    },
+    "Check8260": {
+      "address": 135037537,
+      "kind": "thumb"
+    },
+    "Check8298": {
+      "address": 135037593,
+      "kind": "thumb"
+    },
+    "ReadProperty": {
+      "address": 135036581,
+      "kind": "thumb"
+    },
+    "ResolveSceneUnit": {
+      "address": 135404725,
+      "kind": "thumb"
+    }
+  }
+}

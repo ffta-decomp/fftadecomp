@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gEquipmentCopyEntry_0836D4BC": {
+      "address": 137811132,
+      "kind": "data"
+    }
+  }
+}

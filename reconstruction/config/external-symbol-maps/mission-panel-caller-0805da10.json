@@ -1,0 +1,29 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gSelectionFrameAddress": {
+      "address": 33616968,
+      "kind": "data"
+    },
+    "gLiveSelection": {
+      "address": 33562832,
+      "kind": "data"
+    },
+    "gSelectionPanel": {
+      "address": 50333872,
+      "kind": "data"
+    },
+    "ReadSelectionKind": {
+      "address": 134614485,
+      "kind": "thumb"
+    },
+    "ReadSelectionIndex": {
+      "address": 134614469,
+      "kind": "thumb"
+    },
+    "UpdateSelectionPanel": {
+      "address": 134389321,
+      "kind": "thumb"
+    }
+  }
+}

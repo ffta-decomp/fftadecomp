@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "WindowChildCallback": {
+      "address": 135109877,
+      "kind": "thumb"
+    },
+    "CreateSceneTask": {
+      "address": 134241133,
+      "kind": "thumb"
+    }
+  }
+}

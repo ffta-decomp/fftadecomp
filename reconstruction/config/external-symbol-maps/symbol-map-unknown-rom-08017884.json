@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ResolveSceneKey": {
+      "address": 134314061,
+      "kind": "thumb"
+    },
+    "ApplySceneResolvedIndex": {
+      "address": 134313781,
+      "kind": "thumb"
+    }
+  }
+}

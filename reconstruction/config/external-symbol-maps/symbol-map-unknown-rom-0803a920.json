@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gTwoMatchRules": {
+      "address": 137960424,
+      "kind": "data"
+    },
+    "CountNeighborCategory": {
+      "address": 134457281,
+      "kind": "thumb"
+    }
+  }
+}

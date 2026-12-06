@@ -1,0 +1,21 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gDefinitionObjectList0": {
+      "address": 33591672,
+      "kind": "data"
+    },
+    "gDefinitionObjectList1": {
+      "address": 33591676,
+      "kind": "data"
+    },
+    "gDefinitionObjectList2": {
+      "address": 33591668,
+      "kind": "data"
+    },
+    "gDefinitionObjectList3": {
+      "address": 33591680,
+      "kind": "data"
+    }
+  }
+}

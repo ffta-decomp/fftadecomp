@@ -1,0 +1,21 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gUnitTaskContext": {
+      "address": 33616960,
+      "kind": "data"
+    },
+    "ReadTaskUnitField": {
+      "address": 135036581,
+      "kind": "thumb"
+    },
+    "TakeUnitTaskRingRecord": {
+      "address": 134396425,
+      "kind": "thumb"
+    },
+    "QueueDmaCopy32": {
+      "address": 134220509,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gBattleCoordinateTransition": {
+      "address": 33617088,
+      "kind": "data"
+    },
+    "AdvanceCoordinateTransition": {
+      "address": 134816657,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "SceneDisplayShadow": {
+      "address": 50334016,
+      "kind": "data"
+    },
+    "CurrentSceneState": {
+      "address": 50335360,
+      "kind": "data"
+    },
+    "CurrentSceneResourceContext": {
+      "address": 33616816,
+      "kind": "data"
+    },
+    "SceneResourceFormat": {
+      "address": 137811132,
+      "kind": "data"
+    },
+    "InitializeResourceBlock": {
+      "address": 135537233,
+      "kind": "thumb"
+    },
+    "QuerySceneResource": {
+      "address": 134239293,
+      "kind": "thumb"
+    },
+    "TransferSceneResource": {
+      "address": 135534697,
+      "kind": "thumb"
+    },
+    "InitializeSceneResourceObject": {
+      "address": 135527181,
+      "kind": "thumb"
+    }
+  }
+}

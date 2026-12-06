@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "CopyStepOffsets": {
+      "address": 135545853,
+      "kind": "thumb"
+    },
+    "ReadObjectCoordinates": {
+      "address": 134287425,
+      "kind": "thumb"
+    },
+    "WriteObjectCoordinates": {
+      "address": 134285269,
+      "kind": "thumb"
+    }
+  }
+}

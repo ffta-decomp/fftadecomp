@@ -1,0 +1,41 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gManagedSelection": {
+      "address": 33616952,
+      "kind": "data"
+    },
+    "CreateTaskNode": {
+      "address": 134240597,
+      "kind": "thumb"
+    },
+    "CheckSavedSelectionEligibility": {
+      "address": 134385653,
+      "kind": "thumb"
+    },
+    "RunSelectionController": {
+      "address": 134385121,
+      "kind": "thumb"
+    },
+    "PrepareSelectionDisplay": {
+      "address": 134359845,
+      "kind": "thumb"
+    },
+    "GetSelectionPalette": {
+      "address": 135051909,
+      "kind": "thumb"
+    },
+    "gCopySelectionBytes": {
+      "address": 137811132,
+      "kind": "data"
+    },
+    "gSelectionPaletteColor": {
+      "address": 50346488,
+      "kind": "data"
+    },
+    "_call_via_r3": {
+      "address": 135537233,
+      "kind": "thumb"
+    }
+  }
+}

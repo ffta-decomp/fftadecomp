@@ -1,0 +1,25 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "Registry": {
+      "address": 134835581,
+      "kind": "thumb"
+    },
+    "Create": {
+      "address": 134990373,
+      "kind": "thumb"
+    },
+    "Poll": {
+      "address": 134990401,
+      "kind": "thumb"
+    },
+    "Destroy": {
+      "address": 134990421,
+      "kind": "thumb"
+    },
+    "Input": {
+      "address": 50331648,
+      "kind": "data"
+    }
+  }
+}

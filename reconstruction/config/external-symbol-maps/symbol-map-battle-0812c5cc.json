@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "BattleDependency_0012E6A4": {
+      "address": 135456421,
+      "kind": "thumb"
+    }
+  }
+}

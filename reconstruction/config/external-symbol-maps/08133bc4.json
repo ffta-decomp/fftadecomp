@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "EffectApplicationCall_08131BB8": {
+      "address": 135470009,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "SplitNativeDialogRecordId": {
+      "address": 134322769,
+      "kind": "thumb"
+    },
+    "InitializeNativeDialogRecord": {
+      "address": 134289229,
+      "kind": "thumb"
+    },
+    "SetNativeDialogOutputFlags": {
+      "address": 134296477,
+      "kind": "thumb"
+    }
+  }
+}

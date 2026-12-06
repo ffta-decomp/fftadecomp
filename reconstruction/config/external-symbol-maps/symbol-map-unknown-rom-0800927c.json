@@ -1,0 +1,45 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "wait_target": {
+      "address": 50331648,
+      "kind": "data"
+    },
+    "root": {
+      "address": 33591688,
+      "kind": "data"
+    },
+    "wait": {
+      "address": 134226897,
+      "kind": "thumb"
+    },
+    "index": {
+      "address": 134314857,
+      "kind": "thumb"
+    },
+    "maximum": {
+      "address": 134314985,
+      "kind": "thumb"
+    },
+    "count": {
+      "address": 134314833,
+      "kind": "thumb"
+    },
+    "clear": {
+      "address": 134314741,
+      "kind": "thumb"
+    },
+    "wrap": {
+      "address": 134314641,
+      "kind": "thumb"
+    },
+    "move": {
+      "address": 134255509,
+      "kind": "thumb"
+    },
+    "sound": {
+      "address": 135533889,
+      "kind": "thumb"
+    }
+  }
+}

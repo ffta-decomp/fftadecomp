@@ -1,0 +1,33 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "Import_08028FF4_StateView": {
+      "address": 33554432,
+      "kind": "data"
+    },
+    "Import_08028FF4_RuntimePointer": {
+      "address": 33616952,
+      "kind": "data"
+    },
+    "Import_08028FF4_RegionRules": {
+      "address": 139868784,
+      "kind": "data"
+    },
+    "RetailCall_080c9540": {
+      "address": 135042369,
+      "kind": "thumb"
+    },
+    "RetailCall_080c95a8": {
+      "address": 135042473,
+      "kind": "thumb"
+    },
+    "RetailCall_08027ae8": {
+      "address": 134380265,
+      "kind": "thumb"
+    },
+    "RetailCall_08141570": {
+      "address": 135533937,
+      "kind": "thumb"
+    }
+  }
+}

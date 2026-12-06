@@ -1,0 +1,21 @@
+/* Method-local interface declarations from the frozen build. */
+#include "ffta/unsigned_types.h"
+struct Scene {u16 position;};
+struct GameState {u8 unknown00[0x3c2a];u8 selected_region;};
+struct RegionDefinition {u8 unknown00[8];u16 flags;u8 unknown0a[2];};
+extern struct GameState game_state;
+extern const struct RegionDefinition region_definitions[];
+typedef char RegionStride[sizeof(struct RegionDefinition)==12?1:-1];
+
+
+u32 SkipSceneBytesForRegionFlags(struct Scene *scene, const u8 *command)
+{
+    u32 region = game_state.selected_region;
+    u32 record_offset = region * sizeof(struct RegionDefinition);
+    const struct RegionDefinition *definition = (const struct RegionDefinition *)((const u8 *)region_definitions + record_offset);
+    if (!(definition->flags & 2)) {
+        u32 displacement = command[1] | (command[2] << 8);
+        scene->position += displacement;
+    }
+    return 272;
+}

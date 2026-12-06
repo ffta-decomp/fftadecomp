@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "CreateSceneChild": {
+      "address": 135357569,
+      "kind": "thumb"
+    },
+    "CreateAux": {
+      "address": 135134605,
+      "kind": "thumb"
+    },
+    "PollChild": {
+      "address": 135357673,
+      "kind": "thumb"
+    }
+  }
+}

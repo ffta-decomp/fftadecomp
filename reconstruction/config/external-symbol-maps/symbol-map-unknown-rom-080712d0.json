@@ -1,0 +1,29 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gUnitMemory": {
+      "address": 33554432,
+      "kind": "data"
+    },
+    "gRosterView": {
+      "address": 50341912,
+      "kind": "data"
+    },
+    "gRosterScratch": {
+      "address": 33569968,
+      "kind": "data"
+    },
+    "gRosterTileArchive": {
+      "address": 138107484,
+      "kind": "data"
+    },
+    "ReadRosterTileChunk": {
+      "address": 134239001,
+      "kind": "thumb"
+    },
+    "CopyRosterHalfwords": {
+      "address": 135534701,
+      "kind": "thumb"
+    }
+  }
+}

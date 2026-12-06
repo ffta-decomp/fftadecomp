@@ -1,0 +1,81 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "CreateThreeStageInitial": {
+      "address": 135136249,
+      "kind": "thumb"
+    },
+    "CleanupThreeStageInputs": {
+      "address": 135084213,
+      "kind": "thumb"
+    },
+    "PollThreeStageInitial": {
+      "address": 135136733,
+      "kind": "thumb"
+    },
+    "CountThreeStageDirectTargets": {
+      "address": 135124117,
+      "kind": "thumb"
+    },
+    "CreateThreeStageActorSequence": {
+      "address": 135126889,
+      "kind": "thumb"
+    },
+    "ProjectThreeStageActorPosition": {
+      "address": 135118281,
+      "kind": "thumb"
+    },
+    "CreateThreeStageProjected": {
+      "address": 135094425,
+      "kind": "thumb"
+    },
+    "CreateThreeStageStages": {
+      "address": 135088241,
+      "kind": "thumb"
+    },
+    "GetThreeStageActorMode": {
+      "address": 135117961,
+      "kind": "thumb"
+    },
+    "SetThreeStageProjectedMode": {
+      "address": 135094677,
+      "kind": "thumb"
+    },
+    "CreateThreeStageAuxiliary": {
+      "address": 135134605,
+      "kind": "thumb"
+    },
+    "CountThreeStageTargets": {
+      "address": 135104805,
+      "kind": "thumb"
+    },
+    "PollThreeStageChildren": {
+      "address": 135136625,
+      "kind": "thumb"
+    },
+    "GetThreeStageTarget": {
+      "address": 135124133,
+      "kind": "thumb"
+    },
+    "ThreeStageTargetChild": {
+      "address": 135227741,
+      "kind": "thumb"
+    },
+    "CreateThreeStageTask": {
+      "address": 134241133,
+      "kind": "thumb"
+    },
+    "PollThreeStageStages": {
+      "address": 135088349,
+      "kind": "thumb"
+    },
+    "PollThreeStageProjected": {
+      "address": 135094581,
+      "kind": "thumb"
+    },
+    "IsThreeStageActorFinished": {
+      "address": 135127537,
+      "kind": "thumb"
+    }
+  }
+}

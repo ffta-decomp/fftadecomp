@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ResetInputCallbackState": {
+      "address": 134805385,
+      "kind": "thumb"
+    },
+    "PollMenuInputState": {
+      "address": 134360165,
+      "kind": "thumb"
+    }
+  }
+}

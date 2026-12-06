@@ -1,0 +1,17 @@
+/* Method-local interface declarations from the frozen build. */
+#include "ffta/unsigned_types.h"
+extern u32 UnitField27HasBit15(const void *unit);
+extern u8 LoadUnitRecordSlot(const void *unit, u8 selector);
+extern u16 ReadUnitRecordProperty04(const void *unit);
+/* Declaration-only bindings from the original three direct BL targets. */
+
+
+/* Both branch calls join at their byte store, before the property read. */
+u16 ReadUnitRecordPropertyAndSlot(const void *unit, u8 *slot)
+{
+    if ((u8)UnitField27HasBit15(unit) != 0)
+        *slot = LoadUnitRecordSlot(unit, 0);
+    else
+        *slot = LoadUnitRecordSlot(unit, 1);
+    return ReadUnitRecordProperty04(unit);
+}

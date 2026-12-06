@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "UnitHasSaveGatedStatusPair": {
+      "address": 135465013,
+      "kind": "thumb"
+    },
+    "PassesActorTargetStatusPolicy": {
+      "address": 135465065,
+      "kind": "thumb"
+    },
+    "ReadEffectCategory": {
+      "address": 135477617,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "HasPendingBattleEffect": {
+      "address": 134958225,
+      "kind": "thumb"
+    }
+  }
+}

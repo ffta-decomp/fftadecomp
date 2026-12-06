@@ -1,0 +1,37 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "resource": {
+      "address": 139472600,
+      "kind": "data"
+    },
+    "make_model": {
+      "address": 135093889,
+      "kind": "thumb"
+    },
+    "f10884": {
+      "address": 134285445,
+      "kind": "thumb"
+    },
+    "f112e8": {
+      "address": 134288105,
+      "kind": "thumb"
+    },
+    "f1115c": {
+      "address": 134287709,
+      "kind": "thumb"
+    },
+    "f1121c": {
+      "address": 134287901,
+      "kind": "thumb"
+    },
+    "f111a8": {
+      "address": 134287785,
+      "kind": "thumb"
+    },
+    "f112a4": {
+      "address": 134288037,
+      "kind": "thumb"
+    }
+  }
+}

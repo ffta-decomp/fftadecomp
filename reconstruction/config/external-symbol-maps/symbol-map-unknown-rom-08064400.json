@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gChoiceContext": {
+      "address": 33616976,
+      "kind": "data"
+    },
+    "IsChoiceMessageComplete": {
+      "address": 134289505,
+      "kind": "thumb"
+    },
+    "ReleaseChoiceResource": {
+      "address": 134359125,
+      "kind": "thumb"
+    }
+  }
+}

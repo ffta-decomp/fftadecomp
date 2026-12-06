@@ -1,0 +1,85 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "InventoryRequestRoot": {
+      "address": 50341904,
+      "kind": "data"
+    },
+    "UpdateInventoryRequestInput": {
+      "address": 134433941,
+      "kind": "thumb"
+    },
+    "RunRequest43468": {
+      "address": 134493289,
+      "kind": "thumb"
+    },
+    "RunInventorySelection": {
+      "address": 134459009,
+      "kind": "thumb"
+    },
+    "RunRequest3BAE8": {
+      "address": 134462185,
+      "kind": "thumb"
+    },
+    "RunRequest39424": {
+      "address": 134452261,
+      "kind": "thumb"
+    },
+    "RunRequest3A07C": {
+      "address": 134455421,
+      "kind": "thumb"
+    },
+    "RunRemovalStaging": {
+      "address": 134472629,
+      "kind": "thumb"
+    },
+    "RunInventoryProgression": {
+      "address": 134507085,
+      "kind": "thumb"
+    },
+    "RunRequest3D550": {
+      "address": 134468945,
+      "kind": "thumb"
+    },
+    "RunRequest3DC1C": {
+      "address": 134470685,
+      "kind": "thumb"
+    },
+    "RunRequest3DE40": {
+      "address": 134471233,
+      "kind": "thumb"
+    },
+    "RunRequest4393C": {
+      "address": 134494525,
+      "kind": "thumb"
+    },
+    "RunRequest3C21C": {
+      "address": 134464029,
+      "kind": "thumb"
+    },
+    "RunRequest3CA18": {
+      "address": 134466073,
+      "kind": "thumb"
+    },
+    "RunRequest3F6F8": {
+      "address": 134477561,
+      "kind": "thumb"
+    },
+    "RunRequest49FB4": {
+      "address": 134520757,
+      "kind": "thumb"
+    },
+    "RunRequest4AFE0": {
+      "address": 134524897,
+      "kind": "thumb"
+    },
+    "RunRequest3D820": {
+      "address": 134469665,
+      "kind": "thumb"
+    },
+    "RunRequest4B7E8": {
+      "address": 134526953,
+      "kind": "thumb"
+    }
+  }
+}

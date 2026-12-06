@@ -1,0 +1,37 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ResolveOverrideUnit": {
+      "address": 135419257,
+      "kind": "thumb"
+    },
+    "GetOverrideActorRegistry": {
+      "address": 134835581,
+      "kind": "thumb"
+    },
+    "FindOverrideActor": {
+      "address": 134845793,
+      "kind": "thumb"
+    },
+    "ConfigureActorPaletteOverride": {
+      "address": 135423417,
+      "kind": "thumb"
+    },
+    "MarkActorPaletteHandle": {
+      "address": 135562753,
+      "kind": "thumb"
+    },
+    "OverrideUnsignedRemainder": {
+      "address": 135539497,
+      "kind": "thumb"
+    },
+    "GetActorPaletteSlotEntry": {
+      "address": 135404697,
+      "kind": "thumb"
+    },
+    "ReadOverrideUnitPropertyAndSlot": {
+      "address": 134357561,
+      "kind": "thumb"
+    }
+  }
+}

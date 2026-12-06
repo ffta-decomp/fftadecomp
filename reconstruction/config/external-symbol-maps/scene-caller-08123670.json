@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ReadSelectionIndex": {
+      "address": 134258713,
+      "kind": "thumb"
+    },
+    "GetContentContext": {
+      "address": 134835581,
+      "kind": "thumb"
+    },
+    "ApplySelectionToContext": {
+      "address": 134835737,
+      "kind": "thumb"
+    }
+  }
+}

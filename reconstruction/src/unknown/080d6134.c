@@ -1,0 +1,24 @@
+#include "engine/tasks/task_tree.h"
+
+extern u32 IsTaskStateTwo(const TaskNode *);
+extern void RemoveCurrentGroupTask(TaskNode *);
+TaskNode *PollAndReleaseProjectedEffect(TaskNode *) asm("RemainingBand43_000D6134");
+TaskNode *PollAndReleaseProjectedEffect(TaskNode *task)
+{
+    u32 complete;
+    TaskNode *result;
+    if (IsTaskStateTwo(task)!=0) {
+        complete=1;
+        asm("" : : "r"(complete));
+    } else {
+        complete=0;
+        asm("" : : "r"(complete));
+    }
+    if (complete==0)
+        result=task;
+    else {
+        RemoveCurrentGroupTask(task);
+        result=0;
+    }
+    return result;
+}

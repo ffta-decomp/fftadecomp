@@ -1,0 +1,33 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "VisitRecordNodes": {
+      "address": 135036097,
+      "kind": "thumb"
+    },
+    "RemoveSecondaryMembership": {
+      "address": 134357253,
+      "kind": "thumb"
+    },
+    "ReleaseNodeAllocation": {
+      "address": 134357197,
+      "kind": "thumb"
+    },
+    "DestroyRecordNodes": {
+      "address": 135035145,
+      "kind": "thumb"
+    },
+    "FindGroupNode": {
+      "address": 135035893,
+      "kind": "thumb"
+    },
+    "ReleaseGroup": {
+      "address": 134246769,
+      "kind": "thumb"
+    },
+    "UnlinkGroupNode": {
+      "address": 135035445,
+      "kind": "thumb"
+    }
+  }
+}

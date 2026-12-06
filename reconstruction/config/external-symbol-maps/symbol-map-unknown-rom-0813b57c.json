@@ -1,0 +1,33 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "SaveStorageDevice": {
+      "address": 33616752,
+      "kind": "data"
+    },
+    "SaveSignature": {
+      "address": 135569400,
+      "kind": "data"
+    },
+    "LastReadSaveSlot": {
+      "address": 50334156,
+      "kind": "data"
+    },
+    "GetSlotSectors": {
+      "address": 135508065,
+      "kind": "thumb"
+    },
+    "ReadFlashSector": {
+      "address": 135535381,
+      "kind": "thumb"
+    },
+    "MemDiff": {
+      "address": 135545777,
+      "kind": "thumb"
+    },
+    "CalculateSaveImageChecksum": {
+      "address": 135507441,
+      "kind": "thumb"
+    }
+  }
+}

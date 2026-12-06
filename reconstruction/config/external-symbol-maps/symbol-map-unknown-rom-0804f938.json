@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "UpdateExitPanel": {
+      "address": 134312321,
+      "kind": "thumb"
+    }
+  }
+}

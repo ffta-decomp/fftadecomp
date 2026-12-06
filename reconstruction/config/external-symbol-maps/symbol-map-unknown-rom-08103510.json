@@ -1,0 +1,89 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "GetDeltaAngle": {
+      "address": 135534689,
+      "kind": "thumb"
+    },
+    "CreateLegResource": {
+      "address": 135093717,
+      "kind": "thumb"
+    },
+    "SetLegOption": {
+      "address": 134287641,
+      "kind": "thumb"
+    },
+    "SetLegSecondaryOption": {
+      "address": 134287649,
+      "kind": "thumb"
+    },
+    "SetLegHidden": {
+      "address": 134287709,
+      "kind": "thumb"
+    },
+    "SetLegAnimation": {
+      "address": 134287381,
+      "kind": "thumb"
+    },
+    "ClearLegResourceFlag": {
+      "address": 134287769,
+      "kind": "thumb"
+    },
+    "CreatePointTransition": {
+      "address": 135094917,
+      "kind": "thumb"
+    },
+    "IsTransitionReady": {
+      "address": 135095241,
+      "kind": "thumb"
+    },
+    "IsTransitionComplete": {
+      "address": 135095417,
+      "kind": "thumb"
+    },
+    "RequestTransitionAdvance": {
+      "address": 135093281,
+      "kind": "thumb"
+    },
+    "PollTransition": {
+      "address": 135095601,
+      "kind": "thumb"
+    },
+    "CreateLegAuxiliary": {
+      "address": 135134605,
+      "kind": "thumb"
+    },
+    "PollLegResource": {
+      "address": 134288517,
+      "kind": "thumb"
+    },
+    "RemoveLegResource": {
+      "address": 134288425,
+      "kind": "thumb"
+    },
+    "gLegPrimaryDefinition": {
+      "address": 139471376,
+      "kind": "data"
+    },
+    "gLegSecondaryDefinition": {
+      "address": 139458132,
+      "kind": "data"
+    },
+    "gLegAuxiliarySequence": {
+      "address": 138015340,
+      "kind": "data"
+    },
+    "gLegOptions": {
+      "address": 138015396,
+      "kind": "data"
+    },
+    "gLegSecondaryOptions": {
+      "address": 138015412,
+      "kind": "data"
+    },
+    "gLegAnimations": {
+      "address": 138015380,
+      "kind": "data"
+    }
+  }
+}

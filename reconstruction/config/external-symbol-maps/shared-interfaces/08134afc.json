@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "UpdateUnitPairCounters": {
+      "address": 135481873,
+      "kind": "thumb"
+    }
+  }
+}

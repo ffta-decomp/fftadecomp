@@ -1,0 +1,33 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "InputState": {
+      "address": 50331648,
+      "kind": "data"
+    },
+    "RowWidths": {
+      "address": 138052384,
+      "kind": "data"
+    },
+    "CursorGraphic": {
+      "address": 139573842,
+      "kind": "data"
+    },
+    "AcknowledgeInput": {
+      "address": 134226897,
+      "kind": "thumb"
+    },
+    "PlayEditorAction": {
+      "address": 135533889,
+      "kind": "thumb"
+    },
+    "DrawEditorCursor": {
+      "address": 134225137,
+      "kind": "thumb"
+    },
+    "HandleNameEditorButtons": {
+      "address": 135441097,
+      "kind": "thumb"
+    }
+  }
+}

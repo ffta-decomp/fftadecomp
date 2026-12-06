@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gMissionRows": {
+      "address": 33616972,
+      "kind": "data"
+    },
+    "GetMenuMissionProperty": {
+      "address": 135062749,
+      "kind": "thumb"
+    },
+    "GetMenuCategoryNibble": {
+      "address": 135051725,
+      "kind": "thumb"
+    }
+  }
+}

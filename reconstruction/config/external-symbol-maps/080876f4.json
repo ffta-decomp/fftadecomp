@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gCachedEquipmentItem_0200F290": {
+      "address": 33616528,
+      "kind": "data"
+    }
+  }
+}

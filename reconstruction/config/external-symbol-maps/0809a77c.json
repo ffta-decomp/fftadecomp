@@ -1,0 +1,21 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "VisitActorNodes": {
+      "address": 135036097,
+      "kind": "thumb"
+    },
+    "VisitActorNodeWord": {
+      "address": 134851561,
+      "kind": "thumb"
+    },
+    "CountEligibleActor": {
+      "address": 134843313,
+      "kind": "thumb"
+    },
+    "_call_via_r2": {
+      "address": 135537229,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "VisitRecordNodes": {
+      "address": 135036097,
+      "kind": "thumb"
+    },
+    "QueryPendingRecordNode": {
+      "address": 134911409,
+      "kind": "thumb"
+    }
+  }
+}

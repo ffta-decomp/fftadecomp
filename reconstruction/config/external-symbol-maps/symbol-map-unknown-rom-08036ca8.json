@@ -1,0 +1,25 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gSceneContext": {
+      "address": 50341904,
+      "kind": "data"
+    },
+    "gControlRoot": {
+      "address": 50335280,
+      "kind": "data"
+    },
+    "gMarkerResourceA": {
+      "address": 143986072,
+      "kind": "data"
+    },
+    "gMarkerResourceB": {
+      "address": 143988048,
+      "kind": "data"
+    },
+    "ConfigureMarker": {
+      "address": 134530261,
+      "kind": "thumb"
+    }
+  }
+}

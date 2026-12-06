@@ -1,0 +1,77 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gContentEntryTasks": {
+      "address": 33616800,
+      "kind": "data"
+    },
+    "gContentEntryCallbacks": {
+      "address": 33616832,
+      "kind": "data"
+    },
+    "gContentEntryChildStates": {
+      "address": 33616828,
+      "kind": "data"
+    },
+    "gContentEntryContinuation": {
+      "address": 33616784,
+      "kind": "data"
+    },
+    "gContentEntryAllocation": {
+      "address": 33616824,
+      "kind": "data"
+    },
+    "gContentEntryDisplayMode": {
+      "address": 50341964,
+      "kind": "data"
+    },
+    "InitializeContentEntryArena": {
+      "address": 135494301,
+      "kind": "thumb"
+    },
+    "DestroyContentEntryArena": {
+      "address": 135494353,
+      "kind": "thumb"
+    },
+    "AllocateContentEntryBytes": {
+      "address": 135494381,
+      "kind": "thumb"
+    },
+    "BindContentEntryDisplay": {
+      "address": 135494433,
+      "kind": "thumb"
+    },
+    "ConfigureContentEntryTasks": {
+      "address": 134244989,
+      "kind": "thumb"
+    },
+    "AttachContentEntryTask": {
+      "address": 134245085,
+      "kind": "thumb"
+    },
+    "RunContentEntryTasks": {
+      "address": 134244853,
+      "kind": "thumb"
+    },
+    "ResetContentEntryTasks": {
+      "address": 134245213,
+      "kind": "thumb"
+    },
+    "StepContentEntryChoice": {
+      "address": 135487621,
+      "kind": "thumb"
+    },
+    "SetContentEntryMode": {
+      "address": 134232265,
+      "kind": "thumb"
+    },
+    "ResetContentEntryDisplayControls": {
+      "address": 134231613,
+      "kind": "thumb"
+    },
+    "ActivateContentEntry": {
+      "address": 134257405,
+      "kind": "thumb"
+    }
+  }
+}

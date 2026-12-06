@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ResolveSceneEntity": {
+      "address": 135419337,
+      "kind": "thumb"
+    },
+    "UpdateSceneEntityPosition": {
+      "address": 134848105,
+      "kind": "thumb"
+    }
+  }
+}

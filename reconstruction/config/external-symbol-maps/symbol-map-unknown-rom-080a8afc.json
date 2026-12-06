@@ -1,0 +1,81 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gIWRAMClear": {
+      "address": 137811128,
+      "kind": "data"
+    },
+    "ContainerCreate": {
+      "address": 135035293,
+      "kind": "thumb"
+    },
+    "AppendListNode": {
+      "address": 135035509,
+      "kind": "thumb"
+    },
+    "InsertContainerTreeNode": {
+      "address": 135035573,
+      "kind": "thumb"
+    },
+    "CreateBattleRecordGroup": {
+      "address": 134355741,
+      "kind": "thumb"
+    },
+    "SelectOwnerRecordRange": {
+      "address": 134356113,
+      "kind": "thumb"
+    },
+    "CreateBattleGroupRecord": {
+      "address": 134355869,
+      "kind": "thumb"
+    },
+    "SetHandleHalfwords": {
+      "address": 134356101,
+      "kind": "thumb"
+    },
+    "Allocate_08007138": {
+      "address": 134246713,
+      "kind": "thumb"
+    },
+    "ReadResourceRecords": {
+      "address": 134239001,
+      "kind": "thumb"
+    },
+    "QueueDmaCopy32": {
+      "address": 134220509,
+      "kind": "thumb"
+    },
+    "gBattleActionResource": {
+      "address": 138135704,
+      "kind": "data"
+    },
+    "_call_via_r0": {
+      "address": 135537221,
+      "kind": "thumb"
+    },
+    "_call_via_r1": {
+      "address": 135537225,
+      "kind": "thumb"
+    },
+    "_call_via_r2": {
+      "address": 135537229,
+      "kind": "thumb"
+    },
+    "_call_via_r3": {
+      "address": 135537233,
+      "kind": "thumb"
+    },
+    "_call_via_r4": {
+      "address": 135537237,
+      "kind": "thumb"
+    },
+    "_call_via_r5": {
+      "address": 135537241,
+      "kind": "thumb"
+    },
+    "_call_via_r6": {
+      "address": 135537245,
+      "kind": "thumb"
+    }
+  }
+}

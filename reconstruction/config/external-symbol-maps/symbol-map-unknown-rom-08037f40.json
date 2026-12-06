@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ClampMenuRelativeRow": {
+      "address": 134446861,
+      "kind": "thumb"
+    },
+    "UnsignedRemainder": {
+      "address": 135539025,
+      "kind": "thumb"
+    }
+  }
+}

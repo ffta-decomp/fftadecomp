@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gMissionDefinitions": {
+      "address": 139832908,
+      "kind": "data"
+    }
+  }
+}

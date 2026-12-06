@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "SceneSpriteTemplate": {
+      "address": 139573858,
+      "kind": "data"
+    },
+    "MeasureSceneEncodedPairs": {
+      "address": 135442821,
+      "kind": "thumb"
+    },
+    "AppendSprite": {
+      "address": 134225137,
+      "kind": "thumb"
+    }
+  }
+}

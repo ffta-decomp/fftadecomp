@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "Import_0813388C_Descriptors": {
+      "address": 138053552,
+      "kind": "data"
+    },
+    "Import_0813388C_Context": {
+      "address": 33616880,
+      "kind": "data"
+    }
+  }
+}

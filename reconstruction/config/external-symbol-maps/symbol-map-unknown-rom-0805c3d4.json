@@ -1,0 +1,25 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gSelectionTextWorkspace": {
+      "address": 50334096,
+      "kind": "data"
+    },
+    "gSceneStateRoot": {
+      "address": 33616936,
+      "kind": "data"
+    },
+    "QuerySelectionTileOffset": {
+      "address": 134314909,
+      "kind": "thumb"
+    },
+    "ClearTextCells": {
+      "address": 134298249,
+      "kind": "thumb"
+    },
+    "ProcessText": {
+      "address": 134304017,
+      "kind": "thumb"
+    }
+  }
+}

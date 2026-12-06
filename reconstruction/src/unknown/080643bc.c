@@ -1,0 +1,23 @@
+/* Slot51 consumes the same message byte78 selected by the proven62248
+ * clan mission/trade decision. Preserve both post-helper context reloads.
+ */
+#include "ffta/unsigned_types.h"
+struct ChoiceState { u16 state, count, continuation[0]; };
+extern struct ChoiceState *gChoiceContext;
+extern void PrepareChoiceText(void *, unsigned int);
+extern void ApplyChoiceTextFlag(unsigned int);
+
+void RemainingCore48_000643BC(void)
+{
+    struct ChoiceState *state;
+    {
+        u8 *choice = (u8 *)gChoiceContext;
+        void *text = choice + 240;
+        unsigned int message = choice[78];
+        PrepareChoiceText(text, message);
+    }
+    if (*(u32 *)((u8 *)gChoiceContext + 84) & 4)
+        ApplyChoiceTextFlag(4096);
+    state = gChoiceContext;
+    state->state = state->continuation[--state->count];
+}

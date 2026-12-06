@@ -1,0 +1,21 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gSaveSelectedResourceTable": {
+      "address": 138055236,
+      "kind": "data"
+    },
+    "gSavePairLiveImage": {
+      "address": 33554432,
+      "kind": "data"
+    },
+    "gSavePairContext": {
+      "address": 50341848,
+      "kind": "data"
+    },
+    "RetailCall_0814186C": {
+      "address": 135534701,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "BoundAllocationContextCell": {
+      "address": 33591280,
+      "kind": "data"
+    },
+    "AllocateBoundPool_08007138": {
+      "address": 134246713,
+      "kind": "thumb"
+    }
+  }
+}

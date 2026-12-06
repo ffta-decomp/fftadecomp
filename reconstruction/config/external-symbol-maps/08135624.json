@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gBattleState": {
+      "address": 33554432,
+      "kind": "data"
+    },
+    "gAbilityDescriptors": {
+      "address": 139628340,
+      "kind": "data"
+    },
+    "CheckUnitAbility": {
+      "address": 135480265,
+      "kind": "thumb"
+    }
+  }
+}

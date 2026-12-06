@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "selection_context": {
+      "address": 33616980,
+      "kind": "data"
+    },
+    "clear_callback": {
+      "address": 137811128,
+      "kind": "data"
+    },
+    "InvokeClearCallback": {
+      "address": 135537229,
+      "kind": "thumb"
+    }
+  }
+}

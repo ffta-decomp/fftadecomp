@@ -1,0 +1,109 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "CreateDefinitionEffectTask": {
+      "address": 135136249,
+      "kind": "thumb"
+    },
+    "FinishDefinitionSequence": {
+      "address": 135084213,
+      "kind": "thumb"
+    },
+    "PollDefinitionEffectTask": {
+      "address": 135136733,
+      "kind": "thumb"
+    },
+    "QueryDefinitionTargets": {
+      "address": 135104805,
+      "kind": "thumb"
+    },
+    "ConfigureDefinitionResource": {
+      "address": 135088637,
+      "kind": "thumb"
+    },
+    "CreateDefinitionResource": {
+      "address": 135088997,
+      "kind": "thumb"
+    },
+    "ReadDisplayHighMaskWord": {
+      "address": 134231465,
+      "kind": "thumb"
+    },
+    "CreateDefinitionAuxiliaryTask": {
+      "address": 135085725,
+      "kind": "thumb"
+    },
+    "CreateDefinitionPaletteTask": {
+      "address": 135087877,
+      "kind": "thumb"
+    },
+    "CreateDefinitionSequence": {
+      "address": 135134605,
+      "kind": "thumb"
+    },
+    "PollDefinitionTaskArray": {
+      "address": 135136625,
+      "kind": "thumb"
+    },
+    "GetDefinitionTargetRecord": {
+      "address": 135124133,
+      "kind": "thumb"
+    },
+    "CreateDefinitionTask": {
+      "address": 134241133,
+      "kind": "thumb"
+    },
+    "PollDefinitionAuxiliary": {
+      "address": 135085833,
+      "kind": "thumb"
+    },
+    "PollDefinitionResource": {
+      "address": 135089453,
+      "kind": "thumb"
+    },
+    "PollDefinitionPaletteArray": {
+      "address": 135088349,
+      "kind": "thumb"
+    },
+    "PollDefinitionPalette": {
+      "address": 135087989,
+      "kind": "thumb"
+    },
+    "gOpeningSequence": {
+      "address": 137986660,
+      "kind": "data"
+    },
+    "gResource": {
+      "address": 143581056,
+      "kind": "data"
+    },
+    "gAuxiliarySequence": {
+      "address": 143972324,
+      "kind": "data"
+    },
+    "gPalette0": {
+      "address": 143955844,
+      "kind": "data"
+    },
+    "gPalette1": {
+      "address": 143955864,
+      "kind": "data"
+    },
+    "gPalette2": {
+      "address": 143955884,
+      "kind": "data"
+    },
+    "gPalette3": {
+      "address": 143960832,
+      "kind": "data"
+    },
+    "gInitialSequence": {
+      "address": 137986740,
+      "kind": "data"
+    },
+    "gChildEntry": {
+      "address": 135170609,
+      "kind": "data"
+    }
+  }
+}

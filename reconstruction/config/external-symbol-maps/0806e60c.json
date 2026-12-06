@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "GetNativeShopTileOffset": {
+      "address": 134314909,
+      "kind": "thumb"
+    },
+    "ClearNativeShopTextCells": {
+      "address": 134298249,
+      "kind": "thumb"
+    },
+    "ProcessNativeShopText": {
+      "address": 134304017,
+      "kind": "thumb"
+    }
+  }
+}

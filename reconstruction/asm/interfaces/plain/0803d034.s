@@ -1,0 +1,6 @@
+.global AppendAvailableAcquisitionOptions
+.thumb_set AppendAvailableAcquisitionOptions, 0x803cef9
+.global AppendDefaultAcquisitionOptions
+.thumb_set AppendDefaultAcquisitionOptions, 0x803cdad
+.global CopyAcquisitionListTemplate
+.thumb_set CopyAcquisitionListTemplate, 0x814186d

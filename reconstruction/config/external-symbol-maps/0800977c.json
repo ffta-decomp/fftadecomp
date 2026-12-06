@@ -1,0 +1,65 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gInitialSaveImage": {
+      "address": 33554432,
+      "kind": "data"
+    },
+    "gInitialSecondaryRegion": {
+      "address": 33569968,
+      "kind": "data"
+    },
+    "gInitialUnitRecords": {
+      "address": 33554560,
+      "kind": "data"
+    },
+    "gInitialSaveTemplate": {
+      "address": 139573838,
+      "kind": "data"
+    },
+    "gInitialRosterDefinition": {
+      "address": 139775356,
+      "kind": "data"
+    },
+    "gClearBytesFunction": {
+      "address": 137811128,
+      "kind": "data"
+    },
+    "gInitializationByte284C": {
+      "address": 50341964,
+      "kind": "data"
+    },
+    "gInitializationByte280C": {
+      "address": 50341900,
+      "kind": "data"
+    },
+    "SeedRandom": {
+      "address": 134228005,
+      "kind": "thumb"
+    },
+    "CopyBytes": {
+      "address": 135545853,
+      "kind": "thumb"
+    },
+    "EnableFixedJobFlags": {
+      "address": 135041857,
+      "kind": "thumb"
+    },
+    "InitializePersistentFields099C4": {
+      "address": 134257093,
+      "kind": "thumb"
+    },
+    "ConstructInitialUnit": {
+      "address": 135042629,
+      "kind": "thumb"
+    },
+    "InitializeValuationCategoryPairs": {
+      "address": 135053533,
+      "kind": "thumb"
+    },
+    "AddInventoryItem": {
+      "address": 135047425,
+      "kind": "thumb"
+    }
+  }
+}

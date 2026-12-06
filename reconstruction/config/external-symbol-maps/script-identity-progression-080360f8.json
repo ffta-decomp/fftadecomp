@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gProgressionData": {
+      "address": 33554432,
+      "kind": "data"
+    },
+    "NRefresh": {
+      "address": 134438405,
+      "kind": "thumb"
+    },
+    "NWrap": {
+      "address": 135053721,
+      "kind": "thumb"
+    }
+  }
+}

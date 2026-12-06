@@ -1,0 +1,21 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "GenerateDefinitionCurve": {
+      "address": 135136933,
+      "kind": "thumb"
+    },
+    "InitializeDefinitionRamp": {
+      "address": 135136777,
+      "kind": "thumb"
+    },
+    "AdvanceDefinitionRamp": {
+      "address": 135136845,
+      "kind": "thumb"
+    },
+    "IsDefinitionRampComplete": {
+      "address": 135136913,
+      "kind": "thumb"
+    }
+  }
+}

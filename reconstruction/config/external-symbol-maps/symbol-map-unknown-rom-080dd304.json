@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "CopyDefinitionRecordCoordinates": {
+      "address": 135118173,
+      "kind": "thumb"
+    },
+    "RequestCoordinateCommand": {
+      "address": 134910693,
+      "kind": "thumb"
+    }
+  }
+}

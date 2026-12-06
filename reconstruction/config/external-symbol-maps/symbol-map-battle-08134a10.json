@@ -1,0 +1,25 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "WorkRamBase": {
+      "address": 33554432,
+      "kind": "data"
+    },
+    "UpdatePairRecord": {
+      "address": 134405217,
+      "kind": "thumb"
+    },
+    "DeriveUnitCounterValue": {
+      "address": 135081741,
+      "kind": "thumb"
+    },
+    "UnitField27HasBit6": {
+      "address": 135037741,
+      "kind": "thumb"
+    },
+    "UnitField27HasBit14": {
+      "address": 135037625,
+      "kind": "thumb"
+    }
+  }
+}

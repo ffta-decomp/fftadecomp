@@ -1,0 +1,37 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gContext": {
+      "address": 33616784,
+      "kind": "data"
+    },
+    "gTargets": {
+      "address": 33616880,
+      "kind": "data"
+    },
+    "PrepareEffects": {
+      "address": 135459493,
+      "kind": "thumb"
+    },
+    "Check8240": {
+      "address": 135037505,
+      "kind": "thumb"
+    },
+    "ReadA740": {
+      "address": 134850369,
+      "kind": "thumb"
+    },
+    "ReadA77C": {
+      "address": 134850429,
+      "kind": "thumb"
+    },
+    "SelectEffect": {
+      "address": 135459625,
+      "kind": "thumb"
+    },
+    "ResolveEffect": {
+      "address": 135467045,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gNativeShopWindowShadow": {
+      "address": 50334016,
+      "kind": "data"
+    }
+  }
+}

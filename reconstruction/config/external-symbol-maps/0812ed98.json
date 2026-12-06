@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "GetAbilityProperty": {
+      "address": 135056721,
+      "kind": "thumb"
+    },
+    "GetUnitCostModifier": {
+      "address": 135058701,
+      "kind": "thumb"
+    }
+  }
+}

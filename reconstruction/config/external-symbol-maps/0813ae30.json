@@ -1,0 +1,33 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gHighestSaveVersion": {
+      "address": 50333792,
+      "kind": "data"
+    },
+    "gPresentSaveSlots": {
+      "address": 50334152,
+      "kind": "data"
+    },
+    "gSaveSectorMap": {
+      "address": 50341808,
+      "kind": "data"
+    },
+    "gCurrentSaveSlot": {
+      "address": 50334156,
+      "kind": "data"
+    },
+    "gSaveSignature": {
+      "address": 135569400,
+      "kind": "data"
+    },
+    "ReadFlashSector": {
+      "address": 135535381,
+      "kind": "thumb"
+    },
+    "CompareBytes": {
+      "address": 135545777,
+      "kind": "thumb"
+    }
+  }
+}

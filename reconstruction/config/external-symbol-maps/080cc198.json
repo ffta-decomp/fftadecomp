@@ -1,0 +1,21 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gCategoryState": {
+      "address": 33554432,
+      "kind": "data"
+    },
+    "gUpcomingPair": {
+      "address": 33566304,
+      "kind": "data"
+    },
+    "NRandom": {
+      "address": 134227973,
+      "kind": "thumb"
+    },
+    "__modsi3": {
+      "address": 135539025,
+      "kind": "thumb"
+    }
+  }
+}

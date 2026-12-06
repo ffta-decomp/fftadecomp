@@ -1,0 +1,37 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "scene_screen_token": {
+      "address": 33616832,
+      "kind": "data"
+    },
+    "scene_mode": {
+      "address": 33616784,
+      "kind": "data"
+    },
+    "scene_keys": {
+      "address": 50331648,
+      "kind": "data"
+    },
+    "display_control": {
+      "address": 50334016,
+      "kind": "data"
+    },
+    "PrepareSceneScreen": {
+      "address": 135527801,
+      "kind": "thumb"
+    },
+    "CreateSceneScreen": {
+      "address": 135533561,
+      "kind": "thumb"
+    },
+    "PollSceneScreen": {
+      "address": 135533629,
+      "kind": "thumb"
+    },
+    "FinalizeSceneScreen": {
+      "address": 135533685,
+      "kind": "thumb"
+    }
+  }
+}

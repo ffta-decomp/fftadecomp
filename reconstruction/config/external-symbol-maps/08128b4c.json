@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "LayoutGlyph": {
+      "address": 134297101,
+      "kind": "thumb"
+    },
+    "AdjustText": {
+      "address": 134297385,
+      "kind": "thumb"
+    },
+    "PlayTextSound": {
+      "address": 135533937,
+      "kind": "thumb"
+    }
+  }
+}

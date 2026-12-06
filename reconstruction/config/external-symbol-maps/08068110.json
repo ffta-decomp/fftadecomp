@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gRosterBytes_02000080": {
+      "address": 33554560,
+      "kind": "data"
+    }
+  }
+}

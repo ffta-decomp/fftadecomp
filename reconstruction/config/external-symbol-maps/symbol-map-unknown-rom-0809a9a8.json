@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "SortBattlePhaseContent": {
+      "address": 134843425,
+      "kind": "thumb"
+    },
+    "ApplyBattlePhaseStatePass": {
+      "address": 134843625,
+      "kind": "thumb"
+    }
+  }
+}

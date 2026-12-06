@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gMenuContext": {
+      "address": 50341904,
+      "kind": "data"
+    },
+    "SetSelectionControlMode": {
+      "address": 134313225,
+      "kind": "thumb"
+    },
+    "ConfigureSelectionMode": {
+      "address": 134436513,
+      "kind": "thumb"
+    }
+  }
+}

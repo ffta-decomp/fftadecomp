@@ -1,0 +1,29 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gChoiceOwner": {
+      "address": 33616980,
+      "kind": "data"
+    },
+    "StandardChoiceCallback": {
+      "address": 134631933,
+      "kind": "thumb"
+    },
+    "Mode4ChoiceCallback": {
+      "address": 134632969,
+      "kind": "thumb"
+    },
+    "Mode9Or10ChoiceCallback": {
+      "address": 134633901,
+      "kind": "thumb"
+    },
+    "Mode11ChoiceCallback": {
+      "address": 134634329,
+      "kind": "thumb"
+    },
+    "CreateChoiceTask": {
+      "address": 134240597,
+      "kind": "thumb"
+    }
+  }
+}

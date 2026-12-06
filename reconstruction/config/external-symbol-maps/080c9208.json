@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gMappedRuleViews_02002E78": {
+      "address": 33566328,
+      "kind": "data"
+    },
+    "RetailCall_080ccad8": {
+      "address": 135056089,
+      "kind": "thumb"
+    }
+  }
+}

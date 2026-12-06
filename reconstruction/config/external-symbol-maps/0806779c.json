@@ -1,0 +1,33 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "battle_names": {
+      "address": 139814896,
+      "kind": "data"
+    },
+    "quest_names": {
+      "address": 139830860,
+      "kind": "data"
+    },
+    "content_names": {
+      "address": 139617920,
+      "kind": "data"
+    },
+    "choices_one": {
+      "address": 137968316,
+      "kind": "data"
+    },
+    "choices_two": {
+      "address": 137968324,
+      "kind": "data"
+    },
+    "GetItemProperty": {
+      "address": 135047077,
+      "kind": "thumb"
+    },
+    "GetCategoryName": {
+      "address": 135050465,
+      "kind": "thumb"
+    }
+  }
+}

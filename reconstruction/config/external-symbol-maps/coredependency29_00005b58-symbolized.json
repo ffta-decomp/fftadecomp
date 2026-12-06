@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gCurrentTaskGroup": {
+      "address": 33591280,
+      "kind": "data"
+    },
+    "RemoveTaskSubtree_080058A4": {
+      "address": 134240421,
+      "kind": "thumb"
+    }
+  }
+}

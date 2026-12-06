@@ -1,0 +1,21 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ReadGameFlag": {
+      "address": 135042369,
+      "kind": "thumb"
+    },
+    "UnitField27HasBit14": {
+      "address": 135037625,
+      "kind": "thumb"
+    },
+    "TargetMode_0012F3CC": {
+      "address": 135459789,
+      "kind": "thumb"
+    },
+    "ActorPredicate_00133BC4": {
+      "address": 135478213,
+      "kind": "thumb"
+    }
+  }
+}

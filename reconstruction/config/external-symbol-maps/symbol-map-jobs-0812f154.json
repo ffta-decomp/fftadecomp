@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "UnitField19IsZero": {
+      "address": 135037569,
+      "kind": "thumb"
+    },
+    "UnitStateE8HasBit5": {
+      "address": 135059733,
+      "kind": "thumb"
+    }
+  }
+}

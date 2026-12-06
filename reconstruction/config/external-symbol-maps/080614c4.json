@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "RetailCall_080cf310": {
+      "address": 135066385,
+      "kind": "thumb"
+    },
+    "CurrentMission": {
+      "address": 33562832,
+      "kind": "data"
+    }
+  }
+}

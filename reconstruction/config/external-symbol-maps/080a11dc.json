@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "SearchCandidate": {
+      "address": 134876653,
+      "kind": "thumb"
+    },
+    "HasUnitStatus15": {
+      "address": 135037505,
+      "kind": "thumb"
+    },
+    "NextRandom15": {
+      "address": 134227973,
+      "kind": "thumb"
+    }
+  }
+}

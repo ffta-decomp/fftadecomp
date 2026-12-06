@@ -1,0 +1,21 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gSave": {
+      "address": 33554432,
+      "kind": "data"
+    },
+    "GetPanelBuffer": {
+      "address": 134789349,
+      "kind": "thumb"
+    },
+    "DrawPanelNumber": {
+      "address": 134437845,
+      "kind": "thumb"
+    },
+    "RefreshPanel": {
+      "address": 134784517,
+      "kind": "thumb"
+    }
+  }
+}

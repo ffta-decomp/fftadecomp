@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gSavedOptionsContext": {
+      "address": 33591688,
+      "kind": "data"
+    },
+    "gSavedOptionDefinitions": {
+      "address": 137811156,
+      "kind": "data"
+    },
+    "QueryOrUpdateSavedOption": {
+      "address": 134255805,
+      "kind": "thumb"
+    }
+  }
+}

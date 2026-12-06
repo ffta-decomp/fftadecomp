@@ -1,0 +1,41 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "InputState": {
+      "address": 50331648,
+      "kind": "data"
+    },
+    "PageLabelA": {
+      "address": 138052324,
+      "kind": "data"
+    },
+    "PageLabelB": {
+      "address": 138052316,
+      "kind": "data"
+    },
+    "AcknowledgeInput": {
+      "address": 134226897,
+      "kind": "thumb"
+    },
+    "PlayEditorAction": {
+      "address": 135533889,
+      "kind": "thumb"
+    },
+    "GetEditorPage": {
+      "address": 135443681,
+      "kind": "thumb"
+    },
+    "CopyEditorTiles": {
+      "address": 135443533,
+      "kind": "thumb"
+    },
+    "CopyEditorPage": {
+      "address": 135443485,
+      "kind": "thumb"
+    },
+    "DrawEditorLabel": {
+      "address": 134225717,
+      "kind": "thumb"
+    }
+  }
+}

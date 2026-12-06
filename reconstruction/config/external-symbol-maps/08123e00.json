@@ -1,0 +1,129 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "WriteSceneSaveByte": {
+      "address": 135042497,
+      "kind": "thumb"
+    },
+    "SetSceneGameFlag": {
+      "address": 135042421,
+      "kind": "thumb"
+    },
+    "ReadSceneGameFlag": {
+      "address": 135042369,
+      "kind": "thumb"
+    },
+    "RestorePreviousSceneMode": {
+      "address": 135413073,
+      "kind": "thumb"
+    },
+    "ResetSceneUnits": {
+      "address": 134835105,
+      "kind": "thumb"
+    },
+    "ClearSceneObject": {
+      "address": 134367065,
+      "kind": "thumb"
+    },
+    "InitializeSceneObject": {
+      "address": 134367933,
+      "kind": "thumb"
+    },
+    "EnsureSceneRuntimeObject": {
+      "address": 135404533,
+      "kind": "thumb"
+    },
+    "FinishSceneUnitReset": {
+      "address": 134405025,
+      "kind": "thumb"
+    },
+    "AttachSceneContinuation": {
+      "address": 134245085,
+      "kind": "thumb"
+    },
+    "SceneCoreCallback": {
+      "address": 134361577,
+      "kind": "thumb"
+    },
+    "BattleFrameCallback": {
+      "address": 134835833,
+      "kind": "thumb"
+    },
+    "SceneAuxiliaryCallback": {
+      "address": 135083697,
+      "kind": "thumb"
+    },
+    "SceneFinishCallback": {
+      "address": 134361589,
+      "kind": "thumb"
+    },
+    "UnitSelectionCallback": {
+      "address": 134361709,
+      "kind": "thumb"
+    },
+    "MissionSceneCallback": {
+      "address": 134616545,
+      "kind": "thumb"
+    },
+    "MissionSceneFinalCallback": {
+      "address": 134631161,
+      "kind": "thumb"
+    },
+    "BattleSceneCallback": {
+      "address": 134598493,
+      "kind": "thumb"
+    },
+    "BattleSceneFinalCallback": {
+      "address": 134598881,
+      "kind": "thumb"
+    },
+    "CollectionSceneCallback": {
+      "address": 134580029,
+      "kind": "thumb"
+    },
+    "SaveSceneCallback": {
+      "address": 134646497,
+      "kind": "thumb"
+    },
+    "GameControllerCallback": {
+      "address": 134562797,
+      "kind": "thumb"
+    },
+    "ScenePolicyCallback": {
+      "address": 134549277,
+      "kind": "thumb"
+    },
+    "_call_via_r2": {
+      "address": 135537229,
+      "kind": "thumb"
+    },
+    "gSceneSave": {
+      "address": 33554432,
+      "kind": "data"
+    },
+    "gSceneContent": {
+      "address": 33562832,
+      "kind": "data"
+    },
+    "gSceneRuntime": {
+      "address": 33616784,
+      "kind": "data"
+    },
+    "gSceneUnitsToClear": {
+      "address": 33566660,
+      "kind": "data"
+    },
+    "gSceneObjectCell": {
+      "address": 33616812,
+      "kind": "data"
+    },
+    "gSceneTaskGroup": {
+      "address": 50341648,
+      "kind": "data"
+    },
+    "gSceneClearRoutine": {
+      "address": 137811128,
+      "kind": "data"
+    }
+  }
+}

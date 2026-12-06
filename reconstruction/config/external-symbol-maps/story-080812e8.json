@@ -1,0 +1,21 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "animationDeltas": {
+      "address": 137968754,
+      "kind": "data"
+    },
+    "animationSamples": {
+      "address": 137968898,
+      "kind": "data"
+    },
+    "AnimationRemainder": {
+      "address": 135539497,
+      "kind": "thumb"
+    },
+    "DispatchAnimationCallback": {
+      "address": 135537229,
+      "kind": "thumb"
+    }
+  }
+}

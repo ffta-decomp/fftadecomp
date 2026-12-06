@@ -1,0 +1,53 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "RetailCall_080D7A70": {
+      "address": 135101041,
+      "kind": "thumb"
+    },
+    "RetailCall_080D35D8": {
+      "address": 135083481,
+      "kind": "thumb"
+    },
+    "RetailCall_080D7ABC": {
+      "address": 135101117,
+      "kind": "thumb"
+    },
+    "RetailCall_08005B6C": {
+      "address": 134241133,
+      "kind": "thumb"
+    },
+    "RetailCall_080E051C": {
+      "address": 135136541,
+      "kind": "thumb"
+    },
+    "RetailCall_080DE390": {
+      "address": 135127953,
+      "kind": "thumb"
+    },
+    "RetailCall_080DE488": {
+      "address": 135128201,
+      "kind": "thumb"
+    },
+    "RetailCall_080DFA70": {
+      "address": 135133809,
+      "kind": "thumb"
+    },
+    "FirstActorStageSymbol": {
+      "address": 135386621,
+      "kind": "thumb"
+    },
+    "MiddleActorStageSymbol": {
+      "address": 135386941,
+      "kind": "thumb"
+    },
+    "FinalActorStageSymbol": {
+      "address": 135387301,
+      "kind": "thumb"
+    },
+    "gActorPrelude": {
+      "address": 138047156,
+      "kind": "data"
+    }
+  }
+}

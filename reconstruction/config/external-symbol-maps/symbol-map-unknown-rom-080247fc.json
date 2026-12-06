@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ReleaseManagedTaskWorkBuffer": {
+      "address": 134805453,
+      "kind": "thumb"
+    }
+  }
+}

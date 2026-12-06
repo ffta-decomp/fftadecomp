@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gLinkSelectionFlow": {
+      "address": 33616976,
+      "kind": "data"
+    },
+    "SetSceneWindow": {
+      "address": 134390465,
+      "kind": "thumb"
+    },
+    "ResetSerialTransport": {
+      "address": 134237249,
+      "kind": "thumb"
+    }
+  }
+}

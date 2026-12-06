@@ -1,0 +1,33 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "TriggerImmediateRecordEffect": {
+      "address": 135104601,
+      "kind": "thumb"
+    },
+    "RecordHasEffectFlag": {
+      "address": 135124633,
+      "kind": "thumb"
+    },
+    "GetEffectRecordIdentity": {
+      "address": 134907917,
+      "kind": "thumb"
+    },
+    "ReadGridHeight": {
+      "address": 134335513,
+      "kind": "thumb"
+    },
+    "ConvertEffectGridToWorld": {
+      "address": 134335097,
+      "kind": "thumb"
+    },
+    "CreateDelayedEffectTask": {
+      "address": 134241133,
+      "kind": "thumb"
+    },
+    "ReadEffectTargetRowCount": {
+      "address": 135124117,
+      "kind": "thumb"
+    }
+  }
+}

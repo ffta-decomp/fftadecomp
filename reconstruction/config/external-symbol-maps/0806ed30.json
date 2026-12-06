@@ -1,0 +1,33 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ClassifyValueByTens": {
+      "address": 135055541,
+      "kind": "thumb"
+    },
+    "GetInventoryItemClass": {
+      "address": 135052597,
+      "kind": "thumb"
+    },
+    "ReadItemAdjustmentEntry": {
+      "address": 135055857,
+      "kind": "thumb"
+    },
+    "CountStatusRecordsWithBits0And1": {
+      "address": 135064821,
+      "kind": "thumb"
+    },
+    "gSaveRam": {
+      "address": 33554432,
+      "kind": "data"
+    },
+    "gItemDefinitions": {
+      "address": 139579776,
+      "kind": "data"
+    },
+    "gCategoryChoicesByClass_08393B40": {
+      "address": 137968448,
+      "kind": "data"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "_call_via_r4": {
+      "address": 135537237,
+      "kind": "thumb"
+    },
+    "gHandleRoutine": {
+      "address": 137969716,
+      "kind": "data"
+    }
+  }
+}

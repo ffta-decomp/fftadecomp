@@ -1,0 +1,37 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "NamePageWorkspace": {
+      "address": 33569968,
+      "kind": "data"
+    },
+    "NamePageShadow": {
+      "address": 50346784,
+      "kind": "data"
+    },
+    "NamePageCopyRoutine": {
+      "address": 137811132,
+      "kind": "data"
+    },
+    "DecodeRecordAsset": {
+      "address": 135051369,
+      "kind": "thumb"
+    },
+    "CopyHalfwords": {
+      "address": 135534701,
+      "kind": "thumb"
+    },
+    "LoadRecordSlot": {
+      "address": 135051201,
+      "kind": "thumb"
+    },
+    "CopyRecordTable": {
+      "address": 135051477,
+      "kind": "thumb"
+    },
+    "_call_via_r3": {
+      "address": 135537233,
+      "kind": "thumb"
+    }
+  }
+}

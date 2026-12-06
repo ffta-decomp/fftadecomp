@@ -1,0 +1,189 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gRoot": {
+      "address": 33616936,
+      "kind": "data"
+    },
+    "gSurfaceA": {
+      "address": 50333872,
+      "kind": "data"
+    },
+    "gSurfaceB": {
+      "address": 50334096,
+      "kind": "data"
+    },
+    "gKeys": {
+      "address": 50331648,
+      "kind": "data"
+    },
+    "gTextTable": {
+      "address": 139814896,
+      "kind": "data"
+    },
+    "gMessageMap": {
+      "address": 137967624,
+      "kind": "data"
+    },
+    "gMessageBytes": {
+      "address": 139632958,
+      "kind": "data"
+    },
+    "gTextureSource": {
+      "address": 139214432,
+      "kind": "data"
+    },
+    "NSetupRegion": {
+      "address": 134390965,
+      "kind": "thumb"
+    },
+    "NSetEffect": {
+      "address": 134315289,
+      "kind": "thumb"
+    },
+    "NInitializeMenu": {
+      "address": 134577133,
+      "kind": "thumb"
+    },
+    "NGetStage": {
+      "address": 134395209,
+      "kind": "thumb"
+    },
+    "NInitializeController": {
+      "address": 134393929,
+      "kind": "thumb"
+    },
+    "NSetControllerOption": {
+      "address": 134395293,
+      "kind": "thumb"
+    },
+    "NSetControllerEnabled": {
+      "address": 134395281,
+      "kind": "thumb"
+    },
+    "NHasSelectedPoolUnit": {
+      "address": 135056413,
+      "kind": "thumb"
+    },
+    "NSetControllerMode": {
+      "address": 134395197,
+      "kind": "thumb"
+    },
+    "NSetControllerText": {
+      "address": 134395221,
+      "kind": "thumb"
+    },
+    "NInitializeWindow": {
+      "address": 134312997,
+      "kind": "thumb"
+    },
+    "NSetWindowOption": {
+      "address": 134311057,
+      "kind": "thumb"
+    },
+    "NSetRegion": {
+      "address": 134390641,
+      "kind": "thumb"
+    },
+    "NWindowReady": {
+      "address": 134312321,
+      "kind": "thumb"
+    },
+    "NFillWindow": {
+      "address": 134392993,
+      "kind": "thumb"
+    },
+    "NBindWindow": {
+      "address": 134308369,
+      "kind": "thumb"
+    },
+    "NDecodeTexture": {
+      "address": 134299293,
+      "kind": "thumb"
+    },
+    "NSetTexturePalette": {
+      "address": 134298249,
+      "kind": "thumb"
+    },
+    "NPrintTexture": {
+      "address": 134308309,
+      "kind": "thumb"
+    },
+    "NRefreshList": {
+      "address": 134314713,
+      "kind": "thumb"
+    },
+    "NSetWindowVisible": {
+      "address": 134390417,
+      "kind": "thumb"
+    },
+    "NProcessSelectedPoolUnits": {
+      "address": 135056545,
+      "kind": "thumb"
+    },
+    "NOpenListWindow": {
+      "address": 134390269,
+      "kind": "thumb"
+    },
+    "NBindList": {
+      "address": 134394729,
+      "kind": "thumb"
+    },
+    "NGetListCount": {
+      "address": 134314833,
+      "kind": "thumb"
+    },
+    "NSetListText": {
+      "address": 134574985,
+      "kind": "thumb"
+    },
+    "NSetWindowCallback": {
+      "address": 134307161,
+      "kind": "thumb"
+    },
+    "NSetListRange": {
+      "address": 134314741,
+      "kind": "thumb"
+    },
+    "NOpenDetail": {
+      "address": 134322917,
+      "kind": "thumb"
+    },
+    "NSuspendMessage": {
+      "address": 134296465,
+      "kind": "thumb"
+    },
+    "NBeginDetail": {
+      "address": 134296629,
+      "kind": "thumb"
+    },
+    "NAdvanceChoice": {
+      "address": 134389629,
+      "kind": "thumb"
+    },
+    "NAdvanceWindow": {
+      "address": 134308405,
+      "kind": "thumb"
+    },
+    "NRegisterTask": {
+      "address": 134245085,
+      "kind": "thumb"
+    },
+    "NDetailReady": {
+      "address": 134289505,
+      "kind": "thumb"
+    },
+    "NCloseMenu": {
+      "address": 134391093,
+      "kind": "thumb"
+    },
+    "NClearRegion": {
+      "address": 134390465,
+      "kind": "thumb"
+    },
+    "NResetTasks": {
+      "address": 134245213,
+      "kind": "thumb"
+    }
+  }
+}

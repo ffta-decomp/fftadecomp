@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "CoreFrontier_000051C4": {
+      "address": 134238661,
+      "kind": "thumb"
+    }
+  }
+}

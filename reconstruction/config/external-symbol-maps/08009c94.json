@@ -1,0 +1,21 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "globalUnitState": {
+      "address": 33554560,
+      "kind": "data"
+    },
+    "CoreMutationDependency_00009AFC": {
+      "address": 134257405,
+      "kind": "thumb"
+    },
+    "UnitField27HasBit5": {
+      "address": 135037769,
+      "kind": "thumb"
+    },
+    "UnitField27HasBit8": {
+      "address": 135037797,
+      "kind": "thumb"
+    }
+  }
+}

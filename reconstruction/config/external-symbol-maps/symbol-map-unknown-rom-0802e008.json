@@ -1,0 +1,29 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "PairContext": {
+      "address": 33616964,
+      "kind": "data"
+    },
+    "TransferBankB": {
+      "address": 50334096,
+      "kind": "data"
+    },
+    "MarkerData": {
+      "address": 138169000,
+      "kind": "data"
+    },
+    "Call_0802DFCC": {
+      "address": 134406093,
+      "kind": "thumb"
+    },
+    "Call_080161A0": {
+      "address": 134308257,
+      "kind": "thumb"
+    },
+    "Call_08000BAC": {
+      "address": 134220717,
+      "kind": "thumb"
+    }
+  }
+}

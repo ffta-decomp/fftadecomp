@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "GetRecordObject": {
+      "address": 135124809,
+      "kind": "thumb"
+    },
+    "CreateRecordSequence": {
+      "address": 135122917,
+      "kind": "thumb"
+    },
+    "PollRecordSequence": {
+      "address": 135117405,
+      "kind": "thumb"
+    }
+  }
+}

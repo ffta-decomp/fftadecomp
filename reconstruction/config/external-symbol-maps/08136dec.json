@@ -1,0 +1,25 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "keys": {
+      "address": 50331648,
+      "kind": "data"
+    },
+    "ctx": {
+      "address": 33616816,
+      "kind": "data"
+    },
+    "Draw": {
+      "address": 134225717,
+      "kind": "thumb"
+    },
+    "Fade": {
+      "address": 135559889,
+      "kind": "thumb"
+    },
+    "Service": {
+      "address": 135533889,
+      "kind": "thumb"
+    }
+  }
+}

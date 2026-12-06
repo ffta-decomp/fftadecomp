@@ -1,0 +1,29 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gSelectionRoot": {
+      "address": 33616952,
+      "kind": "data"
+    },
+    "gAbilityLists": {
+      "address": 139573892,
+      "kind": "data"
+    },
+    "gCatalogTexts": {
+      "address": 139814896,
+      "kind": "data"
+    },
+    "gItemNames": {
+      "address": 139617920,
+      "kind": "data"
+    },
+    "gRecordNames": {
+      "address": 139620932,
+      "kind": "data"
+    },
+    "ResolveEquipmentCategoryName": {
+      "address": 135050465,
+      "kind": "thumb"
+    }
+  }
+}

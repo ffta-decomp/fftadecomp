@@ -1,0 +1,29 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ReadCurrentSelectionWord": {
+      "address": 134539729,
+      "kind": "thumb"
+    },
+    "RemoveFirstPendingIdentifier": {
+      "address": 134448789,
+      "kind": "thumb"
+    },
+    "AllocateOperationContext": {
+      "address": 134531673,
+      "kind": "thumb"
+    },
+    "CompactPendingHalfwordsAndDispatch": {
+      "address": 135049853,
+      "kind": "thumb"
+    },
+    "FreeOperationContext": {
+      "address": 134531693,
+      "kind": "thumb"
+    },
+    "RefreshPendingIdentifierList": {
+      "address": 134538073,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gCurrentBattleSelection": {
+      "address": 33620472,
+      "kind": "data"
+    },
+    "AdvanceBattleSelection": {
+      "address": 135005277,
+      "kind": "thumb"
+    }
+  }
+}

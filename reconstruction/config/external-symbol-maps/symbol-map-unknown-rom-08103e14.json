@@ -1,0 +1,193 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "CreateVariantInitial": {
+      "address": 135136249,
+      "kind": "thumb"
+    },
+    "CleanupVariantInputs": {
+      "address": 135084213,
+      "kind": "thumb"
+    },
+    "PollVariantInitial": {
+      "address": 135136733,
+      "kind": "thumb"
+    },
+    "ShouldSkipVariantSequence": {
+      "address": 135084885,
+      "kind": "thumb"
+    },
+    "GetVariantActor": {
+      "address": 135124093,
+      "kind": "thumb"
+    },
+    "RestoreVariantActorPresentation": {
+      "address": 135127953,
+      "kind": "thumb"
+    },
+    "ReadVariantActorPosition": {
+      "address": 135118281,
+      "kind": "thumb"
+    },
+    "GetVariantTarget": {
+      "address": 135124133,
+      "kind": "thumb"
+    },
+    "ReadVariantActorDirection": {
+      "address": 135117961,
+      "kind": "thumb"
+    },
+    "CopyVariantOffsets": {
+      "address": 135545853,
+      "kind": "thumb"
+    },
+    "ReadVariantTargetDefinition": {
+      "address": 135124333,
+      "kind": "thumb"
+    },
+    "CreateVariantIndexedObject": {
+      "address": 135094233,
+      "kind": "thumb"
+    },
+    "CreateVariantObject": {
+      "address": 135093441,
+      "kind": "thumb"
+    },
+    "SetVariantObjectVariant": {
+      "address": 134287641,
+      "kind": "thumb"
+    },
+    "SetVariantObjectSortKey": {
+      "address": 134287449,
+      "kind": "thumb"
+    },
+    "SetVariantObjectFlag8": {
+      "address": 134287785,
+      "kind": "thumb"
+    },
+    "SetVariantObjectHidden": {
+      "address": 134287709,
+      "kind": "thumb"
+    },
+    "CreateVariantPositioned": {
+      "address": 135094425,
+      "kind": "thumb"
+    },
+    "SetVariantPositionedOption": {
+      "address": 135094677,
+      "kind": "thumb"
+    },
+    "CreateVariantStage": {
+      "address": 135134605,
+      "kind": "thumb"
+    },
+    "PollVariantPositioned": {
+      "address": 135094581,
+      "kind": "thumb"
+    },
+    "ReleaseVariantObject": {
+      "address": 134288425,
+      "kind": "thumb"
+    },
+    "CreateVariantActorSequence": {
+      "address": 135126889,
+      "kind": "thumb"
+    },
+    "ConfigureVariantRecord": {
+      "address": 135119149,
+      "kind": "thumb"
+    },
+    "IsVariantSequenceBusy": {
+      "address": 135105357,
+      "kind": "thumb"
+    },
+    "CountVariantTargets": {
+      "address": 135104601,
+      "kind": "thumb"
+    },
+    "ProjectVariantTarget": {
+      "address": 135124809,
+      "kind": "thumb"
+    },
+    "TestVariantTargetBit7": {
+      "address": 135124353,
+      "kind": "thumb"
+    },
+    "SetVariantObjectCoordinates": {
+      "address": 134285269,
+      "kind": "thumb"
+    },
+    "CreateVariantPalette": {
+      "address": 135087909,
+      "kind": "thumb"
+    },
+    "PollVariantPalette": {
+      "address": 135087989,
+      "kind": "thumb"
+    },
+    "CreateVariantSecondary": {
+      "address": 135122917,
+      "kind": "thumb"
+    },
+    "IsVariantActorFinished": {
+      "address": 135127621,
+      "kind": "thumb"
+    },
+    "PollVariantSecondary": {
+      "address": 135117405,
+      "kind": "thumb"
+    },
+    "VariantInitialResource": {
+      "address": 138015516,
+      "kind": "data"
+    },
+    "VariantOffsetTable": {
+      "address": 135568944,
+      "kind": "data"
+    },
+    "VariantIndexTwoObject": {
+      "address": 139471072,
+      "kind": "data"
+    },
+    "VariantSecondaryObject": {
+      "address": 139470384,
+      "kind": "data"
+    },
+    "VariantFirstPositioned": {
+      "address": 138015600,
+      "kind": "data"
+    },
+    "VariantInitialStage": {
+      "address": 138015784,
+      "kind": "data"
+    },
+    "VariantActorSequenceResource": {
+      "address": 138015780,
+      "kind": "data"
+    },
+    "VariantPaletteSequence": {
+      "address": 143959916,
+      "kind": "data"
+    },
+    "VariantTargetStage": {
+      "address": 138015792,
+      "kind": "data"
+    },
+    "VariantFollowupPositioned": {
+      "address": 138015648,
+      "kind": "data"
+    },
+    "VariantExtraPositioned": {
+      "address": 138015696,
+      "kind": "data"
+    },
+    "VariantExtraStage": {
+      "address": 138015800,
+      "kind": "data"
+    },
+    "VariantSecondaryRows": {
+      "address": 138015720,
+      "kind": "data"
+    }
+  }
+}

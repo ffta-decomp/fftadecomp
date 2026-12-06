@@ -1,0 +1,61 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gPreviewTemplate": {
+      "address": 143980508,
+      "kind": "data"
+    },
+    "gTileRenderers": {
+      "address": 50334176,
+      "kind": "data"
+    },
+    "gPreviewContext": {
+      "address": 50341912,
+      "kind": "data"
+    },
+    "CopyPreviewTemplate": {
+      "address": 134436217,
+      "kind": "thumb"
+    },
+    "GetPreviewTilePosition": {
+      "address": 134789349,
+      "kind": "thumb"
+    },
+    "RenderPreviewNumber": {
+      "address": 134781357,
+      "kind": "thumb"
+    },
+    "ReadUnitEquipmentValue16": {
+      "address": 135046037,
+      "kind": "thumb"
+    },
+    "RefreshAndReadUnitDerivedByte": {
+      "address": 135046673,
+      "kind": "thumb"
+    },
+    "ReadUnitEquipmentValue15": {
+      "address": 135046597,
+      "kind": "thumb"
+    },
+    "GetUnitStat20Capped": {
+      "address": 135046433,
+      "kind": "thumb"
+    },
+    "GetUnitStat22Capped": {
+      "address": 135046481,
+      "kind": "thumb"
+    },
+    "GetUnitStat24Capped": {
+      "address": 135046457,
+      "kind": "thumb"
+    },
+    "GetUnitStat26Capped": {
+      "address": 135046505,
+      "kind": "thumb"
+    },
+    "ReadUnitEquipmentValue14": {
+      "address": 135046529,
+      "kind": "thumb"
+    }
+  }
+}

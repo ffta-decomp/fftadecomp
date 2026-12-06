@@ -1,0 +1,21 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ProjectVisualTrajectory": {
+      "address": 134334853,
+      "kind": "thumb"
+    },
+    "NextVisualTrajectoryRandom": {
+      "address": 134227973,
+      "kind": "thumb"
+    },
+    "VisualTrajectoryRemainder": {
+      "address": 135539025,
+      "kind": "thumb"
+    },
+    "VisualTrajectoryDescriptor": {
+      "address": 137971040,
+      "kind": "data"
+    }
+  }
+}

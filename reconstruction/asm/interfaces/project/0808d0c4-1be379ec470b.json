@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "data_02001940": {
+      "address": 33560896,
+      "kind": "data"
+    },
+    "data_0851D180": {
+      "address": 139579776,
+      "kind": "data"
+    },
+    "func_08087D98": {
+      "address": 134774169,
+      "kind": "thumb"
+    }
+  }
+}

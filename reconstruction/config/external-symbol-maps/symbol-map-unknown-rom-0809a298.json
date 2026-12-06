@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ApplyActorVisualRegisters_080975DC": {
+      "address": 134837725,
+      "kind": "thumb"
+    }
+  }
+}

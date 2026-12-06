@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ReadDefinitionRecordDirection": {
+      "address": 135117961,
+      "kind": "thumb"
+    },
+    "ApplyDefinitionRecordSignedValue": {
+      "address": 135127341,
+      "kind": "thumb"
+    },
+    "ApplyMappedActorDefaultAction": {
+      "address": 135127869,
+      "kind": "thumb"
+    }
+  }
+}

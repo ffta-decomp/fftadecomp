@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "property": {
+      "address": 134907965,
+      "kind": "thumb"
+    }
+  }
+}

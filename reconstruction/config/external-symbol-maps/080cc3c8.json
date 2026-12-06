@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gProgressionRows": {
+      "address": 139627556,
+      "kind": "data"
+    }
+  }
+}

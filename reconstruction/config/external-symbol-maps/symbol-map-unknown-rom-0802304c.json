@@ -1,0 +1,25 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ReadMenuMode": {
+      "address": 135042473,
+      "kind": "thumb"
+    },
+    "UpdateMenuTransition": {
+      "address": 135033521,
+      "kind": "thumb"
+    },
+    "TriggerMenuTransition": {
+      "address": 134237249,
+      "kind": "thumb"
+    },
+    "gTransitionGroup": {
+      "address": 50341648,
+      "kind": "data"
+    },
+    "gTransitionTimer": {
+      "address": 50342048,
+      "kind": "data"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "AllocateRecordWorkspace": {
+      "address": 134260309,
+      "kind": "thumb"
+    },
+    "FreeRecordWorkspace": {
+      "address": 134260329,
+      "kind": "thumb"
+    },
+    "GetActorRecordRegistry": {
+      "address": 134835581,
+      "kind": "thumb"
+    },
+    "CaptureActorRecordAddresses": {
+      "address": 134847753,
+      "kind": "thumb"
+    }
+  }
+}

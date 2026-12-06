@@ -1,0 +1,101 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "CreateAlternatingInitial": {
+      "address": 135136249,
+      "kind": "thumb"
+    },
+    "CleanupAlternatingInputs": {
+      "address": 135084213,
+      "kind": "thumb"
+    },
+    "PollAlternatingInitial": {
+      "address": 135136733,
+      "kind": "thumb"
+    },
+    "CountAlternatingRecordEntries": {
+      "address": 135124117,
+      "kind": "thumb"
+    },
+    "CreateAlternatingActorSequence": {
+      "address": 135126889,
+      "kind": "thumb"
+    },
+    "ProjectAlternatingActor": {
+      "address": 135118281,
+      "kind": "thumb"
+    },
+    "CreateAlternatingProjected": {
+      "address": 135094425,
+      "kind": "thumb"
+    },
+    "CreateAlternatingStage": {
+      "address": 135134605,
+      "kind": "thumb"
+    },
+    "PollAlternatingProjected": {
+      "address": 135094581,
+      "kind": "thumb"
+    },
+    "SetAlternatingActorPhase": {
+      "address": 135127997,
+      "kind": "thumb"
+    },
+    "CancelAlternatingActorSequence": {
+      "address": 135117393,
+      "kind": "thumb"
+    },
+    "ReplaceAlternatingActorSequence": {
+      "address": 135128309,
+      "kind": "thumb"
+    },
+    "CreateAlternatingSequence": {
+      "address": 135087909,
+      "kind": "thumb"
+    },
+    "CountAlternatingTargets": {
+      "address": 135104601,
+      "kind": "thumb"
+    },
+    "GetAlternatingTarget": {
+      "address": 135124133,
+      "kind": "thumb"
+    },
+    "AlternatingTargetChild": {
+      "address": 135223057,
+      "kind": "thumb"
+    },
+    "CreateAlternatingTask": {
+      "address": 134241133,
+      "kind": "thumb"
+    },
+    "PollAlternatingChildren": {
+      "address": 135136625,
+      "kind": "thumb"
+    },
+    "PollAlternatingSequence": {
+      "address": 135087989,
+      "kind": "thumb"
+    },
+    "TouchAlternatingTarget": {
+      "address": 135118845,
+      "kind": "thumb"
+    },
+    "IsAlternatingActionBusy": {
+      "address": 135105357,
+      "kind": "thumb"
+    },
+    "CreateAlternatingMotion": {
+      "address": 135122917,
+      "kind": "thumb"
+    },
+    "IsAlternatingActorFinished": {
+      "address": 135127537,
+      "kind": "thumb"
+    },
+    "PollAlternatingMotion": {
+      "address": 135117405,
+      "kind": "thumb"
+    }
+  }
+}

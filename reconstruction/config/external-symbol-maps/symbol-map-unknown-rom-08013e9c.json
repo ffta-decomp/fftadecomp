@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "DecodeRecordPayload": {
+      "address": 134239293,
+      "kind": "thumb"
+    },
+    "ExpandRecordA": {
+      "address": 134299425,
+      "kind": "thumb"
+    },
+    "ExpandRecordB": {
+      "address": 134299773,
+      "kind": "thumb"
+    }
+  }
+}

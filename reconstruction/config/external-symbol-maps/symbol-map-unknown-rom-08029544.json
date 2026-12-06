@@ -1,0 +1,45 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gBattleStateFlags": {
+      "address": 50334016,
+      "kind": "data"
+    },
+    "gTurnSelectionWorkspace": {
+      "address": 33616952,
+      "kind": "data"
+    },
+    "gSelectionOutput": {
+      "address": 50333872,
+      "kind": "data"
+    },
+    "gSelectionState": {
+      "address": 50334096,
+      "kind": "data"
+    },
+    "gFirstSelectionCallback": {
+      "address": 134384533,
+      "kind": "data"
+    },
+    "gSecondSelectionCallback": {
+      "address": 134384553,
+      "kind": "data"
+    },
+    "AllocateSelectionMemory": {
+      "address": 134241025,
+      "kind": "thumb"
+    },
+    "ConfigureSelectionRecord": {
+      "address": 134289229,
+      "kind": "thumb"
+    },
+    "SetSelectionState": {
+      "address": 134296477,
+      "kind": "thumb"
+    },
+    "SetSelectionCallbacks": {
+      "address": 134296581,
+      "kind": "thumb"
+    }
+  }
+}

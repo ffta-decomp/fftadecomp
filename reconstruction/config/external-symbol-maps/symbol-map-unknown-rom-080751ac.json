@@ -1,0 +1,61 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "SceneDisplayRoot": {
+      "address": 50341912,
+      "kind": "data"
+    },
+    "PanelBufferState": {
+      "address": 50341696,
+      "kind": "data"
+    },
+    "PanelLayouts": {
+      "address": 50334176,
+      "kind": "data"
+    },
+    "ResourceScratch": {
+      "address": 33569968,
+      "kind": "data"
+    },
+    "UnitMenuLabels": {
+      "address": 139880624,
+      "kind": "data"
+    },
+    "ConfigureUnitPanel": {
+      "address": 134783593,
+      "kind": "thumb"
+    },
+    "NativeCpuSet": {
+      "address": 135534701,
+      "kind": "thumb"
+    },
+    "GetWindowCell": {
+      "address": 134789349,
+      "kind": "thumb"
+    },
+    "DrawWindowTileRun": {
+      "address": 134789057,
+      "kind": "thumb"
+    },
+    "DrawUnitMenuLabel": {
+      "address": 134304017,
+      "kind": "thumb"
+    },
+    "RenderUnitPanelFrame": {
+      "address": 134308677,
+      "kind": "thumb"
+    },
+    "FillUnitPanelRows": {
+      "address": 134309217,
+      "kind": "thumb"
+    },
+    "LoadUnitPanelResource": {
+      "address": 134317349,
+      "kind": "thumb"
+    },
+    "WriteUnitPanelTiles": {
+      "address": 134436473,
+      "kind": "thumb"
+    }
+  }
+}

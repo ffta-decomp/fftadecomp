@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "EwramSceneState": {
+      "address": 33554432,
+      "kind": "data"
+    },
+    "LookupSceneScriptRecord": {
+      "address": 134257173,
+      "kind": "thumb"
+    },
+    "UnsignedRemainder": {
+      "address": 135539497,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "DrawA": {
+      "address": 134225137,
+      "kind": "thumb"
+    },
+    "DrawB": {
+      "address": 134225717,
+      "kind": "thumb"
+    },
+    "Position": {
+      "address": 134530953,
+      "kind": "thumb"
+    },
+    "Modulo": {
+      "address": 135539025,
+      "kind": "thumb"
+    },
+    "g_control_flags_03000940": {
+      "address": 50334016,
+      "kind": "data"
+    },
+    "gMenuRecordList": {
+      "address": 50335280,
+      "kind": "data"
+    },
+    "data_03002818": {
+      "address": 50341912,
+      "kind": "data"
+    },
+    "data_08393CA2": {
+      "address": 137968802,
+      "kind": "data"
+    },
+    "data_08393CD2": {
+      "address": 137968850,
+      "kind": "data"
+    },
+    "data_08393E9E": {
+      "address": 137969310,
+      "kind": "data"
+    },
+    "data_08393EA6": {
+      "address": 137969318,
+      "kind": "data"
+    },
+    "data_08393EAE": {
+      "address": 137969326,
+      "kind": "data"
+    },
+    "data_08393EBC": {
+      "address": 137969340,
+      "kind": "data"
+    },
+    "data_08393EE2": {
+      "address": 137969378,
+      "kind": "data"
+    },
+    "data_08393EEA": {
+      "address": 137969386,
+      "kind": "data"
+    },
+    "data_08393EFE": {
+      "address": 137969406,
+      "kind": "data"
+    }
+  }
+}

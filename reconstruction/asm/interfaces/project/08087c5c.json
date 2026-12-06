@@ -1,0 +1,69 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "SignedModulo": {
+      "address": 135539025,
+      "kind": "thumb"
+    },
+    "ApplyUnitJob": {
+      "address": 135040037,
+      "kind": "thumb"
+    },
+    "BiosCpuSet": {
+      "address": 135534701,
+      "kind": "thumb"
+    },
+    "OriginalGameState": {
+      "address": 33554432,
+      "kind": "data"
+    },
+    "memcpy": {
+      "address": 135545853,
+      "kind": "thumb"
+    },
+    "UnitAreaInitializers": {
+      "address": 137811128,
+      "kind": "data"
+    },
+    "_call_via_r2": {
+      "address": 135537229,
+      "kind": "thumb"
+    },
+    "_call_via_r3": {
+      "address": 135537233,
+      "kind": "thumb"
+    },
+    "ThresholdRows08087C5C": {
+      "address": 139621336,
+      "kind": "data"
+    },
+    "PortraitVariantRows08087C5C": {
+      "address": 137969420,
+      "kind": "data"
+    },
+    "RetailCall_081443FC": {
+      "address": 135545853,
+      "kind": "thumb"
+    },
+    "UnitField01AboveOne": {
+      "address": 135037309,
+      "kind": "thumb"
+    },
+    "ReadUnitRecordPropertyAndSlot": {
+      "address": 134357561,
+      "kind": "thumb"
+    },
+    "BattleStateDependency_00005318": {
+      "address": 134239001,
+      "kind": "thumb"
+    },
+    "data_083B5A5C": {
+      "address": 138107484,
+      "kind": "data"
+    },
+    "data_02003CB0": {
+      "address": 33569968,
+      "kind": "data"
+    }
+  }
+}

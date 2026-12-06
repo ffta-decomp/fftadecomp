@@ -1,0 +1,125 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "CopyBytes": {
+      "address": 135545853,
+      "kind": "thumb"
+    },
+    "CreateSceneObject": {
+      "address": 135093441,
+      "kind": "thumb"
+    },
+    "EnableDefinitionResourceFlagEight": {
+      "address": 134287769,
+      "kind": "thumb"
+    },
+    "GetActorActionOutput": {
+      "address": 135123793,
+      "kind": "thumb"
+    },
+    "PollAndReleaseDefinitionWorkset": {
+      "address": 135094053,
+      "kind": "thumb"
+    },
+    "PollScenePrelude": {
+      "address": 135101117,
+      "kind": "thumb"
+    },
+    "ReadActorCoordinates": {
+      "address": 135118281,
+      "kind": "thumb"
+    },
+    "RestoreActorMotionPresentation": {
+      "address": 135127953,
+      "kind": "thumb"
+    },
+    "RestoreSceneStage": {
+      "address": 135083481,
+      "kind": "thumb"
+    },
+    "RetailCall_08011198": {
+      "address": 134287769,
+      "kind": "thumb"
+    },
+    "RetailCall_080D35D8": {
+      "address": 135083481,
+      "kind": "thumb"
+    },
+    "RetailCall_080D5CC0": {
+      "address": 135093441,
+      "kind": "thumb"
+    },
+    "RetailCall_080D5F24": {
+      "address": 135094053,
+      "kind": "thumb"
+    },
+    "RetailCall_080D7A70": {
+      "address": 135101041,
+      "kind": "thumb"
+    },
+    "RetailCall_080D7ABC": {
+      "address": 135101117,
+      "kind": "thumb"
+    },
+    "RetailCall_080DBDC8": {
+      "address": 135118281,
+      "kind": "thumb"
+    },
+    "RetailCall_080DD34C": {
+      "address": 135123789,
+      "kind": "thumb"
+    },
+    "RetailCall_080DD350": {
+      "address": 135123793,
+      "kind": "thumb"
+    },
+    "RetailCall_080DE390": {
+      "address": 135127953,
+      "kind": "thumb"
+    },
+    "RetailCall_080DFD8C": {
+      "address": 135134605,
+      "kind": "thumb"
+    },
+    "RetailCall_081443FC": {
+      "address": 135545853,
+      "kind": "thumb"
+    },
+    "RetainActorRecord": {
+      "address": 135123789,
+      "kind": "thumb"
+    },
+    "StartSceneOverlay": {
+      "address": 135134605,
+      "kind": "thumb"
+    },
+    "StartScenePrelude": {
+      "address": 135101041,
+      "kind": "thumb"
+    },
+    "gActorEffect": {
+      "address": 139438756,
+      "kind": "data"
+    },
+    "gActorParameters": {
+      "address": 135569354,
+      "kind": "data"
+    },
+    "gEndFrames": {
+      "address": 135569351,
+      "kind": "data"
+    },
+    "gOverlay": {
+      "address": 138048356,
+      "kind": "data"
+    },
+    "gPrelude": {
+      "address": 138048332,
+      "kind": "data"
+    },
+    "gStartFrames": {
+      "address": 135569348,
+      "kind": "data"
+    }
+  }
+}

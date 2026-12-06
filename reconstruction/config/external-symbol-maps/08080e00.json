@@ -1,0 +1,21 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "RetailCall_0808b8e4": {
+      "address": 134789349,
+      "kind": "thumb"
+    },
+    "RetailCall_0804c7a0": {
+      "address": 134530977,
+      "kind": "thumb"
+    },
+    "JobMenuOwner": {
+      "address": 50341912,
+      "kind": "data"
+    },
+    "JobMenuResources": {
+      "address": 50335280,
+      "kind": "data"
+    }
+  }
+}

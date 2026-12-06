@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "AbilityProperty": {
+      "address": 135056721,
+      "kind": "thumb"
+    },
+    "data_08553E70": {
+      "address": 139804272,
+      "kind": "data"
+    }
+  }
+}

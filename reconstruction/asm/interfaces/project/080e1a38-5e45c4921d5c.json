@@ -1,0 +1,113 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ReadActorDirection": {
+      "address": 135117961,
+      "kind": "thumb"
+    },
+    "ReadActorPosition": {
+      "address": 135118281,
+      "kind": "thumb"
+    },
+    "SetActorAction": {
+      "address": 135127309,
+      "kind": "thumb"
+    },
+    "CreateActorChild": {
+      "address": 135133089,
+      "kind": "thumb"
+    },
+    "SetFollowupDelay": {
+      "address": 135133521,
+      "kind": "thumb"
+    },
+    "CreateTransition": {
+      "address": 135128241,
+      "kind": "thumb"
+    },
+    "RestoreActorAction": {
+      "address": 135127953,
+      "kind": "thumb"
+    },
+    "PollActorChild": {
+      "address": 135117405,
+      "kind": "thumb"
+    },
+    "ConfigureEffectBackground": {
+      "address": 135098913,
+      "kind": "thumb"
+    },
+    "CreateSequenceTask": {
+      "address": 135085725,
+      "kind": "thumb"
+    },
+    "CreateSecondaryTask": {
+      "address": 135087877,
+      "kind": "thumb"
+    },
+    "CreateOverlayTask": {
+      "address": 135134605,
+      "kind": "thumb"
+    },
+    "PollStageHandleArray": {
+      "address": 135088349,
+      "kind": "thumb"
+    },
+    "PollSequenceTask": {
+      "address": 135085833,
+      "kind": "thumb"
+    },
+    "GetDisplayShadowHighBitMask": {
+      "address": 134231465,
+      "kind": "thumb"
+    },
+    "CpuSet": {
+      "address": 135534701,
+      "kind": "thumb"
+    },
+    "CpuFastSet": {
+      "address": 135534697,
+      "kind": "thumb"
+    },
+    "gStageFourFirstDescriptors": {
+      "address": 137976764,
+      "kind": "data"
+    },
+    "gStageFourSecondDescriptors": {
+      "address": 137976784,
+      "kind": "data"
+    },
+    "data_08149C44": {
+      "address": 135568452,
+      "kind": "data"
+    },
+    "data_08149C74": {
+      "address": 135568500,
+      "kind": "data"
+    },
+    "data_08149C54": {
+      "address": 135568468,
+      "kind": "data"
+    },
+    "data_088F58E0": {
+      "address": 143612128,
+      "kind": "data"
+    },
+    "data_0894D69C": {
+      "address": 143971996,
+      "kind": "data"
+    },
+    "data_08395ADC": {
+      "address": 137976540,
+      "kind": "data"
+    },
+    "data_03000940": {
+      "address": 50334016,
+      "kind": "data"
+    },
+    "data_03003920": {
+      "address": 50346272,
+      "kind": "data"
+    }
+  }
+}

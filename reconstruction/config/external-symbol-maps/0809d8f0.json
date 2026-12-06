@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ReadUnitField": {
+      "address": 135036581,
+      "kind": "thumb"
+    }
+  }
+}

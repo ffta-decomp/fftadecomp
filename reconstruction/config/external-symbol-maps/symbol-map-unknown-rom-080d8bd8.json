@@ -1,0 +1,21 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "GetRecordPositionReference": {
+      "address": 134907917,
+      "kind": "thumb"
+    },
+    "ReadMapCellPrimaryByte": {
+      "address": 134335513,
+      "kind": "thumb"
+    },
+    "ProjectMapCellCoordinates": {
+      "address": 134335097,
+      "kind": "thumb"
+    },
+    "ProjectBattlePoint": {
+      "address": 134334745,
+      "kind": "thumb"
+    }
+  }
+}

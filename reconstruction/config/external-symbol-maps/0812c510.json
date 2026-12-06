@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "CreateSceneGroup": {
+      "address": 135404429,
+      "kind": "thumb"
+    },
+    "GameImageTransitionCallback": {
+      "address": 135447225,
+      "kind": "thumb"
+    }
+  }
+}

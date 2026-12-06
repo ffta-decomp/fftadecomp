@@ -1,0 +1,29 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "QueryActionRecord": {
+      "address": 135124613,
+      "kind": "thumb"
+    },
+    "ResolveRecordActor": {
+      "address": 135123789,
+      "kind": "thumb"
+    },
+    "ReadActorFlags": {
+      "address": 135124765,
+      "kind": "thumb"
+    },
+    "ResolveActionActor": {
+      "address": 135123793,
+      "kind": "thumb"
+    },
+    "UpdateActorActionAutomatic": {
+      "address": 134849241,
+      "kind": "thumb"
+    },
+    "ApplyDefaultActorAction": {
+      "address": 135127869,
+      "kind": "thumb"
+    }
+  }
+}

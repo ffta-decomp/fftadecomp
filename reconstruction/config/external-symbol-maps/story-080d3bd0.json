@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "InitializeSequenceRamp": {
+      "address": 135136777,
+      "kind": "thumb"
+    },
+    "sequenceDisplayShadow": {
+      "address": 50334016,
+      "kind": "data"
+    }
+  }
+}

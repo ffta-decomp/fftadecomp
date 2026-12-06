@@ -1,0 +1,25 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ReadSceneSelectionPair": {
+      "address": 134342357,
+      "kind": "thumb"
+    },
+    "ApplyScenePaletteBank": {
+      "address": 134325293,
+      "kind": "thumb"
+    },
+    "ReadSceneSelectionIndex": {
+      "address": 134339481,
+      "kind": "thumb"
+    },
+    "ApplySceneSelectionIndex": {
+      "address": 134339621,
+      "kind": "thumb"
+    },
+    "gScenePaletteBuffer": {
+      "address": 50346080,
+      "kind": "data"
+    }
+  }
+}

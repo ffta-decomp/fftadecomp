@@ -1,0 +1,37 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "AdvanceSceneStep": {
+      "address": 134248181,
+      "kind": "thumb"
+    },
+    "IsSceneStepComplete": {
+      "address": 134248597,
+      "kind": "thumb"
+    },
+    "AdvanceSceneHeightSample": {
+      "address": 135429269,
+      "kind": "thumb"
+    },
+    "ReadMapCellPrimaryByte": {
+      "address": 134335513,
+      "kind": "thumb"
+    },
+    "UpdateBattlePendingHandleFlags": {
+      "address": 134849905,
+      "kind": "thumb"
+    },
+    "QueryActorSequenceIndex": {
+      "address": 134849853,
+      "kind": "thumb"
+    },
+    "SelectSceneUnitModeByDistance": {
+      "address": 135426945,
+      "kind": "thumb"
+    },
+    "SetActorSequenceCursor": {
+      "address": 134849841,
+      "kind": "thumb"
+    }
+  }
+}

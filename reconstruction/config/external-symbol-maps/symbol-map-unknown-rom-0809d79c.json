@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "IsBattleCellPresent": {
+      "address": 134335613,
+      "kind": "thumb"
+    },
+    "ReadMapCellPrimaryByte": {
+      "address": 134335513,
+      "kind": "thumb"
+    }
+  }
+}

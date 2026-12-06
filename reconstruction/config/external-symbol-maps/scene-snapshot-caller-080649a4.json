@@ -1,0 +1,29 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "live_save": {
+      "address": 33554432,
+      "kind": "data"
+    },
+    "snapshot_save": {
+      "address": 33569968,
+      "kind": "data"
+    },
+    "controller": {
+      "address": 33616976,
+      "kind": "data"
+    },
+    "PrepareSaveSlot": {
+      "address": 135508181,
+      "kind": "thumb"
+    },
+    "SetGameFlagInBuffer": {
+      "address": 135042573,
+      "kind": "thumb"
+    },
+    "copy_options": {
+      "address": 137811132,
+      "kind": "data"
+    }
+  }
+}

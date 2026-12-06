@@ -1,0 +1,133 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "HasAlternatePanel": {
+      "address": 135037593,
+      "kind": "thumb"
+    },
+    "ResetAlternatePanel": {
+      "address": 134400501,
+      "kind": "thumb"
+    },
+    "GetPalette": {
+      "address": 135051909,
+      "kind": "thumb"
+    },
+    "GetSubpalette": {
+      "address": 135051965,
+      "kind": "thumb"
+    },
+    "CopyData": {
+      "address": 135537233,
+      "kind": "thumb"
+    },
+    "ClearData": {
+      "address": 135537229,
+      "kind": "thumb"
+    },
+    "ReadPanelUnitProperty": {
+      "address": 135036581,
+      "kind": "thumb"
+    },
+    "GetPanelMetrics": {
+      "address": 134396481,
+      "kind": "thumb"
+    },
+    "BuildMetricGlyphs": {
+      "address": 134399525,
+      "kind": "thumb"
+    },
+    "GetTransferContext": {
+      "address": 134396425,
+      "kind": "thumb"
+    },
+    "CopyToVram": {
+      "address": 134220509,
+      "kind": "thumb"
+    },
+    "DrawPanelValue": {
+      "address": 134399297,
+      "kind": "thumb"
+    },
+    "DrawPanelSmallValue": {
+      "address": 134399433,
+      "kind": "thumb"
+    },
+    "AddUnitDecoration": {
+      "address": 134399969,
+      "kind": "thumb"
+    },
+    "AddPanelDecoration": {
+      "address": 134400601,
+      "kind": "thumb"
+    },
+    "CopyPanelMap": {
+      "address": 134220717,
+      "kind": "thumb"
+    },
+    "GetUnitGraphicsBytes": {
+      "address": 135051273,
+      "kind": "thumb"
+    },
+    "Remainder": {
+      "address": 135539497,
+      "kind": "thumb"
+    },
+    "Quotient": {
+      "address": 135539377,
+      "kind": "thumb"
+    },
+    "GetUnitOverlay": {
+      "address": 135051561,
+      "kind": "thumb"
+    },
+    "DecodeUnitGraphics": {
+      "address": 135051369,
+      "kind": "thumb"
+    },
+    "HasStatusBit15": {
+      "address": 135037505,
+      "kind": "thumb"
+    },
+    "GetUnitPaletteId": {
+      "address": 135051201,
+      "kind": "thumb"
+    },
+    "DecodeUnitPalette": {
+      "address": 135051477,
+      "kind": "thumb"
+    },
+    "gCopyMethod": {
+      "address": 137811132,
+      "kind": "data"
+    },
+    "gClearMethod": {
+      "address": 137811128,
+      "kind": "data"
+    },
+    "gPanelPalette": {
+      "address": 50346400,
+      "kind": "data"
+    },
+    "gPanelAccent": {
+      "address": 50346488,
+      "kind": "data"
+    },
+    "gPanelStorage": {
+      "address": 33616960,
+      "kind": "data"
+    },
+    "gPanelAssets": {
+      "address": 50333872,
+      "kind": "data"
+    },
+    "data_083BD948": {
+      "address": 138139976,
+      "kind": "data"
+    },
+    "data_083BD78C": {
+      "address": 138139532,
+      "kind": "data"
+    }
+  }
+}

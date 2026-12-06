@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "CreateTaskInCurrentGroup": {
+      "address": 134241133,
+      "kind": "thumb"
+    },
+    "ActorParameterCallback": {
+      "address": 135128605,
+      "kind": "thumb"
+    }
+  }
+}

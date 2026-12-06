@@ -1,0 +1,53 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gContinuationState": {
+      "address": 33587560,
+      "kind": "data"
+    },
+    "gDisplayShadowControl": {
+      "address": 50334016,
+      "kind": "data"
+    },
+    "gClearBytes": {
+      "address": 137811128,
+      "kind": "data"
+    },
+    "IsPreviousChannel0Available": {
+      "address": 134342217,
+      "kind": "thumb"
+    },
+    "IsPreviousChannel1Available": {
+      "address": 134342233,
+      "kind": "thumb"
+    },
+    "ConfigureBgLayer": {
+      "address": 134341721,
+      "kind": "thumb"
+    },
+    "GetDisplayShadowHighBitMask": {
+      "address": 134231465,
+      "kind": "thumb"
+    },
+    "CallBufferCallback": {
+      "address": 135537229,
+      "kind": "thumb"
+    },
+    "ResetContinuationBuffers": {
+      "address": 134338873,
+      "kind": "thumb"
+    },
+    "AlignContinuationCoordinates": {
+      "address": 134338793,
+      "kind": "thumb"
+    },
+    "CreateBattleRangeRequest": {
+      "address": 135561177,
+      "kind": "thumb"
+    },
+    "data_02003CB0": {
+      "address": 33569968,
+      "kind": "data"
+    }
+  }
+}

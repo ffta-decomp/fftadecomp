@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "SceneSelectorCategoryTable": {
+      "address": 137960612,
+      "kind": "data"
+    }
+  }
+}

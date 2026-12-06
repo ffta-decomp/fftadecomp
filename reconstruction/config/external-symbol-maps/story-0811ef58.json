@@ -1,0 +1,93 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "shadow": {
+      "address": 50334016,
+      "kind": "data"
+    },
+    "timeline": {
+      "address": 138048772,
+      "kind": "data"
+    },
+    "BeginPrelude": {
+      "address": 135101041,
+      "kind": "thumb"
+    },
+    "PollPrelude": {
+      "address": 135101117,
+      "kind": "thumb"
+    },
+    "Setup": {
+      "address": 135088637,
+      "kind": "thumb"
+    },
+    "SetupBg": {
+      "address": 134266149,
+      "kind": "thumb"
+    },
+    "StartRaster": {
+      "address": 135088997,
+      "kind": "thumb"
+    },
+    "PlaneMask": {
+      "address": 134231465,
+      "kind": "thumb"
+    },
+    "SetRaster": {
+      "address": 134266277,
+      "kind": "thumb"
+    },
+    "StartSeq": {
+      "address": 135087877,
+      "kind": "thumb"
+    },
+    "StartBg": {
+      "address": 135085725,
+      "kind": "thumb"
+    },
+    "InterpInit": {
+      "address": 135136777,
+      "kind": "thumb"
+    },
+    "InterpStep": {
+      "address": 135136845,
+      "kind": "thumb"
+    },
+    "InterpDone": {
+      "address": 135136913,
+      "kind": "thumb"
+    },
+    "PollRing": {
+      "address": 135136625,
+      "kind": "thumb"
+    },
+    "Scroll": {
+      "address": 134265865,
+      "kind": "thumb"
+    },
+    "CreateChild": {
+      "address": 134241133,
+      "kind": "thumb"
+    },
+    "PollSeq": {
+      "address": 135087989,
+      "kind": "thumb"
+    },
+    "PollBg": {
+      "address": 135085833,
+      "kind": "thumb"
+    },
+    "StopRaster": {
+      "address": 135089429,
+      "kind": "thumb"
+    },
+    "EndScene": {
+      "address": 135086113,
+      "kind": "thumb"
+    },
+    "PlaneDisable": {
+      "address": 134231505,
+      "kind": "thumb"
+    }
+  }
+}

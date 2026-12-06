@@ -1,0 +1,45 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ResolveSceneUnitByEncodedId": {
+      "address": 135404725,
+      "kind": "thumb"
+    },
+    "FindUnitPoolRecordById": {
+      "address": 135037901,
+      "kind": "thumb"
+    },
+    "GetContentConsumerContext": {
+      "address": 134835581,
+      "kind": "thumb"
+    },
+    "FindExistingActor": {
+      "address": 134845793,
+      "kind": "thumb"
+    },
+    "ReadCurrentContentIndex": {
+      "address": 134258713,
+      "kind": "thumb"
+    },
+    "FindSceneUnitByStatusPriority": {
+      "address": 135414329,
+      "kind": "thumb"
+    },
+    "DetermineSceneFacing": {
+      "address": 135416525,
+      "kind": "thumb"
+    },
+    "FindOrCreateBattleActor": {
+      "address": 134816833,
+      "kind": "thumb"
+    },
+    "SetUnitStateEDBit7": {
+      "address": 135062401,
+      "kind": "thumb"
+    },
+    "ReapplySceneActorState": {
+      "address": 135415569,
+      "kind": "thumb"
+    }
+  }
+}

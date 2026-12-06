@@ -1,0 +1,25 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "NativeMenuRoot": {
+      "address": 33616972,
+      "kind": "data"
+    },
+    "NativeMenuClear": {
+      "address": 137811128,
+      "kind": "data"
+    },
+    "AllocateNativeMenuStorage": {
+      "address": 134359105,
+      "kind": "thumb"
+    },
+    "CreateNativeTaskGroupStorage": {
+      "address": 134241301,
+      "kind": "thumb"
+    },
+    "_call_via_r2": {
+      "address": 135537229,
+      "kind": "thumb"
+    }
+  }
+}

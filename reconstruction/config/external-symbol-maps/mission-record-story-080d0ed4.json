@@ -1,0 +1,29 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gRetentionMissionDefinitions": {
+      "address": 139832908,
+      "kind": "data"
+    },
+    "gRetentionMissionNodes": {
+      "address": 33564104,
+      "kind": "data"
+    },
+    "gRetentionMissionRuntime": {
+      "address": 33554432,
+      "kind": "data"
+    },
+    "gRetentionMissionClear": {
+      "address": 137811128,
+      "kind": "data"
+    },
+    "DetachMissionAssignments": {
+      "address": 135065881,
+      "kind": "thumb"
+    },
+    "_call_via_r2": {
+      "address": 135537229,
+      "kind": "thumb"
+    }
+  }
+}

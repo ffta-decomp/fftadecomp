@@ -1,0 +1,29 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gUnitTaskContext": {
+      "address": 33616960,
+      "kind": "data"
+    },
+    "PrepareUnitTaskTransfer": {
+      "address": 134399789,
+      "kind": "thumb"
+    },
+    "RemoveGroupEntry": {
+      "address": 134355925,
+      "kind": "thumb"
+    },
+    "DestroyGroup": {
+      "address": 134355797,
+      "kind": "thumb"
+    },
+    "ClearPoolFirstWord": {
+      "address": 134246797,
+      "kind": "thumb"
+    },
+    "FreeGlobalPoolBytes": {
+      "address": 134359125,
+      "kind": "thumb"
+    }
+  }
+}

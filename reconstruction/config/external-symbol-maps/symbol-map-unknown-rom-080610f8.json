@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ApplyMenuContent": {
+      "address": 134290225,
+      "kind": "thumb"
+    },
+    "SetMenuContentClass": {
+      "address": 134296477,
+      "kind": "thumb"
+    }
+  }
+}

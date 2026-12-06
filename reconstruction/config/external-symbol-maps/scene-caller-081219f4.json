@@ -1,0 +1,33 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gScene171Root": {
+      "address": 33642956,
+      "kind": "data"
+    },
+    "gScene171Supervisor": {
+      "address": 33616784,
+      "kind": "data"
+    },
+    "GetSceneTaskPayload": {
+      "address": 134241277,
+      "kind": "thumb"
+    },
+    "InitializeContentSelection": {
+      "address": 134257405,
+      "kind": "thumb"
+    },
+    "GetContentFlag21F": {
+      "address": 134258621,
+      "kind": "thumb"
+    },
+    "CopySaveHalfword2194To2192AndSetFlag21F": {
+      "address": 134258641,
+      "kind": "thumb"
+    },
+    "CreateSceneScriptTask_0812237C": {
+      "address": 135406461,
+      "kind": "thumb"
+    }
+  }
+}

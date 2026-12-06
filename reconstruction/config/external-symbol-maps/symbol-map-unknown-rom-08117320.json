@@ -1,0 +1,113 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "CleanupDefinitionInputs": {
+      "address": 135084213,
+      "kind": "thumb"
+    },
+    "CreateDefinitionEffectTask": {
+      "address": 135136249,
+      "kind": "thumb"
+    },
+    "PollDefinitionEffect": {
+      "address": 135136733,
+      "kind": "thumb"
+    },
+    "IsDefinitionRecordEmpty": {
+      "address": 135084885,
+      "kind": "thumb"
+    },
+    "ReadDefinitionTargetCount": {
+      "address": 135124117,
+      "kind": "thumb"
+    },
+    "GetActorNestedRecord": {
+      "address": 135124093,
+      "kind": "thumb"
+    },
+    "SetNestedRecordCurrentValue": {
+      "address": 135127309,
+      "kind": "thumb"
+    },
+    "SelectActorFlag256": {
+      "address": 135127997,
+      "kind": "thumb"
+    },
+    "CreateOppositePhaseChild": {
+      "address": 134241133,
+      "kind": "thumb"
+    },
+    "CreateSequenceStage": {
+      "address": 135134605,
+      "kind": "thumb"
+    },
+    "PollAndReleaseChild": {
+      "address": 135136541,
+      "kind": "thumb"
+    },
+    "CreateSelectorTask": {
+      "address": 135212609,
+      "kind": "thumb"
+    },
+    "PollSelectorTask": {
+      "address": 135205393,
+      "kind": "thumb"
+    },
+    "QueryDefinitionTargetCount": {
+      "address": 135104601,
+      "kind": "thumb"
+    },
+    "RestoreActorMotionPresentation": {
+      "address": 135127953,
+      "kind": "thumb"
+    },
+    "GetDefinitionTarget": {
+      "address": 135124133,
+      "kind": "thumb"
+    },
+    "PollDefinitionTaskArray": {
+      "address": 135136625,
+      "kind": "thumb"
+    },
+    "SelectDefinitionViewport": {
+      "address": 135118845,
+      "kind": "thumb"
+    },
+    "QuerySequenceReadiness": {
+      "address": 135105357,
+      "kind": "thumb"
+    },
+    "CreateTargetMotion": {
+      "address": 135122917,
+      "kind": "thumb"
+    },
+    "PollNestedRecordHandles": {
+      "address": 135127537,
+      "kind": "thumb"
+    },
+    "PollAndReleaseMotion": {
+      "address": 135117405,
+      "kind": "thumb"
+    },
+    "RunInitialRecordChild": {
+      "address": 135360409,
+      "kind": "thumb"
+    },
+    "RunDirectionalTargetChild": {
+      "address": 135360973,
+      "kind": "thumb"
+    },
+    "gTargetOpeningStage": {
+      "address": 138039404,
+      "kind": "data"
+    },
+    "gTargetSequenceStage": {
+      "address": 138039508,
+      "kind": "data"
+    },
+    "gTargetMotionStage": {
+      "address": 138039488,
+      "kind": "data"
+    }
+  }
+}

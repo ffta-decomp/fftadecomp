@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "TargetExclusionPredicate": {
+      "address": 135037569,
+      "kind": "thumb"
+    },
+    "UnitModePredicate": {
+      "address": 135037505,
+      "kind": "thumb"
+    },
+    "TargetFinalExclusion": {
+      "address": 135037829,
+      "kind": "thumb"
+    }
+  }
+}

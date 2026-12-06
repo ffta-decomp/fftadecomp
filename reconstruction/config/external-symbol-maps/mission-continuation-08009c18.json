@@ -1,0 +1,25 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gSceneContinuationRecords": {
+      "address": 139871484,
+      "kind": "data"
+    },
+    "gSceneContinuationRam": {
+      "address": 33554432,
+      "kind": "data"
+    },
+    "WriteContinuationParameters": {
+      "address": 134257669,
+      "kind": "thumb"
+    },
+    "FindSceneDefinition": {
+      "address": 134257173,
+      "kind": "thumb"
+    },
+    "ActivateSceneContinuation": {
+      "address": 134257405,
+      "kind": "thumb"
+    }
+  }
+}

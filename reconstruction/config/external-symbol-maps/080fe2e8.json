@@ -1,0 +1,137 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "AdvanceCurrentSequenceState": {
+      "address": 135084213,
+      "kind": "thumb"
+    },
+    "ApplySourceStage": {
+      "address": 135104601,
+      "kind": "thumb"
+    },
+    "ApplySourceTargetStage": {
+      "address": 135257833,
+      "kind": "thumb"
+    },
+    "ConfigureDriverActor": {
+      "address": 134287709,
+      "kind": "thumb"
+    },
+    "CountSequenceTargets": {
+      "address": 135124117,
+      "kind": "thumb"
+    },
+    "CreateInitialSequence": {
+      "address": 135136249,
+      "kind": "thumb"
+    },
+    "CreateOppositePhaseTask": {
+      "address": 134241133,
+      "kind": "thumb"
+    },
+    "CreateReadySequence": {
+      "address": 135128241,
+      "kind": "thumb"
+    },
+    "CreateSecondarySequence": {
+      "address": 135134605,
+      "kind": "thumb"
+    },
+    "CreateSpecialTargetSequence": {
+      "address": 135133745,
+      "kind": "thumb"
+    },
+    "DriverSequenceCallback": {
+      "address": 135258001,
+      "kind": "thumb"
+    },
+    "InitialSequenceData": {
+      "address": 138008644,
+      "kind": "data"
+    },
+    "IsActorSequenceFinished": {
+      "address": 135127537,
+      "kind": "thumb"
+    },
+    "PollInitialSequence": {
+      "address": 135136733,
+      "kind": "thumb"
+    },
+    "PollSequenceTask": {
+      "address": 135136541,
+      "kind": "thumb"
+    },
+    "PollSpecialTargetSequence": {
+      "address": 135117405,
+      "kind": "thumb"
+    },
+    "ReadActorSignedDirection": {
+      "address": 135117961,
+      "kind": "thumb"
+    },
+    "ReadDriverWork": {
+      "address": 134241277,
+      "kind": "thumb"
+    },
+    "ReadFallbackPosition": {
+      "address": 135105405,
+      "kind": "thumb"
+    },
+    "ReadModelPhysicalPosition": {
+      "address": 135118201,
+      "kind": "thumb"
+    },
+    "ReadModelPosition": {
+      "address": 135118173,
+      "kind": "thumb"
+    },
+    "ReadSequenceTarget": {
+      "address": 135124133,
+      "kind": "thumb"
+    },
+    "ReadSourceSelector": {
+      "address": 135124105,
+      "kind": "thumb"
+    },
+    "ReadSourceUnavailable": {
+      "address": 135084885,
+      "kind": "thumb"
+    },
+    "ReadTargetModel": {
+      "address": 135124149,
+      "kind": "thumb"
+    },
+    "ReadTargetPosition": {
+      "address": 135118173,
+      "kind": "thumb"
+    },
+    "ReadTaskState": {
+      "address": 134241197,
+      "kind": "thumb"
+    },
+    "ResolveSourceModel": {
+      "address": 135124093,
+      "kind": "thumb"
+    },
+    "SecondarySequenceData": {
+      "address": 138008760,
+      "kind": "data"
+    },
+    "SetActorSequenceState": {
+      "address": 135127309,
+      "kind": "thumb"
+    },
+    "SetTaskState": {
+      "address": 134241193,
+      "kind": "thumb"
+    },
+    "StopDriverChannel": {
+      "address": 135093281,
+      "kind": "thumb"
+    },
+    "TargetFollowupCallback": {
+      "address": 135258677,
+      "kind": "thumb"
+    }
+  }
+}

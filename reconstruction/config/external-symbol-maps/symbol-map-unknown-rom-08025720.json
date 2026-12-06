@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gActionContext": {
+      "address": 33616952,
+      "kind": "data"
+    },
+    "AdvanceActionChoice": {
+      "address": 134386653,
+      "kind": "thumb"
+    },
+    "CreateTaskNode": {
+      "address": 134240597,
+      "kind": "thumb"
+    }
+  }
+}

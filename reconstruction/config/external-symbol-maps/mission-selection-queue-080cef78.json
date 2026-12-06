@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gMissionQueueSave": {
+      "address": 33554432,
+      "kind": "data"
+    },
+    "IsMissionRequirementStateSatisfied": {
+      "address": 135065293,
+      "kind": "thumb"
+    }
+  }
+}

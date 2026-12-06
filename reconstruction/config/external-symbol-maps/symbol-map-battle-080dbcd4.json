@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ProjectDirectionRecord": {
+      "address": 135118201,
+      "kind": "thumb"
+    },
+    "DirectionFromWrappedDelta": {
+      "address": 134862525,
+      "kind": "thumb"
+    }
+  }
+}

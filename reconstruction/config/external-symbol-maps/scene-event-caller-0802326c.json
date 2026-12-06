@@ -1,0 +1,73 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "InitializeSceneRequests": {
+      "address": 134370085,
+      "kind": "thumb"
+    },
+    "InitializeSceneObjects": {
+      "address": 134395453,
+      "kind": "thumb"
+    },
+    "ReleaseSceneObjects": {
+      "address": 134395553,
+      "kind": "thumb"
+    },
+    "ReleaseSceneRequests": {
+      "address": 134370165,
+      "kind": "thumb"
+    },
+    "SetSceneRequest": {
+      "address": 134370377,
+      "kind": "thumb"
+    },
+    "ReadSceneRequest": {
+      "address": 134370465,
+      "kind": "thumb"
+    },
+    "HandleSceneRequest": {
+      "address": 134362017,
+      "kind": "thumb"
+    },
+    "AdvanceModal": {
+      "address": 134362249,
+      "kind": "thumb"
+    },
+    "AdvanceScene17": {
+      "address": 134362465,
+      "kind": "thumb"
+    },
+    "AdvanceScene18": {
+      "address": 134363529,
+      "kind": "thumb"
+    },
+    "AdvanceScene19": {
+      "address": 134363713,
+      "kind": "thumb"
+    },
+    "AdvanceScene20": {
+      "address": 134363809,
+      "kind": "thumb"
+    },
+    "AdvanceScene21": {
+      "address": 134363893,
+      "kind": "thumb"
+    },
+    "gScene": {
+      "address": 33616784,
+      "kind": "data"
+    },
+    "gGame": {
+      "address": 33562832,
+      "kind": "data"
+    },
+    "gDefinitions": {
+      "address": 139794556,
+      "kind": "data"
+    },
+    "gTexts": {
+      "address": 139814896,
+      "kind": "data"
+    }
+  }
+}

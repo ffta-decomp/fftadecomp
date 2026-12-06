@@ -1,0 +1,49 @@
+/* Method-local interface declarations from the frozen build. */
+#include "jobs/unit_field_access.h"
+#include "ffta/unsigned_types.h"
+typedef signed short s16;
+typedef signed int s32;
+extern u8 UnitStateECBit1(const u8 *unit);
+extern s32 ComputeBaseUnitEffect(const u8 *unit, const u8 *target, u16 ability_id, u16 item_id, u16 extra, u8 mode, u8 flags);
+extern u32 ReadUnitField(const u8 *unit, u8 selector);
+extern u32 NextRandom15(void);
+
+
+
+
+
+
+
+
+/* ComputeBaseUnitEffect clamps its result to -999..999. */
+#define EFFECT_MAGNITUDE(value) ((value) < 0 ? -(value) : (value))
+
+s32 ComputeLimitedUnitEffectAmount(const u8 *unit, const u8 *target, u16 unused_ability_id, u16 item_id, u8 flags);
+s32 ComputeLimitedUnitEffectAmount(const u8 *unit, const u8 *target, u16 unused_ability_id, u16 item_id, u8 flags)
+{
+    s32 base_amount;
+    s32 amount;
+    u32 variance_mask;
+    if (UnitStateECBit1(target))
+        return 0;
+    variance_mask = 2;
+    base_amount = ComputeBaseUnitEffect(unit, target, 0, item_id, 0, variance_mask, 0);
+    amount = ReadUnitLevel(unit) / 10;
+    if (amount <= 0)
+        amount = 1;
+    if (base_amount == 0)
+        amount = 0;
+    if (base_amount < 0)
+        amount = -amount;
+    if (!(flags & variance_mask)) {
+        if (base_amount > 0)
+            amount += (s16)((s16)NextRandom15() % 11);
+        else if (base_amount < 0)
+            amount -= (s16)((s16)NextRandom15() % 11);
+    }
+    if (amount < -EFFECT_MAGNITUDE(base_amount))
+        amount = -EFFECT_MAGNITUDE(base_amount);
+    if (amount > EFFECT_MAGNITUDE(base_amount))
+        amount = EFFECT_MAGNITUDE(base_amount);
+    return amount;
+}

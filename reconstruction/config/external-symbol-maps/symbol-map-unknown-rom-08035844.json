@@ -1,0 +1,25 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gSceneContext": {
+      "address": 50341904,
+      "kind": "data"
+    },
+    "gControlRoot": {
+      "address": 50335280,
+      "kind": "data"
+    },
+    "gPanelResourceA": {
+      "address": 143983192,
+      "kind": "data"
+    },
+    "gPanelResourceB": {
+      "address": 143987108,
+      "kind": "data"
+    },
+    "ConfigurePanel": {
+      "address": 134530261,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "CpuSet": {
+      "address": 135534701,
+      "kind": "thumb"
+    },
+    "Model": {
+      "address": 135098913,
+      "kind": "thumb"
+    },
+    "Blend": {
+      "address": 135085725,
+      "kind": "thumb"
+    },
+    "ConfigureBlend": {
+      "address": 135085957,
+      "kind": "thumb"
+    },
+    "Script": {
+      "address": 135087877,
+      "kind": "thumb"
+    },
+    "ConfigureScript": {
+      "address": 135088033,
+      "kind": "thumb"
+    },
+    "Aux": {
+      "address": 135134605,
+      "kind": "thumb"
+    },
+    "Sprite": {
+      "address": 135093441,
+      "kind": "thumb"
+    },
+    "Activate": {
+      "address": 134287769,
+      "kind": "thumb"
+    },
+    "PollAll": {
+      "address": 135094053,
+      "kind": "thumb"
+    },
+    "PollBlend": {
+      "address": 135085833,
+      "kind": "thumb"
+    },
+    "PollScript": {
+      "address": 135087989,
+      "kind": "thumb"
+    },
+    "Cleanup": {
+      "address": 135088441,
+      "kind": "thumb"
+    },
+    "Mask": {
+      "address": 134231465,
+      "kind": "thumb"
+    },
+    "SpawnTable": {
+      "address": 137996236,
+      "kind": "data"
+    }
+  }
+}

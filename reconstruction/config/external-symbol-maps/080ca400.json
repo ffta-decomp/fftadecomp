@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ReadEquippedStat20": {
+      "address": 135046693,
+      "kind": "thumb"
+    },
+    "ReadEquippedStat24": {
+      "address": 135046765,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "BiosArcTan2": {
+      "address": 135534689,
+      "kind": "thumb"
+    },
+    "DivideSigned": {
+      "address": 135538361,
+      "kind": "thumb"
+    },
+    "ReadAngleX": {
+      "address": 134249057,
+      "kind": "thumb"
+    },
+    "ReadAngleY": {
+      "address": 134249037,
+      "kind": "thumb"
+    }
+  }
+}

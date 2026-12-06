@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "MapCornerQueryGate": {
+      "address": 33616336,
+      "kind": "data"
+    },
+    "EvaluateMapCornerState": {
+      "address": 134342417,
+      "kind": "thumb"
+    }
+  }
+}

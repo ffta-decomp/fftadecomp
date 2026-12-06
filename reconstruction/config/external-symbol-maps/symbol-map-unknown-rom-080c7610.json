@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gBattleActionSubmission": {
+      "address": 33642672,
+      "kind": "data"
+    },
+    "ClearBattleActionMemory": {
+      "address": 137811128,
+      "kind": "data"
+    },
+    "_call_via_r2": {
+      "address": 135537229,
+      "kind": "thumb"
+    }
+  }
+}

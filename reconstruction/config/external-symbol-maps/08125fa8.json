@@ -1,0 +1,41 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gDisplayShadow": {
+      "address": 50334016,
+      "kind": "data"
+    },
+    "gDialogFirstData": {
+      "address": 50333872,
+      "kind": "data"
+    },
+    "gDialogSecondData": {
+      "address": 50334096,
+      "kind": "data"
+    },
+    "AllocateSceneTaskBytes": {
+      "address": 135404389,
+      "kind": "thumb"
+    },
+    "ReleaseSceneTaskAllocation": {
+      "address": 135404409,
+      "kind": "thumb"
+    },
+    "CopyDisplayBytes": {
+      "address": 135545853,
+      "kind": "thumb"
+    },
+    "InitializeManagedDialog": {
+      "address": 134289229,
+      "kind": "thumb"
+    },
+    "SetManagedDialogOutputFlags": {
+      "address": 134296477,
+      "kind": "thumb"
+    },
+    "PollManagedDialog": {
+      "address": 134289505,
+      "kind": "thumb"
+    }
+  }
+}

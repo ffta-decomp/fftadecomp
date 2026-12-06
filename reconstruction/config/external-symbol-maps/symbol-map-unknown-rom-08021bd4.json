@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "FindRecordNode": {
+      "address": 135035893,
+      "kind": "thumb"
+    },
+    "UnlinkRecordNode": {
+      "address": 135035445,
+      "kind": "thumb"
+    },
+    "ReleaseRecord": {
+      "address": 134246769,
+      "kind": "thumb"
+    }
+  }
+}

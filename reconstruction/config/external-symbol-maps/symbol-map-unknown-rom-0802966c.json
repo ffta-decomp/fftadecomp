@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gTurnSelectionWorkspace": {
+      "address": 33616952,
+      "kind": "data"
+    },
+    "ReleaseHandleContents": {
+      "address": 134241037,
+      "kind": "thumb"
+    }
+  }
+}

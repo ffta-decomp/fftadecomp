@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ManagedChildTask": {
+      "address": 135100701,
+      "kind": "thumb"
+    },
+    "CreateTaskNode_08005954": {
+      "address": 134240597,
+      "kind": "thumb"
+    }
+  }
+}

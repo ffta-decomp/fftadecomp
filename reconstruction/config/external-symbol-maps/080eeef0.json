@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "PrepareAuthoredResource": {
+      "address": 135087569,
+      "kind": "thumb"
+    },
+    "CreateDefinitionEffect": {
+      "address": 135136249,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gAlternateEffectStateMasks": {
+      "address": 139623772,
+      "kind": "data"
+    },
+    "ReadEffectStateChannel": {
+      "address": 135470501,
+      "kind": "thumb"
+    }
+  }
+}

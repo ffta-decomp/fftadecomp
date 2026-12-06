@@ -1,0 +1,21 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "AllocateGlobalPoolBytes": {
+      "address": 134359105,
+      "kind": "thumb"
+    },
+    "InitializePool_080070C8": {
+      "address": 134246601,
+      "kind": "thumb"
+    },
+    "gSceneTaskPool": {
+      "address": 33642948,
+      "kind": "data"
+    },
+    "gSceneTaskPoolBacking": {
+      "address": 33642952,
+      "kind": "data"
+    }
+  }
+}

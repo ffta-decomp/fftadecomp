@@ -1,0 +1,41 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ResetBattleActorAndLinkedStateBits": {
+      "address": 134847405,
+      "kind": "thumb"
+    },
+    "DisposeBattleContentActor": {
+      "address": 134845889,
+      "kind": "thumb"
+    },
+    "InitializeActorDisposalSequence": {
+      "address": 134988721,
+      "kind": "thumb"
+    },
+    "AdvanceActorDisposalSequence": {
+      "address": 134988813,
+      "kind": "thumb"
+    },
+    "BeginBattleCoordinateTransition": {
+      "address": 134836029,
+      "kind": "thumb"
+    },
+    "PollBattleCoordinateTransition": {
+      "address": 134836093,
+      "kind": "thumb"
+    },
+    "BeginManagedRecordRequest": {
+      "address": 134370953,
+      "kind": "thumb"
+    },
+    "ServiceManagedRecordResult": {
+      "address": 134370405,
+      "kind": "thumb"
+    },
+    "SetManagedRecordHalfwords": {
+      "address": 134386965,
+      "kind": "thumb"
+    }
+  }
+}

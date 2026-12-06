@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gNeighborPairTable": {
+      "address": 137960456,
+      "kind": "data"
+    },
+    "CountNeighborCategory": {
+      "address": 134457281,
+      "kind": "thumb"
+    }
+  }
+}

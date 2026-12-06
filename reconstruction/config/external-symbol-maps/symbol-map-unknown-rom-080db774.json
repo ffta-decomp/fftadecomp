@@ -1,0 +1,25 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ActorPaletteBank": {
+      "address": 50346592,
+      "kind": "data"
+    },
+    "ExchangeActorPalette": {
+      "address": 135117849,
+      "kind": "thumb"
+    },
+    "CopyPaletteHalfwords": {
+      "address": 135534701,
+      "kind": "thumb"
+    },
+    "BeginActorPaletteRange": {
+      "address": 135560493,
+      "kind": "thumb"
+    },
+    "ReleaseActorPaletteRange": {
+      "address": 135562445,
+      "kind": "thumb"
+    }
+  }
+}

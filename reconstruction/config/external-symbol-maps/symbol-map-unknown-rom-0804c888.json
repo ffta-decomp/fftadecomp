@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "InitMenu": {
+      "address": 134531269,
+      "kind": "thumb"
+    },
+    "TeardownMenu": {
+      "address": 134531453,
+      "kind": "thumb"
+    },
+    "MenuComplete": {
+      "address": 134531557,
+      "kind": "thumb"
+    }
+  }
+}

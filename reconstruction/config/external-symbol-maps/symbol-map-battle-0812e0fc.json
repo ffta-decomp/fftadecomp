@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "DivideUnsignedValues": {
+      "address": 135539377,
+      "kind": "thumb"
+    },
+    "UnitStateEAHasBit0": {
+      "address": 135059997,
+      "kind": "thumb"
+    }
+  }
+}

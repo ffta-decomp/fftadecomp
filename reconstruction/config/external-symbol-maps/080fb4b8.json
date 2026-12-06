@@ -1,0 +1,145 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "CreateResourceTransitionInitial": {
+      "address": 135136249,
+      "kind": "thumb"
+    },
+    "CleanupResourceTransitionInputs": {
+      "address": 135084213,
+      "kind": "thumb"
+    },
+    "PollResourceTransitionInitial": {
+      "address": 135136733,
+      "kind": "thumb"
+    },
+    "SkipResourceTransition": {
+      "address": 135084885,
+      "kind": "thumb"
+    },
+    "GetResourceTransitionActor": {
+      "address": 135124093,
+      "kind": "thumb"
+    },
+    "SetResourceTransitionActorMode": {
+      "address": 135127309,
+      "kind": "thumb"
+    },
+    "ProjectResourceTransitionActor": {
+      "address": 135118281,
+      "kind": "thumb"
+    },
+    "ConfigureResourceTransitionCoordinates": {
+      "address": 135088637,
+      "kind": "thumb"
+    },
+    "CreateResourceTransitionResource": {
+      "address": 135088997,
+      "kind": "thumb"
+    },
+    "ResourceTransitionMask": {
+      "address": 134231465,
+      "kind": "thumb"
+    },
+    "CreateResourceTransitionSequence": {
+      "address": 135085725,
+      "kind": "thumb"
+    },
+    "CreateResourceTransitionPositioned": {
+      "address": 135094425,
+      "kind": "thumb"
+    },
+    "CreateResourceTransitionPalette": {
+      "address": 135087909,
+      "kind": "thumb"
+    },
+    "CreateResourceTransitionStage": {
+      "address": 135134605,
+      "kind": "thumb"
+    },
+    "PollResourceTransitionResource": {
+      "address": 135089453,
+      "kind": "thumb"
+    },
+    "PollResourceTransitionSequence": {
+      "address": 135085833,
+      "kind": "thumb"
+    },
+    "PollResourceTransitionPalette": {
+      "address": 135087989,
+      "kind": "thumb"
+    },
+    "PollResourceTransitionPositioned": {
+      "address": 135094581,
+      "kind": "thumb"
+    },
+    "CreateResourceTransitionActorSequence": {
+      "address": 135126889,
+      "kind": "thumb"
+    },
+    "ConfigureResourceTransitionRecord": {
+      "address": 135118845,
+      "kind": "thumb"
+    },
+    "ResourceTransitionQueueBusy": {
+      "address": 135105357,
+      "kind": "thumb"
+    },
+    "CountResourceTransitionTargets": {
+      "address": 135104601,
+      "kind": "thumb"
+    },
+    "GetResourceTransitionTarget": {
+      "address": 135124133,
+      "kind": "thumb"
+    },
+    "ProjectResourceTransitionTarget": {
+      "address": 135124809,
+      "kind": "thumb"
+    },
+    "CreateResourceTransitionSecondary": {
+      "address": 135122917,
+      "kind": "thumb"
+    },
+    "IsResourceTransitionActorFinished": {
+      "address": 135127537,
+      "kind": "thumb"
+    },
+    "PollResourceTransitionSecondary": {
+      "address": 135117405,
+      "kind": "thumb"
+    },
+    "ResourceTransitionInitial": {
+      "address": 138005712,
+      "kind": "data"
+    },
+    "ResourceTransitionPositionedFirst": {
+      "address": 138005760,
+      "kind": "data"
+    },
+    "ResourceTransitionPositionedTarget": {
+      "address": 138005784,
+      "kind": "data"
+    },
+    "ResourceTransitionActor": {
+      "address": 138005876,
+      "kind": "data"
+    },
+    "ResourceTransitionSecondary": {
+      "address": 138005856,
+      "kind": "data"
+    },
+    "ResourceTransitionStageFirst": {
+      "address": 138005880,
+      "kind": "data"
+    },
+    "ResourceTransitionStageTarget": {
+      "address": 138005888,
+      "kind": "data"
+    },
+    "ResourceTransitionDisplayFlags": {
+      "address": 50334016,
+      "kind": "data"
+    }
+  }
+}

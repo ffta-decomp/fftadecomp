@@ -1,0 +1,29 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "BeginActorDisposal": {
+      "address": 134836729,
+      "kind": "thumb"
+    },
+    "ReleaseActorPendingData": {
+      "address": 134848669,
+      "kind": "thumb"
+    },
+    "DetachActorResource": {
+      "address": 134355925,
+      "kind": "thumb"
+    },
+    "DestroyActorResource": {
+      "address": 134355797,
+      "kind": "thumb"
+    },
+    "ReleaseActorVisual": {
+      "address": 134805453,
+      "kind": "thumb"
+    },
+    "FreeActorStorage": {
+      "address": 134246769,
+      "kind": "thumb"
+    }
+  }
+}

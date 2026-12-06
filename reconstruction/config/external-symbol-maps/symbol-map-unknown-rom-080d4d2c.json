@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "IsDefinitionResourceStateOne": {
+      "address": 134267209,
+      "kind": "thumb"
+    },
+    "UnlinkDefinitionResource": {
+      "address": 134267429,
+      "kind": "thumb"
+    },
+    "ReleaseDefinitionResourceGroup": {
+      "address": 134267337,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "BattleChoiceInput": {
+      "address": 50331648,
+      "kind": "data"
+    },
+    "BattleChoiceResult": {
+      "address": 33616952,
+      "kind": "data"
+    },
+    "ChoiceRequestDefinition": {
+      "address": 135533889,
+      "kind": "thumb"
+    },
+    "ChoiceRouteDefinition": {
+      "address": 135533937,
+      "kind": "thumb"
+    },
+    "ChoiceResetInputRepeat": {
+      "address": 134226897,
+      "kind": "thumb"
+    }
+  }
+}

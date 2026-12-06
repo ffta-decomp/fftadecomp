@@ -1,0 +1,177 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gPanelWorkspace": {
+      "address": 50341904,
+      "kind": "data"
+    },
+    "gTransitionBank": {
+      "address": 50334176,
+      "kind": "data"
+    },
+    "gInput": {
+      "address": 50331648,
+      "kind": "data"
+    },
+    "gServiceBuffers": {
+      "address": 50341696,
+      "kind": "data"
+    },
+    "gDisplayContext": {
+      "address": 50335280,
+      "kind": "data"
+    },
+    "gSaveImage": {
+      "address": 33569968,
+      "kind": "data"
+    },
+    "gSaveRoot": {
+      "address": 33554432,
+      "kind": "data"
+    },
+    "gDialogResume": {
+      "address": 33682563,
+      "kind": "data"
+    },
+    "gContentCategory": {
+      "address": 33682564,
+      "kind": "data"
+    },
+    "gContentIdentifier": {
+      "address": 33682566,
+      "kind": "data"
+    },
+    "gContentTexts": {
+      "address": 139617920,
+      "kind": "data"
+    },
+    "gDefaultTexts": {
+      "address": 139880624,
+      "kind": "data"
+    },
+    "gDerivedTexts": {
+      "address": 139878164,
+      "kind": "data"
+    },
+    "gPreviewTexts": {
+      "address": 139814896,
+      "kind": "data"
+    },
+    "gDefinitions12": {
+      "address": 139868784,
+      "kind": "data"
+    },
+    "gDefinitions27": {
+      "address": 139871856,
+      "kind": "data"
+    },
+    "gContentRows36": {
+      "address": 137960044,
+      "kind": "data"
+    },
+    "gContentRowsA": {
+      "address": 137960224,
+      "kind": "data"
+    },
+    "gContentRowsB": {
+      "address": 137960264,
+      "kind": "data"
+    },
+    "gContentRowsC": {
+      "address": 137960272,
+      "kind": "data"
+    },
+    "gContentRowsD": {
+      "address": 137960280,
+      "kind": "data"
+    },
+    "gPreviewDefinitions": {
+      "address": 137960308,
+      "kind": "data"
+    },
+    "RequestService": {
+      "address": 135533889,
+      "kind": "thumb"
+    },
+    "ConfigureTransition": {
+      "address": 134783593,
+      "kind": "thumb"
+    },
+    "RenderTextLayout": {
+      "address": 134308677,
+      "kind": "thumb"
+    },
+    "FillTextRows": {
+      "address": 134309217,
+      "kind": "thumb"
+    },
+    "CpuSet": {
+      "address": 135534701,
+      "kind": "thumb"
+    },
+    "GridPointer": {
+      "address": 134789349,
+      "kind": "thumb"
+    },
+    "ReadTitleValue": {
+      "address": 134317349,
+      "kind": "thumb"
+    },
+    "DrawTitleValue": {
+      "address": 134436473,
+      "kind": "thumb"
+    },
+    "ClearRows": {
+      "address": 134789209,
+      "kind": "thumb"
+    },
+    "FillRows": {
+      "address": 134789057,
+      "kind": "thumb"
+    },
+    "DrawBanner": {
+      "address": 134444909,
+      "kind": "thumb"
+    },
+    "CollectPreviewEntries": {
+      "address": 134458633,
+      "kind": "thumb"
+    },
+    "ProcessText": {
+      "address": 134304017,
+      "kind": "thumb"
+    },
+    "DrawPreview": {
+      "address": 134443929,
+      "kind": "thumb"
+    },
+    "RequestTransition": {
+      "address": 134784517,
+      "kind": "thumb"
+    },
+    "InitializeDialog": {
+      "address": 134289229,
+      "kind": "thumb"
+    },
+    "ConfigureDialogChild": {
+      "address": 134290629,
+      "kind": "thumb"
+    },
+    "PollDialog": {
+      "address": 134289505,
+      "kind": "thumb"
+    },
+    "ClearDisplayRecord": {
+      "address": 134530977,
+      "kind": "thumb"
+    },
+    "data_03000990": {
+      "address": 50334096,
+      "kind": "data"
+    },
+    "data_030008B0": {
+      "address": 50333872,
+      "kind": "data"
+    }
+  }
+}

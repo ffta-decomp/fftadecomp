@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gCallbackSlots": {
+      "address": 50333840,
+      "kind": "data"
+    }
+  }
+}

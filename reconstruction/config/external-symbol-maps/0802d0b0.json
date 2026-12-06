@@ -1,0 +1,65 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gUnitTaskContext": {
+      "address": 33616960,
+      "kind": "data"
+    },
+    "gLayer2": {
+      "address": 50333872,
+      "kind": "data"
+    },
+    "gLayer3": {
+      "address": 50334096,
+      "kind": "data"
+    },
+    "gDisplayShadow": {
+      "address": 50334016,
+      "kind": "data"
+    },
+    "gMemoryCopy": {
+      "address": 137811132,
+      "kind": "data"
+    },
+    "ConfigureLayer": {
+      "address": 134341721,
+      "kind": "thumb"
+    },
+    "PreparePrimaryContents": {
+      "address": 134400701,
+      "kind": "thumb"
+    },
+    "UpdatePrimaryContents": {
+      "address": 134400981,
+      "kind": "thumb"
+    },
+    "ClearPrimaryContents": {
+      "address": 134401709,
+      "kind": "thumb"
+    },
+    "RestorePrimaryContents": {
+      "address": 134401969,
+      "kind": "thumb"
+    },
+    "PreparePrimaryTransfer": {
+      "address": 134402069,
+      "kind": "thumb"
+    },
+    "DrawPrimaryContents": {
+      "address": 134402141,
+      "kind": "thumb"
+    },
+    "TakeUnitTaskRingRecord": {
+      "address": 134396425,
+      "kind": "thumb"
+    },
+    "QueuePrimaryTransfer": {
+      "address": 134220509,
+      "kind": "thumb"
+    },
+    "_call_via_r3": {
+      "address": 135537233,
+      "kind": "thumb"
+    }
+  }
+}

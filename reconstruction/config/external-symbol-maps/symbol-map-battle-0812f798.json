@@ -1,0 +1,25 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "UnitStateE9HasBit5": {
+      "address": 135059925,
+      "kind": "thumb"
+    },
+    "UnitStateEDBit1": {
+      "address": 135060597,
+      "kind": "thumb"
+    },
+    "UnitStateEDBit2": {
+      "address": 135060621,
+      "kind": "thumb"
+    },
+    "UnitStateECBit7": {
+      "address": 135060549,
+      "kind": "thumb"
+    },
+    "UnitStateEDBit0": {
+      "address": 135060573,
+      "kind": "thumb"
+    }
+  }
+}

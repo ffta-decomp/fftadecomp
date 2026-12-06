@@ -1,0 +1,49 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "NativeWindowContext": {
+      "address": 50341904,
+      "kind": "data"
+    },
+    "NativeWindowBufferState": {
+      "address": 50341696,
+      "kind": "data"
+    },
+    "NativeWindowLayouts": {
+      "address": 50334176,
+      "kind": "data"
+    },
+    "NativeWindowTextResources": {
+      "address": 139880624,
+      "kind": "data"
+    },
+    "RetailCall_0808a268": {
+      "address": 134783593,
+      "kind": "thumb"
+    },
+    "RetailCall_0808aa18": {
+      "address": 134785561,
+      "kind": "thumb"
+    },
+    "RetailCall_08016800": {
+      "address": 134309889,
+      "kind": "thumb"
+    },
+    "RetailCall_0808b8e4": {
+      "address": 134789349,
+      "kind": "thumb"
+    },
+    "RetailCall_0808b7c0": {
+      "address": 134789057,
+      "kind": "thumb"
+    },
+    "RetailCall_0814186c": {
+      "address": 135534701,
+      "kind": "thumb"
+    },
+    "RetailCall_08015110": {
+      "address": 134304017,
+      "kind": "thumb"
+    }
+  }
+}

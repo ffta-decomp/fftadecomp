@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "AllocateBattlePhaseBytes": {
+      "address": 134359105,
+      "kind": "thumb"
+    },
+    "InitializeBattlePhaseContinuation": {
+      "address": 134988989,
+      "kind": "thumb"
+    }
+  }
+}

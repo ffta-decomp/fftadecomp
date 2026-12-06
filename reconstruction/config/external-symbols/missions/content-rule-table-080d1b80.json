@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "Import_080D1B80_ContentRules": {
+      "address": 139817972,
+      "kind": "data"
+    }
+  }
+}

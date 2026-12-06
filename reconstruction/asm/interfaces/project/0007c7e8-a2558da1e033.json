@@ -1,0 +1,105 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gUnitChoiceContext": {
+      "address": 50341912,
+      "kind": "data"
+    },
+    "gUnitChoiceRuntime": {
+      "address": 50334176,
+      "kind": "data"
+    },
+    "gUnitChoiceRuntimeRecords": {
+      "address": 50334176,
+      "kind": "data"
+    },
+    "gChoiceNextState": {
+      "address": 33616435,
+      "kind": "data"
+    },
+    "gChoiceRuntimeSlot": {
+      "address": 33616436,
+      "kind": "data"
+    },
+    "gChoiceGraphicBuffer": {
+      "address": 33569968,
+      "kind": "data"
+    },
+    "gChoiceVram": {
+      "address": 100713824,
+      "kind": "data"
+    },
+    "CopyChoiceUnit": {
+      "address": 135545853,
+      "kind": "thumb"
+    },
+    "QueryChoiceField": {
+      "address": 134782309,
+      "kind": "thumb"
+    },
+    "ResetChoicePresentation": {
+      "address": 134724157,
+      "kind": "thumb"
+    },
+    "SetChoicePresentationDelay": {
+      "address": 134725957,
+      "kind": "thumb"
+    },
+    "SetChoicePresentation": {
+      "address": 134723881,
+      "kind": "thumb"
+    },
+    "CpuSetChoice": {
+      "address": 135534701,
+      "kind": "thumb"
+    },
+    "LoadChoiceGraphic": {
+      "address": 135051745,
+      "kind": "thumb"
+    },
+    "GetChoicePalette": {
+      "address": 135051797,
+      "kind": "thumb"
+    },
+    "LocateChoiceLayer": {
+      "address": 134789349,
+      "kind": "thumb"
+    },
+    "SetChoiceLayerGraphic": {
+      "address": 134789133,
+      "kind": "thumb"
+    },
+    "UpdateChoiceDisplay": {
+      "address": 134746989,
+      "kind": "thumb"
+    },
+    "SetChoiceLayerSpan": {
+      "address": 134789209,
+      "kind": "thumb"
+    },
+    "RefreshChoicePresentation": {
+      "address": 134723673,
+      "kind": "thumb"
+    },
+    "EnumerateUnitChoices": {
+      "address": 135040701,
+      "kind": "thumb"
+    },
+    "PrepareChoiceDisplay": {
+      "address": 134726285,
+      "kind": "thumb"
+    },
+    "PollChoiceInput": {
+      "address": 134758321,
+      "kind": "thumb"
+    },
+    "PlayChoiceSound": {
+      "address": 135533889,
+      "kind": "thumb"
+    },
+    "SetChoiceLayerState": {
+      "address": 134784517,
+      "kind": "thumb"
+    }
+  }
+}

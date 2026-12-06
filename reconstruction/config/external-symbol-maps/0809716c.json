@@ -1,0 +1,29 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "WalkActorList": {
+      "address": 135036097,
+      "kind": "thumb"
+    },
+    "AllocateActorStorage": {
+      "address": 134246713,
+      "kind": "thumb"
+    },
+    "ClearActorStorage": {
+      "address": 135537229,
+      "kind": "thumb"
+    },
+    "ChooseActorIndex": {
+      "address": 134847673,
+      "kind": "thumb"
+    },
+    "AppendActorToList": {
+      "address": 135035509,
+      "kind": "thumb"
+    },
+    "IndexActorInList": {
+      "address": 135035573,
+      "kind": "thumb"
+    }
+  }
+}

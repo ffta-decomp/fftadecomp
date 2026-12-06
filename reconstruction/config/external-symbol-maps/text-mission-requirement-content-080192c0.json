@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "MissionRequirementContentPointers": {
+      "address": 139814896,
+      "kind": "data"
+    }
+  }
+}

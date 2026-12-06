@@ -1,0 +1,29 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gSceneContext": {
+      "address": 50341904,
+      "kind": "data"
+    },
+    "gTextScratch": {
+      "address": 33569968,
+      "kind": "data"
+    },
+    "LoadMenuIconKind0": {
+      "address": 135051649,
+      "kind": "thumb"
+    },
+    "LoadMenuIconKind1": {
+      "address": 135051697,
+      "kind": "thumb"
+    },
+    "CopyTiles": {
+      "address": 135534701,
+      "kind": "thumb"
+    },
+    "DrawText": {
+      "address": 134304017,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gBattleCallbackContextClear": {
+      "address": 137811128,
+      "kind": "data"
+    },
+    "InitializeBattleCallbackContextBody": {
+      "address": 134985157,
+      "kind": "thumb"
+    },
+    "gBattleNodeWorkspace": {
+      "address": 33620272,
+      "kind": "data"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "RequestHelper_08013AAC": {
+      "address": 134298285,
+      "kind": "thumb"
+    },
+    "RequestHelper_08013ACC": {
+      "address": 134298317,
+      "kind": "thumb"
+    },
+    "RequestHelper_08013B08": {
+      "address": 134298377,
+      "kind": "thumb"
+    }
+  }
+}

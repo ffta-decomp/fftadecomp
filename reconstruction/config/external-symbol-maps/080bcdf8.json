@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "UpdateIndicatorModeOne": {
+      "address": 134990637,
+      "kind": "thumb"
+    },
+    "UpdateIndicatorModeTwo": {
+      "address": 134990961,
+      "kind": "thumb"
+    },
+    "_call_via_r2": {
+      "address": 135537229,
+      "kind": "thumb"
+    }
+  }
+}

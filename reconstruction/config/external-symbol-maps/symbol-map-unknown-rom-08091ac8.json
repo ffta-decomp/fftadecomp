@@ -1,0 +1,61 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "SavedTransitionShadow": {
+      "address": 50334016,
+      "kind": "data"
+    },
+    "SavedTransitionBuffers": {
+      "address": 50333872,
+      "kind": "data"
+    },
+    "SavedTransitionClear": {
+      "address": 137811128,
+      "kind": "data"
+    },
+    "SavedTransitionCopy": {
+      "address": 137811132,
+      "kind": "data"
+    },
+    "TransitionPackedTiles": {
+      "address": 138162144,
+      "kind": "data"
+    },
+    "TransitionMapRows": {
+      "address": 138163164,
+      "kind": "data"
+    },
+    "TransitionPaletteDestination": {
+      "address": 50346272,
+      "kind": "data"
+    },
+    "AllocateSavedTransition": {
+      "address": 134359105,
+      "kind": "thumb"
+    },
+    "DecodeSavedTransition": {
+      "address": 134239293,
+      "kind": "thumb"
+    },
+    "QueueSavedTransitionCopy": {
+      "address": 134220441,
+      "kind": "thumb"
+    },
+    "QueueSavedTransitionSequence": {
+      "address": 134220717,
+      "kind": "thumb"
+    },
+    "GetSavedTransitionPalette": {
+      "address": 135051965,
+      "kind": "thumb"
+    },
+    "_call_via_r2": {
+      "address": 135537229,
+      "kind": "thumb"
+    },
+    "_call_via_r3": {
+      "address": 135537233,
+      "kind": "thumb"
+    }
+  }
+}

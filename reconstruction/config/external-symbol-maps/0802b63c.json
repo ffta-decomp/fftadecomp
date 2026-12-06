@@ -1,0 +1,29 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gUnitTaskContext": {
+      "address": 33616960,
+      "kind": "data"
+    },
+    "gRuntimeClear": {
+      "address": 137811128,
+      "kind": "data"
+    },
+    "AllocateGlobalPoolBytes": {
+      "address": 134359105,
+      "kind": "thumb"
+    },
+    "InitializeTaskGroup": {
+      "address": 134241301,
+      "kind": "thumb"
+    },
+    "ExpandUnitTaskDataBlock": {
+      "address": 134239293,
+      "kind": "thumb"
+    },
+    "_call_via_r2": {
+      "address": 135537229,
+      "kind": "thumb"
+    }
+  }
+}

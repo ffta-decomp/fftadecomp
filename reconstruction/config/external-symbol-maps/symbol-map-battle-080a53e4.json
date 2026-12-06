@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ReadRowRule": {
+      "address": 134907993,
+      "kind": "thumb"
+    },
+    "FindMarkedActor": {
+      "address": 134845589,
+      "kind": "thumb"
+    },
+    "RefreshActor": {
+      "address": 134845889,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "InitCurve": {
+      "address": 135136777,
+      "kind": "thumb"
+    },
+    "TickCurve": {
+      "address": 135136845,
+      "kind": "thumb"
+    },
+    "CreateObject": {
+      "address": 135093441,
+      "kind": "thumb"
+    },
+    "SetPosition": {
+      "address": 134285269,
+      "kind": "thumb"
+    },
+    "DestroyObject": {
+      "address": 134288425,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gAuxiliarySequence": {
+      "address": 143971996,
+      "kind": "data"
+    },
+    "gModelResource": {
+      "address": 143607500,
+      "kind": "data"
+    },
+    "CreateDefinitionAuxiliaryTask": {
+      "address": 135085725,
+      "kind": "thumb"
+    },
+    "ConfigureDefinitionAuxiliary": {
+      "address": 135085957,
+      "kind": "thumb"
+    },
+    "PollDefinitionAuxiliary": {
+      "address": 135085833,
+      "kind": "thumb"
+    },
+    "PlaceDefinitionResource": {
+      "address": 135098913,
+      "kind": "thumb"
+    },
+    "ReadDisplayLowMaskWord": {
+      "address": 134231505,
+      "kind": "thumb"
+    },
+    "ReadDisplayHighMaskWord": {
+      "address": 134231465,
+      "kind": "thumb"
+    },
+    "gOpeningSequence": {
+      "address": 137981236,
+      "kind": "data"
+    },
+    "gChildEntry": {
+      "address": 135154497,
+      "kind": "data"
+    },
+    "CreateDefinitionEffectTask": {
+      "address": 135136249,
+      "kind": "thumb"
+    },
+    "FinishDefinitionSequence": {
+      "address": 135084213,
+      "kind": "thumb"
+    },
+    "PollDefinitionEffectTask": {
+      "address": 135136733,
+      "kind": "thumb"
+    },
+    "CountDefinitionTargets": {
+      "address": 135104601,
+      "kind": "thumb"
+    },
+    "PollDefinitionTaskArray": {
+      "address": 135136625,
+      "kind": "thumb"
+    },
+    "GetDefinitionTargetRecord": {
+      "address": 135124133,
+      "kind": "thumb"
+    },
+    "CreateDefinitionTask": {
+      "address": 134241133,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "project": {
+      "address": 135124809,
+      "kind": "thumb"
+    },
+    "model": {
+      "address": 135093889,
+      "kind": "thumb"
+    },
+    "depth": {
+      "address": 134287449,
+      "kind": "thumb"
+    },
+    "record_flag": {
+      "address": 135124613,
+      "kind": "thumb"
+    },
+    "record_value": {
+      "address": 135124181,
+      "kind": "thumb"
+    },
+    "optional": {
+      "address": 135133453,
+      "kind": "thumb"
+    },
+    "create": {
+      "address": 135122917,
+      "kind": "thumb"
+    },
+    "script": {
+      "address": 135134605,
+      "kind": "thumb"
+    },
+    "finish_models": {
+      "address": 135094053,
+      "kind": "thumb"
+    },
+    "poll": {
+      "address": 135117405,
+      "kind": "thumb"
+    },
+    "ModelDefinition": {
+      "address": 139419952,
+      "kind": "data"
+    },
+    "EffectSequences": {
+      "address": 137983888,
+      "kind": "data"
+    },
+    "ScriptSequence": {
+      "address": 137983964,
+      "kind": "data"
+    }
+  }
+}

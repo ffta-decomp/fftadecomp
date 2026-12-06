@@ -1,0 +1,65 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "GetActorNestedRecord": {
+      "address": 135124093,
+      "kind": "thumb"
+    },
+    "ProjectNestedRecord": {
+      "address": 135118241,
+      "kind": "thumb"
+    },
+    "RequestSequencePosition": {
+      "address": 135105321,
+      "kind": "thumb"
+    },
+    "CleanupDefinitionInputs": {
+      "address": 135084213,
+      "kind": "thumb"
+    },
+    "QuerySequenceReadiness": {
+      "address": 135105357,
+      "kind": "thumb"
+    },
+    "SetNestedRecordCurrentValue": {
+      "address": 135127309,
+      "kind": "thumb"
+    },
+    "CreateNestedRecordTask": {
+      "address": 135128241,
+      "kind": "thumb"
+    },
+    "CreateSequenceStage": {
+      "address": 135134605,
+      "kind": "thumb"
+    },
+    "CreateOppositePhaseChild": {
+      "address": 134241133,
+      "kind": "thumb"
+    },
+    "PollAndReleaseChild": {
+      "address": 135136541,
+      "kind": "thumb"
+    },
+    "PollNestedRecordHandles": {
+      "address": 135127537,
+      "kind": "thumb"
+    },
+    "RunAuthoredDualWaveChild": {
+      "address": 135362005,
+      "kind": "thumb"
+    },
+    "RunAuthoredFadeChild": {
+      "address": 135362437,
+      "kind": "thumb"
+    },
+    "gAuthoredWaveOpeningStage": {
+      "address": 138039516,
+      "kind": "data"
+    },
+    "gAuthoredWaveChildStage": {
+      "address": 138039524,
+      "kind": "data"
+    }
+  }
+}

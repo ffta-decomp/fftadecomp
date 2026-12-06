@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gBattleWorkspaceMode": {
+      "address": 33616784,
+      "kind": "data"
+    }
+  }
+}

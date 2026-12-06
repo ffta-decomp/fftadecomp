@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "WorkRam": {
+      "address": 33554432,
+      "kind": "data"
+    },
+    "SaveByte": {
+      "address": 135042473,
+      "kind": "thumb"
+    },
+    "UnitField": {
+      "address": 135036581,
+      "kind": "thumb"
+    }
+  }
+}

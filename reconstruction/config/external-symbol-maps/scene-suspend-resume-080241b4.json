@@ -1,0 +1,153 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gScene": {
+      "address": 33616784,
+      "kind": "data"
+    },
+    "gTasks": {
+      "address": 50341648,
+      "kind": "data"
+    },
+    "gKeys": {
+      "address": 50331648,
+      "kind": "data"
+    },
+    "gDisplayFlags": {
+      "address": 50334016,
+      "kind": "data"
+    },
+    "gPending": {
+      "address": 50341876,
+      "kind": "data"
+    },
+    "ReadSave": {
+      "address": 135042473,
+      "kind": "thumb"
+    },
+    "ReadFlag": {
+      "address": 135042369,
+      "kind": "thumb"
+    },
+    "PollEnter": {
+      "address": 134327825,
+      "kind": "thumb"
+    },
+    "PollExit": {
+      "address": 134327881,
+      "kind": "thumb"
+    },
+    "PollPrimary": {
+      "address": 134342217,
+      "kind": "thumb"
+    },
+    "PollSecondary": {
+      "address": 134342233,
+      "kind": "thumb"
+    },
+    "PollTransition": {
+      "address": 134360393,
+      "kind": "thumb"
+    },
+    "PollTransitionOut": {
+      "address": 134360833,
+      "kind": "thumb"
+    },
+    "PollAssets": {
+      "address": 134357061,
+      "kind": "thumb"
+    },
+    "InitializeScene": {
+      "address": 134324481,
+      "kind": "thumb"
+    },
+    "RegisterTask": {
+      "address": 134245085,
+      "kind": "thumb"
+    },
+    "CallbackA": {
+      "address": 134325529,
+      "kind": "thumb"
+    },
+    "CallbackB": {
+      "address": 134361629,
+      "kind": "thumb"
+    },
+    "BeginEnter": {
+      "address": 134339389,
+      "kind": "thumb"
+    },
+    "FinishEnter": {
+      "address": 134327861,
+      "kind": "thumb"
+    },
+    "BeginExit": {
+      "address": 134327861,
+      "kind": "thumb"
+    },
+    "FinishExit": {
+      "address": 134339449,
+      "kind": "thumb"
+    },
+    "GetChoices": {
+      "address": 134342161,
+      "kind": "thumb"
+    },
+    "SetMode": {
+      "address": 134360133,
+      "kind": "thumb"
+    },
+    "SetTransition": {
+      "address": 134360277,
+      "kind": "thumb"
+    },
+    "SetTransitionOut": {
+      "address": 134360721,
+      "kind": "thumb"
+    },
+    "PrepareAssets": {
+      "address": 134357097,
+      "kind": "thumb"
+    },
+    "FinishAssets": {
+      "address": 134360665,
+      "kind": "thumb"
+    },
+    "ClearAssets": {
+      "address": 134339389,
+      "kind": "thumb"
+    },
+    "SetSceneLayer": {
+      "address": 134366685,
+      "kind": "thumb"
+    },
+    "SetSceneOverlay": {
+      "address": 134366833,
+      "kind": "thumb"
+    },
+    "ResetNode": {
+      "address": 134847537,
+      "kind": "thumb"
+    },
+    "ApplyNode": {
+      "address": 134841197,
+      "kind": "thumb"
+    },
+    "ChoiceMask": {
+      "address": 134231465,
+      "kind": "thumb"
+    },
+    "GetActor": {
+      "address": 134835581,
+      "kind": "thumb"
+    },
+    "FindNode": {
+      "address": 134845793,
+      "kind": "thumb"
+    },
+    "CpuSet": {
+      "address": 135534701,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ReadUnitRecordProperty04": {
+      "kind": "thumb",
+      "address": 135051029
+    },
+    "UnitField27HasBit15": {
+      "kind": "thumb",
+      "address": 135037505
+    },
+    "LoadUnitRecordSlot": {
+      "kind": "thumb",
+      "address": 135050845
+    }
+  }
+}

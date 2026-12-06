@@ -1,0 +1,21 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "AllocateRecordScratch": {
+      "address": 134260309,
+      "kind": "thumb"
+    },
+    "FreeRecordScratch": {
+      "address": 134260329,
+      "kind": "thumb"
+    },
+    "GetBattleActionRegistry": {
+      "address": 134835581,
+      "kind": "thumb"
+    },
+    "CollectBattleRecords": {
+      "address": 134847797,
+      "kind": "thumb"
+    }
+  }
+}

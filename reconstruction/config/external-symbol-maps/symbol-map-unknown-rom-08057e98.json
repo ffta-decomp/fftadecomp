@@ -1,0 +1,29 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gRecordData": {
+      "address": 33554432,
+      "kind": "data"
+    },
+    "ResolveMenuRow": {
+      "address": 134579997,
+      "kind": "thumb"
+    },
+    "GetRecordPalette": {
+      "address": 135051797,
+      "kind": "thumb"
+    },
+    "ConfigureTileArea": {
+      "address": 134392677,
+      "kind": "thumb"
+    },
+    "DrawTileCodes": {
+      "address": 134392993,
+      "kind": "thumb"
+    },
+    "DrawNumberTiles": {
+      "address": 134387505,
+      "kind": "thumb"
+    }
+  }
+}

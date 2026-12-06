@@ -1,0 +1,25 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "identity": {
+      "address": 134315965,
+      "kind": "thumb"
+    },
+    "set_cursor": {
+      "address": 134315953,
+      "kind": "thumb"
+    },
+    "prepare_row": {
+      "address": 134546877,
+      "kind": "thumb"
+    },
+    "move_list": {
+      "address": 134314117,
+      "kind": "thumb"
+    },
+    "refresh_row": {
+      "address": 134548381,
+      "kind": "thumb"
+    }
+  }
+}

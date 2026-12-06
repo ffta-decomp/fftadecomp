@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ApplyRecordTransition": {
+      "address": 134841197,
+      "kind": "thumb"
+    }
+  }
+}

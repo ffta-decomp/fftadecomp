@@ -1,0 +1,161 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "CreateInitialSequence": {
+      "address": 135136249,
+      "kind": "thumb"
+    },
+    "AdvanceCurrentSequenceState": {
+      "address": 135084213,
+      "kind": "thumb"
+    },
+    "PollInitialSequence": {
+      "address": 135136733,
+      "kind": "thumb"
+    },
+    "ReadSourceUnavailable": {
+      "address": 135084885,
+      "kind": "thumb"
+    },
+    "CreateActorReadySequence": {
+      "address": 135126889,
+      "kind": "thumb"
+    },
+    "ApplySourceTransition": {
+      "address": 135118937,
+      "kind": "thumb"
+    },
+    "QueryDefinitionReadiness": {
+      "address": 135105357,
+      "kind": "thumb"
+    },
+    "CheckSourceStage": {
+      "address": 135104601,
+      "kind": "thumb"
+    },
+    "ReadSequenceTarget": {
+      "address": 135124133,
+      "kind": "thumb"
+    },
+    "ProjectActorWithDefaultTransition": {
+      "address": 135124809,
+      "kind": "thumb"
+    },
+    "ReadActorFlag15": {
+      "address": 135124797,
+      "kind": "thumb"
+    },
+    "ReadActorSignedDirection": {
+      "address": 135117961,
+      "kind": "thumb"
+    },
+    "CreatePositionedResource": {
+      "address": 135093441,
+      "kind": "thumb"
+    },
+    "ConfigureResourceOptionA": {
+      "address": 134287449,
+      "kind": "thumb"
+    },
+    "ConfigureResourceOptionB": {
+      "address": 134287641,
+      "kind": "thumb"
+    },
+    "InitializeDefinitionRamp": {
+      "address": 135136777,
+      "kind": "thumb"
+    },
+    "CreateTargetSequence": {
+      "address": 135122917,
+      "kind": "thumb"
+    },
+    "CreateSecondarySequence": {
+      "address": 135134605,
+      "kind": "thumb"
+    },
+    "CopyBytes": {
+      "address": 135545853,
+      "kind": "thumb"
+    },
+    "AdvanceDefinitionRamp": {
+      "address": 135136845,
+      "kind": "thumb"
+    },
+    "SetResourceCoordinates": {
+      "address": 134285269,
+      "kind": "thumb"
+    },
+    "CommitResource": {
+      "address": 134287769,
+      "kind": "thumb"
+    },
+    "IsDefinitionRampComplete": {
+      "address": 135136913,
+      "kind": "thumb"
+    },
+    "RemoveDefinitionResource": {
+      "address": 134288425,
+      "kind": "thumb"
+    },
+    "CreateDefinitionPaletteTask": {
+      "address": 135087877,
+      "kind": "thumb"
+    },
+    "IsActorSequenceFinished": {
+      "address": 135127537,
+      "kind": "thumb"
+    },
+    "PollAndReleaseDefinitionWorkset": {
+      "address": 135094053,
+      "kind": "thumb"
+    },
+    "PollFinalResource": {
+      "address": 134288517,
+      "kind": "thumb"
+    },
+    "PollPaletteSequence": {
+      "address": 135087989,
+      "kind": "thumb"
+    },
+    "PollTargetSequence": {
+      "address": 135117405,
+      "kind": "thumb"
+    },
+    "InitialSequenceData": {
+      "address": 138007584,
+      "kind": "data"
+    },
+    "ReadySequenceData": {
+      "address": 138007652,
+      "kind": "data"
+    },
+    "TargetSequenceData": {
+      "address": 138007632,
+      "kind": "data"
+    },
+    "SecondarySequenceData": {
+      "address": 138007656,
+      "kind": "data"
+    },
+    "ThresholdSource": {
+      "address": 135568776,
+      "kind": "data"
+    },
+    "PrimaryResourceData": {
+      "address": 139472292,
+      "kind": "data"
+    },
+    "BurstResourceData": {
+      "address": 139422664,
+      "kind": "data"
+    },
+    "FinalResourceData": {
+      "address": 139460824,
+      "kind": "data"
+    },
+    "PaletteSequenceData": {
+      "address": 143954652,
+      "kind": "data"
+    }
+  }
+}

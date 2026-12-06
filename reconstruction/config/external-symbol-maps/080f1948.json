@@ -1,0 +1,73 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "Setup": {
+      "address": 135088637,
+      "kind": "thumb"
+    },
+    "Layer": {
+      "address": 134266001,
+      "kind": "thumb"
+    },
+    "Model": {
+      "address": 135088997,
+      "kind": "thumb"
+    },
+    "Enable": {
+      "address": 134231585,
+      "kind": "thumb"
+    },
+    "Mask": {
+      "address": 134231465,
+      "kind": "thumb"
+    },
+    "Blend": {
+      "address": 135085725,
+      "kind": "thumb"
+    },
+    "Script": {
+      "address": 135087877,
+      "kind": "thumb"
+    },
+    "RampInit": {
+      "address": 135136777,
+      "kind": "thumb"
+    },
+    "RampStep": {
+      "address": 135136845,
+      "kind": "thumb"
+    },
+    "RampDone": {
+      "address": 135136913,
+      "kind": "thumb"
+    },
+    "Aux": {
+      "address": 135134605,
+      "kind": "thumb"
+    },
+    "Affine": {
+      "address": 135534693,
+      "kind": "thumb"
+    },
+    "Submit": {
+      "address": 134230777,
+      "kind": "thumb"
+    },
+    "PollBlend": {
+      "address": 135085833,
+      "kind": "thumb"
+    },
+    "PollScript": {
+      "address": 135087989,
+      "kind": "thumb"
+    },
+    "PollModel": {
+      "address": 135089453,
+      "kind": "thumb"
+    },
+    "AffineScaleTable": {
+      "address": 137995532,
+      "kind": "data"
+    }
+  }
+}

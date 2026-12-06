@@ -1,0 +1,37 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "CreateObject": {
+      "address": 135093441,
+      "kind": "thumb"
+    },
+    "CopyBytes": {
+      "address": 135545853,
+      "kind": "thumb"
+    },
+    "Cosine": {
+      "address": 134249057,
+      "kind": "thumb"
+    },
+    "Sine": {
+      "address": 134249037,
+      "kind": "thumb"
+    },
+    "SetPosition": {
+      "address": 134285269,
+      "kind": "thumb"
+    },
+    "FindTrailSlot": {
+      "address": 135094181,
+      "kind": "thumb"
+    },
+    "UpdateTrails": {
+      "address": 135094053,
+      "kind": "thumb"
+    },
+    "CloseObjects": {
+      "address": 135094133,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ConfigureWindow": {
+      "address": 134535453,
+      "kind": "thumb"
+    }
+  }
+}

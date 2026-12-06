@@ -1,0 +1,105 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "PairContext": {
+      "address": 33616964,
+      "kind": "data"
+    },
+    "InputState": {
+      "address": 50331648,
+      "kind": "data"
+    },
+    "WorkRam": {
+      "address": 33554432,
+      "kind": "data"
+    },
+    "EligibilityRecords": {
+      "address": 139628340,
+      "kind": "data"
+    },
+    "PaletteWork": {
+      "address": 50346440,
+      "kind": "data"
+    },
+    "ResourceBankA": {
+      "address": 50333872,
+      "kind": "data"
+    },
+    "ResourceBankB": {
+      "address": 50334096,
+      "kind": "data"
+    },
+    "CopyRoutineCell": {
+      "address": 137811132,
+      "kind": "data"
+    },
+    "Call_0802E160": {
+      "address": 134406497,
+      "kind": "thumb"
+    },
+    "Call_0802F4F4": {
+      "address": 134411509,
+      "kind": "thumb"
+    },
+    "Call_0802E3E0": {
+      "address": 134407137,
+      "kind": "thumb"
+    },
+    "Call_0802E520": {
+      "address": 134407457,
+      "kind": "thumb"
+    },
+    "Call_0802A2C0": {
+      "address": 134390465,
+      "kind": "thumb"
+    },
+    "Call_0802E070": {
+      "address": 134406257,
+      "kind": "thumb"
+    },
+    "Call_080A9478": {
+      "address": 134911097,
+      "kind": "thumb"
+    },
+    "Call_08141540": {
+      "address": 135533889,
+      "kind": "thumb"
+    },
+    "Call_08141570": {
+      "address": 135533937,
+      "kind": "thumb"
+    },
+    "Call_080023D0": {
+      "address": 134226897,
+      "kind": "thumb"
+    },
+    "Call_0802F35C": {
+      "address": 134411101,
+      "kind": "thumb"
+    },
+    "Call_080CBA84": {
+      "address": 135051909,
+      "kind": "thumb"
+    },
+    "Call_08142250": {
+      "address": 135537233,
+      "kind": "thumb"
+    },
+    "Call_08019A8C": {
+      "address": 134322829,
+      "kind": "thumb"
+    },
+    "Call_08013404": {
+      "address": 134296581,
+      "kind": "thumb"
+    },
+    "Call_08017FE8": {
+      "address": 134316009,
+      "kind": "thumb"
+    },
+    "Call_08011860": {
+      "address": 134289505,
+      "kind": "thumb"
+    }
+  }
+}

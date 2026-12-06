@@ -1,0 +1,25 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gMenuBoundaryContext": {
+      "address": 33616936,
+      "kind": "data"
+    },
+    "QueryMenuBoundaryMode": {
+      "address": 134675989,
+      "kind": "thumb"
+    },
+    "BindMenuTransition": {
+      "address": 134315445,
+      "kind": "thumb"
+    },
+    "MenuTransitionCallback": {
+      "address": 134315781,
+      "kind": "thumb"
+    },
+    "UpdateMenuPastLastRow": {
+      "address": 134669537,
+      "kind": "thumb"
+    }
+  }
+}

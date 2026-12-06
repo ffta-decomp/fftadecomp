@@ -1,0 +1,217 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gContext": {
+      "address": 50341912,
+      "kind": "data"
+    },
+    "gPending": {
+      "address": 50341876,
+      "kind": "data"
+    },
+    "gWindows": {
+      "address": 50334176,
+      "kind": "data"
+    },
+    "gSurfaceA": {
+      "address": 50333872,
+      "kind": "data"
+    },
+    "gSurfaceB": {
+      "address": 50334096,
+      "kind": "data"
+    },
+    "gSurfaceD": {
+      "address": 50335360,
+      "kind": "data"
+    },
+    "gTasks": {
+      "address": 50341680,
+      "kind": "data"
+    },
+    "gGraphics": {
+      "address": 50335280,
+      "kind": "data"
+    },
+    "gKeys": {
+      "address": 50331648,
+      "kind": "data"
+    },
+    "gResume": {
+      "address": 33616444,
+      "kind": "data"
+    },
+    "gWaitWindow": {
+      "address": 33616445,
+      "kind": "data"
+    },
+    "gAlternate": {
+      "address": 33616446,
+      "kind": "data"
+    },
+    "gScrollX": {
+      "address": 33616447,
+      "kind": "data"
+    },
+    "gScrollY": {
+      "address": 33616448,
+      "kind": "data"
+    },
+    "gChoicesAvailable": {
+      "address": 33616449,
+      "kind": "data"
+    },
+    "gScratch": {
+      "address": 50346080,
+      "kind": "data"
+    },
+    "gTextScratch": {
+      "address": 33569968,
+      "kind": "data"
+    },
+    "gTiles": {
+      "address": 143977204,
+      "kind": "data"
+    },
+    "gPalette": {
+      "address": 143977344,
+      "kind": "data"
+    },
+    "gSelectorData": {
+      "address": 137968508,
+      "kind": "data"
+    },
+    "F_SetPreview": {
+      "address": 134715025,
+      "kind": "thumb"
+    },
+    "F_ResetUnitPreview": {
+      "address": 134697929,
+      "kind": "thumb"
+    },
+    "F_LoadUnitPreview": {
+      "address": 134698529,
+      "kind": "thumb"
+    },
+    "F_InitializeGraphic": {
+      "address": 134530341,
+      "kind": "thumb"
+    },
+    "F_CpuSet": {
+      "address": 135534701,
+      "kind": "thumb"
+    },
+    "F_CopyUnitGraphic": {
+      "address": 135051369,
+      "kind": "thumb"
+    },
+    "F_SetLabel": {
+      "address": 135051477,
+      "kind": "thumb"
+    },
+    "F_ResetActor": {
+      "address": 134695085,
+      "kind": "thumb"
+    },
+    "F_Register": {
+      "address": 134245085,
+      "kind": "thumb"
+    },
+    "EquipmentCallback": {
+      "address": 134706601,
+      "kind": "thumb"
+    },
+    "AbilityAssignmentCallback": {
+      "address": 134711321,
+      "kind": "thumb"
+    },
+    "JobChangeCallback": {
+      "address": 134765225,
+      "kind": "thumb"
+    },
+    "F_HideSelector": {
+      "address": 134782125,
+      "kind": "thumb"
+    },
+    "F_SetWindow": {
+      "address": 134784517,
+      "kind": "thumb"
+    },
+    "F_FillText": {
+      "address": 134789265,
+      "kind": "thumb"
+    },
+    "F_InitSelector": {
+      "address": 134778353,
+      "kind": "thumb"
+    },
+    "F_SetSound": {
+      "address": 135533889,
+      "kind": "thumb"
+    },
+    "F_ShowMessage": {
+      "address": 134322829,
+      "kind": "thumb"
+    },
+    "F_SetActorMode": {
+      "address": 134702113,
+      "kind": "thumb"
+    },
+    "F_MoveGraphic": {
+      "address": 134530953,
+      "kind": "thumb"
+    },
+    "F_RemoveGraphic": {
+      "address": 134530977,
+      "kind": "thumb"
+    },
+    "F_SetRow": {
+      "address": 134772053,
+      "kind": "thumb"
+    },
+    "F_Release": {
+      "address": 134355665,
+      "kind": "thumb"
+    },
+    "F_UnitGraphicSize": {
+      "address": 135051273,
+      "kind": "thumb"
+    },
+    "F_LabelId": {
+      "address": 135051201,
+      "kind": "thumb"
+    },
+    "F_GetDisplay": {
+      "address": 135051561,
+      "kind": "thumb"
+    },
+    "F_Restricted": {
+      "address": 135037505,
+      "kind": "thumb"
+    },
+    "F_HasChoices": {
+      "address": 134697389,
+      "kind": "thumb"
+    },
+    "F_SelectorIndex": {
+      "address": 134782309,
+      "kind": "thumb"
+    },
+    "F_PollSelector": {
+      "address": 134778861,
+      "kind": "thumb"
+    },
+    "F_PollMessage": {
+      "address": 134289505,
+      "kind": "thumb"
+    },
+    "F_GetText": {
+      "address": 134789349,
+      "kind": "thumb"
+    },
+    "__modsi3": {
+      "address": 135539025,
+      "kind": "thumb"
+    }
+  }
+}

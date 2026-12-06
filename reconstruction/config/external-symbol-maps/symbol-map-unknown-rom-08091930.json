@@ -1,0 +1,41 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "AdvanceOtherSnapshotMode": {
+      "address": 134808269,
+      "kind": "thumb"
+    },
+    "AdvanceZeroSnapshotMode": {
+      "address": 134811505,
+      "kind": "thumb"
+    },
+    "BeginConstantRangeTransition": {
+      "address": 135558117,
+      "kind": "thumb"
+    },
+    "BeginSavedRangeTransition": {
+      "address": 135560493,
+      "kind": "thumb"
+    },
+    "IsTransitionTokenComplete": {
+      "address": 135562709,
+      "kind": "thumb"
+    },
+    "ReleaseTransitionToken": {
+      "address": 135562445,
+      "kind": "thumb"
+    },
+    "gLiveCopiedState": {
+      "address": 50346080,
+      "kind": "data"
+    },
+    "gCopyRoutine": {
+      "address": 137811132,
+      "kind": "data"
+    },
+    "CallCopy": {
+      "address": 135537233,
+      "kind": "thumb"
+    }
+  }
+}

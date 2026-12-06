@@ -1,0 +1,21 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "controller": {
+      "address": 33616976,
+      "kind": "data"
+    },
+    "live_save": {
+      "address": 33554432,
+      "kind": "data"
+    },
+    "copy_options": {
+      "address": 137811132,
+      "kind": "data"
+    },
+    "SetGameFlagInBuffer": {
+      "address": 135042573,
+      "kind": "thumb"
+    }
+  }
+}

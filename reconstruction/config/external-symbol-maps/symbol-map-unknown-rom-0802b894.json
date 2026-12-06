@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "GetQueuedUnitTaskPayload": {
+      "address": 134241277,
+      "kind": "thumb"
+    },
+    "SetQueuedUnitTaskState": {
+      "address": 134241193,
+      "kind": "thumb"
+    }
+  }
+}

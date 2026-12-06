@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ReadSceneHandle": {
+      "address": 135404813,
+      "kind": "thumb"
+    },
+    "ReleaseSceneHandle": {
+      "address": 135404473,
+      "kind": "thumb"
+    },
+    "WriteSceneHandle": {
+      "address": 135404833,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ResolveSceneCommandActor": {
+      "address": 135419257,
+      "kind": "thumb"
+    },
+    "GetContentConsumerContext": {
+      "address": 134835581,
+      "kind": "thumb"
+    },
+    "FindPrimaryBattleActor": {
+      "address": 134845793,
+      "kind": "thumb"
+    },
+    "GetScenePathBuffer": {
+      "address": 135404633,
+      "kind": "thumb"
+    },
+    "AllocateSceneTaskBytes": {
+      "address": 135404389,
+      "kind": "thumb"
+    },
+    "ReleaseSceneTaskAllocation": {
+      "address": 135404409,
+      "kind": "thumb"
+    },
+    "GetSceneBattleWorkBuffer": {
+      "address": 135404521,
+      "kind": "thumb"
+    },
+    "SubmitSceneWorkPaths": {
+      "address": 134861097,
+      "kind": "thumb"
+    },
+    "WriteSceneWorkOwnedHalfwords": {
+      "address": 134863245,
+      "kind": "thumb"
+    },
+    "WriteSceneWorkOwnedByte": {
+      "address": 134863321,
+      "kind": "thumb"
+    },
+    "ContainsSceneWorkKey": {
+      "address": 134863213,
+      "kind": "thumb"
+    },
+    "FillScenePathWords": {
+      "address": 135425753,
+      "kind": "thumb"
+    },
+    "gIWRAMClear": {
+      "address": 137811128,
+      "kind": "data"
+    },
+    "_call_via_r0": {
+      "address": 135537221,
+      "kind": "thumb"
+    },
+    "_call_via_r1": {
+      "address": 135537225,
+      "kind": "thumb"
+    },
+    "_call_via_r2": {
+      "address": 135537229,
+      "kind": "thumb"
+    },
+    "_call_via_r3": {
+      "address": 135537233,
+      "kind": "thumb"
+    },
+    "_call_via_r4": {
+      "address": 135537237,
+      "kind": "thumb"
+    },
+    "_call_via_r5": {
+      "address": 135537241,
+      "kind": "thumb"
+    },
+    "_call_via_r6": {
+      "address": 135537245,
+      "kind": "thumb"
+    }
+  }
+}

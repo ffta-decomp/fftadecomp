@@ -1,0 +1,97 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "CreateDefinitionEffectTask": {
+      "address": 135136249,
+      "kind": "thumb"
+    },
+    "FinishDefinitionSequence": {
+      "address": 135084213,
+      "kind": "thumb"
+    },
+    "PollDefinitionEffectTask": {
+      "address": 135136733,
+      "kind": "thumb"
+    },
+    "ReadDefinitionTargetRowCount": {
+      "address": 135124117,
+      "kind": "thumb"
+    },
+    "ReadDefinitionOwnerCoordinates": {
+      "address": 135105625,
+      "kind": "thumb"
+    },
+    "ConfigureDefinitionResourceCoordinates": {
+      "address": 135088637,
+      "kind": "thumb"
+    },
+    "CreateDefinitionResource": {
+      "address": 135088997,
+      "kind": "thumb"
+    },
+    "ReadDisplayHighMaskWord": {
+      "address": 134231465,
+      "kind": "thumb"
+    },
+    "CreateDefinitionAuxiliaryTask": {
+      "address": 135085725,
+      "kind": "thumb"
+    },
+    "CreateDefinitionPaletteTask": {
+      "address": 135087877,
+      "kind": "thumb"
+    },
+    "CreateDefinitionStageTask": {
+      "address": 135134605,
+      "kind": "thumb"
+    },
+    "StartDefinitionOwnerResponse": {
+      "address": 135104805,
+      "kind": "thumb"
+    },
+    "CreateTaskInCurrentGroup": {
+      "address": 134241133,
+      "kind": "thumb"
+    },
+    "PollAndReleaseDefinitionResource": {
+      "address": 135089453,
+      "kind": "thumb"
+    },
+    "PollDefinitionAuxiliary": {
+      "address": 135085833,
+      "kind": "thumb"
+    },
+    "PollDefinitionPalette": {
+      "address": 135087989,
+      "kind": "thumb"
+    },
+    "PollAndReleaseDefinitionChild": {
+      "address": 135136541,
+      "kind": "thumb"
+    },
+    "gOpeningSequence": {
+      "address": 138038448,
+      "kind": "data"
+    },
+    "gResourceRecord": {
+      "address": 143591088,
+      "kind": "data"
+    },
+    "gAuxiliarySequence": {
+      "address": 143973024,
+      "kind": "data"
+    },
+    "gPaletteSequence": {
+      "address": 143960912,
+      "kind": "data"
+    },
+    "gStageSequence": {
+      "address": 138038484,
+      "kind": "data"
+    },
+    "AdvanceNestedDefinitionChild": {
+      "address": 135166981,
+      "kind": "thumb"
+    }
+  }
+}

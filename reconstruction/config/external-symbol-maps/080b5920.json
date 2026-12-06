@@ -1,0 +1,29 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "AllocateScratch": {
+      "address": 134359105,
+      "kind": "thumb"
+    },
+    "FreeScratch": {
+      "address": 134359125,
+      "kind": "thumb"
+    },
+    "DirectionFromDelta": {
+      "address": 134862525,
+      "kind": "thumb"
+    },
+    "CollectTargetPoints": {
+      "address": 134957597,
+      "kind": "thumb"
+    },
+    "FindTargetAt": {
+      "address": 134845981,
+      "kind": "thumb"
+    },
+    "HasPendingEffect": {
+      "address": 134958225,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gSelection": {
+      "address": 33616976,
+      "kind": "data"
+    },
+    "gGame": {
+      "address": 33554432,
+      "kind": "data"
+    },
+    "gFeedback": {
+      "address": 50333872,
+      "kind": "data"
+    },
+    "UpdateChargeFeedback": {
+      "address": 134389529,
+      "kind": "thumb"
+    }
+  }
+}

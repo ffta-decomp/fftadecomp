@@ -1,0 +1,29 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "PlaceResource": {
+      "address": 135098913,
+      "kind": "thumb"
+    },
+    "CreateAuxiliary": {
+      "address": 135085725,
+      "kind": "thumb"
+    },
+    "PollAuxiliary": {
+      "address": 135085833,
+      "kind": "thumb"
+    },
+    "SineValue": {
+      "address": 134249037,
+      "kind": "thumb"
+    },
+    "ScrollX": {
+      "address": 134231305,
+      "kind": "thumb"
+    },
+    "ScrollY": {
+      "address": 134231385,
+      "kind": "thumb"
+    }
+  }
+}

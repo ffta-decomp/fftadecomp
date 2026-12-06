@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "AdvanceSharedPhase": {
+      "address": 135032953,
+      "kind": "thumb"
+    }
+  }
+}

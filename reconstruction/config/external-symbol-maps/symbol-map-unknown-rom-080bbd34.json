@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "EmitCoordinateCadenceEffect": {
+      "address": 135146497,
+      "kind": "thumb"
+    },
+    "PollTaskStateByte": {
+      "address": 135084153,
+      "kind": "thumb"
+    }
+  }
+}

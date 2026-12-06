@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "NativeReferenceTextTable": {
+      "address": 139794128,
+      "kind": "data"
+    },
+    "RetailCall_08018C24": {
+      "address": 134319141,
+      "kind": "thumb"
+    }
+  }
+}

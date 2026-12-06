@@ -1,0 +1,45 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ClearSelectionTree": {
+      "address": 135035361,
+      "kind": "thumb"
+    },
+    "CountOwnerList": {
+      "address": 135035657,
+      "kind": "thumb"
+    },
+    "AllocateIteratorMemory": {
+      "address": 134246713,
+      "kind": "thumb"
+    },
+    "FreeIteratorMemory": {
+      "address": 134246769,
+      "kind": "thumb"
+    },
+    "VisitOwnerList": {
+      "address": 135036097,
+      "kind": "thumb"
+    },
+    "SelectRecordForIterator": {
+      "address": 134357349,
+      "kind": "thumb"
+    },
+    "CountSelectionTree": {
+      "address": 135035681,
+      "kind": "thumb"
+    },
+    "CollectSelectionTree": {
+      "address": 135035805,
+      "kind": "thumb"
+    },
+    "CopyTreeNodeWords": {
+      "address": 135035769,
+      "kind": "thumb"
+    },
+    "_call_via_r2": {
+      "address": 135537229,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gPositionSequence": {
+      "address": 137980096,
+      "kind": "data"
+    },
+    "gMotionSequences": {
+      "address": 137980168,
+      "kind": "data"
+    },
+    "gStageSequence": {
+      "address": 137980228,
+      "kind": "data"
+    },
+    "gBackgroundImage": {
+      "address": 143607424,
+      "kind": "data"
+    },
+    "gPaletteSequences": {
+      "address": 135568520,
+      "kind": "data"
+    },
+    "gAccentSequences": {
+      "address": 135568532,
+      "kind": "data"
+    },
+    "ProjectActorWithDefaultTransition": {
+      "address": 135124809,
+      "kind": "thumb"
+    },
+    "ApplyDefinitionRecordCurrentValue": {
+      "address": 135127309,
+      "kind": "thumb"
+    },
+    "SelectActorFlag256": {
+      "address": 135127997,
+      "kind": "thumb"
+    },
+    "CreatePositionedDefinitionTask": {
+      "address": 135094425,
+      "kind": "thumb"
+    },
+    "CreateDefinitionMotion": {
+      "address": 135122917,
+      "kind": "thumb"
+    },
+    "CreateDefinitionStageTask": {
+      "address": 135134605,
+      "kind": "thumb"
+    },
+    "SetDefinitionBackground": {
+      "address": 135098913,
+      "kind": "thumb"
+    },
+    "CreateDefinitionPaletteTask": {
+      "address": 135087877,
+      "kind": "thumb"
+    },
+    "CreateDefinitionAccentTask": {
+      "address": 135087909,
+      "kind": "thumb"
+    },
+    "ResetDefinitionActor": {
+      "address": 135133389,
+      "kind": "thumb"
+    },
+    "PollPositionedDefinition": {
+      "address": 135094581,
+      "kind": "thumb"
+    },
+    "PollDefinitionPalette": {
+      "address": 135087989,
+      "kind": "thumb"
+    },
+    "PollDefinitionMotion": {
+      "address": 135117405,
+      "kind": "thumb"
+    }
+  }
+}

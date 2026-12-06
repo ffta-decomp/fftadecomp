@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gInventoryClassForCategory": {
+      "address": 137968330,
+      "kind": "data"
+    }
+  }
+}

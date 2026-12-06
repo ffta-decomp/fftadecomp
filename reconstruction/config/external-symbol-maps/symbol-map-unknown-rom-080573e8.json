@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gMenuContext": {
+      "address": 33616936,
+      "kind": "data"
+    },
+    "ApplyMenuRowStyle": {
+      "address": 134579017,
+      "kind": "thumb"
+    },
+    "CommitMenuPanel": {
+      "address": 134394121,
+      "kind": "thumb"
+    }
+  }
+}

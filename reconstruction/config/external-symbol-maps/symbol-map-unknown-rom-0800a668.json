@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gCurrentResourceContext": {
+      "address": 33591284,
+      "kind": "data"
+    },
+    "ReleaseResourceInContext": {
+      "address": 134246769,
+      "kind": "thumb"
+    }
+  }
+}

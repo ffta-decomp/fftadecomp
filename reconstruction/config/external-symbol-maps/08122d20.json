@@ -1,0 +1,21 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ReadCurrentContentIndex": {
+      "address": 134258713,
+      "kind": "thumb"
+    },
+    "WriteSceneMapId": {
+      "address": 135042497,
+      "kind": "thumb"
+    },
+    "ContentDefinitions": {
+      "address": 139775316,
+      "kind": "data"
+    },
+    "SceneRuntimeState": {
+      "address": 33616784,
+      "kind": "data"
+    }
+  }
+}

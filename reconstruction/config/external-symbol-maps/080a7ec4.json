@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ReadItemProperty": {
+      "address": 135047077,
+      "kind": "thumb"
+    },
+    "PlayGameCue": {
+      "address": 135533857,
+      "kind": "thumb"
+    }
+  }
+}

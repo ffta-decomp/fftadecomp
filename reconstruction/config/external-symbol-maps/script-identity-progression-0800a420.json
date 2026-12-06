@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "NActorContext": {
+      "address": 134835581,
+      "kind": "thumb"
+    },
+    "NCollectActors": {
+      "address": 134847709,
+      "kind": "thumb"
+    },
+    "NUnitHasStatusBit12": {
+      "address": 135037593,
+      "kind": "thumb"
+    }
+  }
+}

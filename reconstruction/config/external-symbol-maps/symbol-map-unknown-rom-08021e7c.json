@@ -1,0 +1,25 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "RetailCall_080c7bf4": {
+      "address": 135035893,
+      "kind": "thumb"
+    },
+    "RetailCall_080c7cc0": {
+      "address": 135036097,
+      "kind": "thumb"
+    },
+    "RetailCall_080c7ce4": {
+      "address": 135036133,
+      "kind": "thumb"
+    },
+    "ResetOuterList": {
+      "address": 134357289,
+      "kind": "thumb"
+    },
+    "VisitInnerNode": {
+      "address": 134354053,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ReadCurrentPosition": {
+      "address": 134335909,
+      "kind": "thumb"
+    },
+    "ProjectBattlePoint": {
+      "address": 134334745,
+      "kind": "thumb"
+    },
+    "ConfigurePositionTransition": {
+      "address": 134331285,
+      "kind": "thumb"
+    }
+  }
+}

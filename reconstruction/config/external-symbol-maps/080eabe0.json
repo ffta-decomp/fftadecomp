@@ -1,0 +1,33 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "SpawnRows": {
+      "address": 137989240,
+      "kind": "data"
+    },
+    "Velocities": {
+      "address": 137989480,
+      "kind": "data"
+    },
+    "RemoveParticles": {
+      "address": 135094133,
+      "kind": "thumb"
+    },
+    "FindParticleSlot": {
+      "address": 135094181,
+      "kind": "thumb"
+    },
+    "CreateParticle": {
+      "address": 135093441,
+      "kind": "thumb"
+    },
+    "SineValue": {
+      "address": 134249037,
+      "kind": "thumb"
+    },
+    "SetParticlePosition": {
+      "address": 134285269,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "SetDescriptorByte29": {
+      "address": 134356581,
+      "kind": "thumb"
+    },
+    "DrawOwnedList": {
+      "address": 134356761,
+      "kind": "thumb"
+    },
+    "DrawBank": {
+      "address": 134225137,
+      "kind": "thumb"
+    },
+    "DrawActive": {
+      "address": 134225717,
+      "kind": "thumb"
+    },
+    "UnitBit14": {
+      "address": 135037625,
+      "kind": "thumb"
+    }
+  }
+}

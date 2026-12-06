@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "RestoreDisplayLayerState": {
+      "address": 134337685,
+      "kind": "thumb"
+    },
+    "ConfigureDisplayLayerBindings": {
+      "address": 134359157,
+      "kind": "thumb"
+    },
+    "RefreshDisplayRegisterShadow": {
+      "address": 134359845,
+      "kind": "thumb"
+    }
+  }
+}

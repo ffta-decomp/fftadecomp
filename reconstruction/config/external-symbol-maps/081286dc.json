@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "AdvanceSelectedMissionNotice": {
+      "address": 135430205,
+      "kind": "thumb"
+    },
+    "CreateMissionNoticeTask": {
+      "address": 135404429,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "Import_080608E0_StatePointer": {
+      "address": 33616972,
+      "kind": "data"
+    },
+    "RetailCall_08011860": {
+      "address": 134289505,
+      "kind": "thumb"
+    },
+    "RetailCall_08017d18": {
+      "address": 134315289,
+      "kind": "thumb"
+    },
+    "RetailCall_08017e28": {
+      "address": 134315561,
+      "kind": "thumb"
+    },
+    "RetailCall_08013390": {
+      "address": 134296465,
+      "kind": "thumb"
+    },
+    "SetGameFlag": {
+      "address": 135042421,
+      "kind": "thumb"
+    }
+  }
+}

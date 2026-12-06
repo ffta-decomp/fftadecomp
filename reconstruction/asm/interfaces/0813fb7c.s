@@ -1,0 +1,2 @@
+.global RetailCall_0814186c
+.thumb_set RetailCall_0814186c, 0x0814186d

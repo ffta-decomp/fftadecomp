@@ -1,0 +1,37 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gSceneContentSave": {
+      "address": 33554432,
+      "kind": "data"
+    },
+    "gSceneContentDefinitions": {
+      "address": 139868784,
+      "kind": "data"
+    },
+    "gSceneTransitionControl": {
+      "address": 33616784,
+      "kind": "data"
+    },
+    "FindUnitPoolRecordById": {
+      "address": 135037901,
+      "kind": "thumb"
+    },
+    "GetContentConsumerContext": {
+      "address": 134835581,
+      "kind": "thumb"
+    },
+    "ResolveContentConsumerSelection": {
+      "address": 134845793,
+      "kind": "thumb"
+    },
+    "SetUnitStateEDBit7": {
+      "address": 135062401,
+      "kind": "thumb"
+    },
+    "UpdateSceneEntityActions": {
+      "address": 135415733,
+      "kind": "thumb"
+    }
+  }
+}

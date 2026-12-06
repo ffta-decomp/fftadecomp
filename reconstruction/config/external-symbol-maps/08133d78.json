@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "GetUnitAbilityRange": {
+      "address": 135056993,
+      "kind": "thumb"
+    }
+  }
+}

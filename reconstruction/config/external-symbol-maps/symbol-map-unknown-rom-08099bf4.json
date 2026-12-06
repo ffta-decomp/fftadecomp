@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ReadExistingHandleValue": {
+      "address": 134356109,
+      "kind": "thumb"
+    }
+  }
+}

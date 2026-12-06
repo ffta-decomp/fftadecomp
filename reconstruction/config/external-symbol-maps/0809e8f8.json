@@ -1,0 +1,25 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gTransitionShadow": {
+      "address": 50334016,
+      "kind": "data"
+    },
+    "gTransitionCallback": {
+      "address": 137969716,
+      "kind": "data"
+    },
+    "RefreshNodeBoundary": {
+      "address": 134840349,
+      "kind": "thumb"
+    },
+    "PlayTransitionSound": {
+      "address": 135533857,
+      "kind": "thumb"
+    },
+    "ApplyNodeOperation": {
+      "address": 134841197,
+      "kind": "thumb"
+    }
+  }
+}

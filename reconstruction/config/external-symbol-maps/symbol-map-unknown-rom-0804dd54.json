@@ -1,0 +1,37 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gBackgroundRoot": {
+      "address": 50335328,
+      "kind": "data"
+    },
+    "gBackgroundImage": {
+      "address": 138082928,
+      "kind": "data"
+    },
+    "gBackgroundMap": {
+      "address": 138100068,
+      "kind": "data"
+    },
+    "gBackgroundFlags": {
+      "address": 50334016,
+      "kind": "data"
+    },
+    "AllocateMenuStorage": {
+      "address": 134531673,
+      "kind": "thumb"
+    },
+    "DecodeCustomLzssGraphics": {
+      "address": 134239293,
+      "kind": "thumb"
+    },
+    "CpuSet": {
+      "address": 135534701,
+      "kind": "thumb"
+    },
+    "FreeMenuStorage": {
+      "address": 134531693,
+      "kind": "thumb"
+    }
+  }
+}

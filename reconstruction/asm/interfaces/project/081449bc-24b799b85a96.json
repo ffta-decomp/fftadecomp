@@ -1,0 +1,13 @@
+{
+  "symbols": {
+    "ReadAudioCommandParameter": {
+      "kind": "thumb",
+      "address": 135547233
+    },
+    "ContinueAudioCommandSharedFrame": {
+      "kind": "thumb",
+      "address": 135547247
+    }
+  },
+  "schema": "ffta-external-symbol-map-v1"
+}

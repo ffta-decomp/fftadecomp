@@ -1,0 +1,25 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ClearBytesCell": {
+      "address": 137811128,
+      "kind": "data"
+    },
+    "AllocateRecord": {
+      "address": 134359105,
+      "kind": "thumb"
+    },
+    "FreeRecord": {
+      "address": 134359125,
+      "kind": "thumb"
+    },
+    "ProcessRecords": {
+      "address": 134890301,
+      "kind": "thumb"
+    },
+    "_call_via_r2": {
+      "address": 135537229,
+      "kind": "thumb"
+    }
+  }
+}

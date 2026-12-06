@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "SetExitPanelMode": {
+      "address": 134313225,
+      "kind": "thumb"
+    },
+    "SetExitCursorVisible": {
+      "address": 134315289,
+      "kind": "thumb"
+    },
+    "RegisterMenuExit": {
+      "address": 134256885,
+      "kind": "thumb"
+    }
+  }
+}

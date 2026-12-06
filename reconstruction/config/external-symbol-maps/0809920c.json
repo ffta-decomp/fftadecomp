@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ReadBattleJobPair": {
+      "address": 135459221,
+      "kind": "thumb"
+    }
+  }
+}

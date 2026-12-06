@@ -1,0 +1,29 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "CallCopy": {
+      "address": 135537233,
+      "kind": "thumb"
+    },
+    "Overlay": {
+      "address": 134397253,
+      "kind": "thumb"
+    },
+    "Divide": {
+      "address": 135539377,
+      "kind": "thumb"
+    },
+    "Remainder": {
+      "address": 135539497,
+      "kind": "thumb"
+    },
+    "NextRequest": {
+      "address": 134396425,
+      "kind": "thumb"
+    },
+    "QueueCopy32": {
+      "address": 134220509,
+      "kind": "thumb"
+    }
+  }
+}

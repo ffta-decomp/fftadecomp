@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gEquipmentMenuOwner": {
+      "address": 50341912,
+      "kind": "data"
+    }
+  }
+}

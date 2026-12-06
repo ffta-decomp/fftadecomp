@@ -1,0 +1,73 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "QualifiesRecord": {
+      "address": 135058785,
+      "kind": "thumb"
+    },
+    "ReadSaveByte": {
+      "address": 135042473,
+      "kind": "thumb"
+    },
+    "GetAbilityProperty": {
+      "address": 135056721,
+      "kind": "thumb"
+    },
+    "IsSelectedContextActive": {
+      "address": 135060285,
+      "kind": "thumb"
+    },
+    "MeasureDefinitionValue": {
+      "address": 134371525,
+      "kind": "thumb"
+    },
+    "SelectedContextCondition": {
+      "address": 135059805,
+      "kind": "thumb"
+    },
+    "MetricFromContent": {
+      "address": 134308285,
+      "kind": "thumb"
+    },
+    "SelectedContextFlag": {
+      "address": 135059805,
+      "kind": "thumb"
+    },
+    "TestDefinitionClass": {
+      "address": 134376061,
+      "kind": "thumb"
+    },
+    "TestDefinitionValue": {
+      "address": 134375405,
+      "kind": "thumb"
+    },
+    "TestDefinitionCode": {
+      "address": 134375481,
+      "kind": "thumb"
+    },
+    "TestDefinitionRange": {
+      "address": 134375645,
+      "kind": "thumb"
+    },
+    "TestSpecialContext": {
+      "address": 134376121,
+      "kind": "thumb"
+    },
+    "gInitialSaveImage": {
+      "address": 33554432,
+      "kind": "data"
+    },
+    "gContextSlot_0200F438": {
+      "address": 33616952,
+      "kind": "data"
+    },
+    "gDefinitionBytes_0855187C": {
+      "address": 139794556,
+      "kind": "data"
+    },
+    "gContentPointers_085567F0": {
+      "address": 139814896,
+      "kind": "data"
+    }
+  }
+}

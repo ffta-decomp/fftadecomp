@@ -1,0 +1,101 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "AiUnitField27HasBit12": {
+      "address": 135037593,
+      "kind": "thumb"
+    },
+    "AiSelectUnitAbilityList": {
+      "address": 135056993,
+      "kind": "thumb"
+    },
+    "AiIsAbilityInRoster": {
+      "address": 135478213,
+      "kind": "thumb"
+    },
+    "AiMapSpecialItemIndex": {
+      "address": 135050121,
+      "kind": "thumb"
+    },
+    "AiGetInventoryAvailableQuantity": {
+      "address": 135049909,
+      "kind": "thumb"
+    },
+    "AiIsAbilityAvailable": {
+      "address": 135058785,
+      "kind": "thumb"
+    },
+    "AiCanEnumerateAbilityForMode": {
+      "address": 135478809,
+      "kind": "thumb"
+    },
+    "AiCollectAvailableAbilityIds": {
+      "address": 135479153,
+      "kind": "thumb"
+    },
+    "AiAbilityIdAlreadySelected": {
+      "address": 135479113,
+      "kind": "thumb"
+    },
+    "AiGetEquipmentItemsForUnit": {
+      "address": 135459033,
+      "kind": "thumb"
+    },
+    "AiGetAbilityCostForUnit": {
+      "address": 135458201,
+      "kind": "thumb"
+    },
+    "AiGetAbilityProperty": {
+      "address": 135056721,
+      "kind": "thumb"
+    },
+    "AiReadUnitField": {
+      "address": 135036581,
+      "kind": "thumb"
+    },
+    "AiUnitField19IsZero": {
+      "address": 135037569,
+      "kind": "thumb"
+    },
+    "AiUnitStateEBHasBit7": {
+      "address": 135060381,
+      "kind": "thumb"
+    },
+    "AiUnitStateECBit0": {
+      "address": 135060405,
+      "kind": "thumb"
+    },
+    "AiUnitStateE8HasBit7": {
+      "address": 135059781,
+      "kind": "thumb"
+    },
+    "AiUnitStateE9HasBit0": {
+      "address": 135059805,
+      "kind": "thumb"
+    },
+    "AiUnitStateEBHasBit3": {
+      "address": 135060285,
+      "kind": "thumb"
+    },
+    "AiUnitStateEBHasBit4": {
+      "address": 135060309,
+      "kind": "thumb"
+    },
+    "AiGetItemProperty": {
+      "address": 135047077,
+      "kind": "thumb"
+    },
+    "AiGetUnitCostModifier": {
+      "address": 135058701,
+      "kind": "thumb"
+    },
+    "AiEquipmentHasAbilityGate": {
+      "address": 135059805,
+      "kind": "thumb"
+    },
+    "AiFindAbilityEquipmentItems": {
+      "address": 135455989,
+      "kind": "thumb"
+    }
+  }
+}

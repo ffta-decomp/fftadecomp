@@ -1,0 +1,149 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ConfigureDisplay": {
+      "address": 134305705,
+      "kind": "thumb"
+    },
+    "ConfigureBackground": {
+      "address": 134341721,
+      "kind": "thumb"
+    },
+    "Allocate": {
+      "address": 134359105,
+      "kind": "thumb"
+    },
+    "Free": {
+      "address": 134359125,
+      "kind": "thumb"
+    },
+    "RestoreDisplay": {
+      "address": 134396137,
+      "kind": "thumb"
+    },
+    "SelectNameResource": {
+      "address": 135037901,
+      "kind": "thumb"
+    },
+    "GetEditorResource": {
+      "address": 135051561,
+      "kind": "thumb"
+    },
+    "RestoreNameResource": {
+      "address": 135064193,
+      "kind": "thumb"
+    },
+    "CreateWindow": {
+      "address": 135404389,
+      "kind": "thumb"
+    },
+    "DestroyWindow": {
+      "address": 135404409,
+      "kind": "thumb"
+    },
+    "DrawEditor": {
+      "address": 135439425,
+      "kind": "thumb"
+    },
+    "DrawEditorConfirmation": {
+      "address": 135439661,
+      "kind": "thumb"
+    },
+    "AdvanceSaveNameCommit": {
+      "address": 135439805,
+      "kind": "thumb"
+    },
+    "UpdateEditorInput": {
+      "address": 135440669,
+      "kind": "thumb"
+    },
+    "UpdateEditorSelection": {
+      "address": 135441417,
+      "kind": "thumb"
+    },
+    "PrepareEditorPage": {
+      "address": 135441685,
+      "kind": "thumb"
+    },
+    "UpdateEditor": {
+      "address": 135442061,
+      "kind": "thumb"
+    },
+    "PollEditorOpen": {
+      "address": 135442205,
+      "kind": "thumb"
+    },
+    "PollEditorClose": {
+      "address": 135442581,
+      "kind": "thumb"
+    },
+    "ConfigureEditor": {
+      "address": 135443033,
+      "kind": "thumb"
+    },
+    "ActivateNameResource": {
+      "address": 135443181,
+      "kind": "thumb"
+    },
+    "InitializeEditor": {
+      "address": 135443265,
+      "kind": "thumb"
+    },
+    "CopyEditorPage": {
+      "address": 135443485,
+      "kind": "thumb"
+    },
+    "CopyEditorTiles": {
+      "address": 135443533,
+      "kind": "thumb"
+    },
+    "LoadEditorPage": {
+      "address": 135443561,
+      "kind": "thumb"
+    },
+    "GetEditorPage": {
+      "address": 135443681,
+      "kind": "thumb"
+    },
+    "UpdateEditorCursor": {
+      "address": 135443717,
+      "kind": "thumb"
+    },
+    "PadEditedSaveName": {
+      "address": 135443869,
+      "kind": "thumb"
+    },
+    "BiosCpuSet": {
+      "address": 135534701,
+      "kind": "thumb"
+    },
+    "UnsignedModulo": {
+      "address": 135539497,
+      "kind": "thumb"
+    },
+    "NameByteLength": {
+      "address": 135546041,
+      "kind": "thumb"
+    },
+    "PrimaryLiveName": {
+      "address": 33562396,
+      "kind": "data"
+    },
+    "SecondaryLiveName": {
+      "address": 33563040,
+      "kind": "data"
+    },
+    "DisplayA": {
+      "address": 50333872,
+      "kind": "data"
+    },
+    "DisplayB": {
+      "address": 50334096,
+      "kind": "data"
+    },
+    "InputState": {
+      "address": 50331648,
+      "kind": "data"
+    }
+  }
+}

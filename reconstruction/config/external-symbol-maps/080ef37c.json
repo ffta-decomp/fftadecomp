@@ -1,0 +1,33 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "OpenSequence": {
+      "address": 135136249,
+      "kind": "thumb"
+    },
+    "Cleanup": {
+      "address": 135084213,
+      "kind": "thumb"
+    },
+    "Poll": {
+      "address": 135136733,
+      "kind": "thumb"
+    },
+    "CountTargets": {
+      "address": 135104601,
+      "kind": "thumb"
+    },
+    "PollChildren": {
+      "address": 135136625,
+      "kind": "thumb"
+    },
+    "GetTarget": {
+      "address": 135124133,
+      "kind": "thumb"
+    },
+    "CreateCallback": {
+      "address": 134241133,
+      "kind": "thumb"
+    }
+  }
+}

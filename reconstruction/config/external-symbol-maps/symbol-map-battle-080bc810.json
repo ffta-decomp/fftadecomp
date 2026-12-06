@@ -1,0 +1,29 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "GetSceneActionContextBase": {
+      "address": 134835581,
+      "kind": "thumb"
+    },
+    "GetSelectedUnitRecord": {
+      "address": 134845765,
+      "kind": "thumb"
+    },
+    "CheckUnitEligibility": {
+      "address": 135455913,
+      "kind": "thumb"
+    },
+    "AllocateScratch": {
+      "address": 134359105,
+      "kind": "thumb"
+    },
+    "FreeScratch": {
+      "address": 134359125,
+      "kind": "thumb"
+    },
+    "PopulateScratch": {
+      "address": 134985157,
+      "kind": "thumb"
+    }
+  }
+}

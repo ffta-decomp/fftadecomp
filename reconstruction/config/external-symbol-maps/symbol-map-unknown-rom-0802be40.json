@@ -1,0 +1,29 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gUnitTaskContext": {
+      "address": 33616960,
+      "kind": "data"
+    },
+    "UnitField27HasBit14": {
+      "address": 135037625,
+      "kind": "thumb"
+    },
+    "UnitField27HasBit6": {
+      "address": 135037741,
+      "kind": "thumb"
+    },
+    "TakeUnitTaskRingRecord": {
+      "address": 134396425,
+      "kind": "thumb"
+    },
+    "QueueDmaCopy32": {
+      "address": 134220509,
+      "kind": "thumb"
+    },
+    "QueueDmaFixedSource32": {
+      "address": 134220649,
+      "kind": "thumb"
+    }
+  }
+}

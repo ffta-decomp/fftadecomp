@@ -1,0 +1,53 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gNativeCaptionScratch": {
+      "address": 33569968,
+      "kind": "data"
+    },
+    "gNativeDetailContext": {
+      "address": 50341904,
+      "kind": "data"
+    },
+    "gNativeMenuGraphics": {
+      "address": 50341696,
+      "kind": "data"
+    },
+    "gNativeMenuDisplay": {
+      "address": 50334176,
+      "kind": "data"
+    },
+    "ConfigureNativeMenuWindow": {
+      "address": 134783593,
+      "kind": "thumb"
+    },
+    "RenderNativeTextLayout": {
+      "address": 134308677,
+      "kind": "thumb"
+    },
+    "FillNativeTextRows": {
+      "address": 134309217,
+      "kind": "thumb"
+    },
+    "NativeLayerCell": {
+      "address": 134789349,
+      "kind": "thumb"
+    },
+    "LoadNativeWindowDescriptorTiles": {
+      "address": 134317349,
+      "kind": "thumb"
+    },
+    "WriteSequentialNativeTiles": {
+      "address": 134436473,
+      "kind": "thumb"
+    },
+    "WriteNativeTilePairs": {
+      "address": 134789057,
+      "kind": "thumb"
+    },
+    "CopyNativeHalfwords": {
+      "address": 135534701,
+      "kind": "thumb"
+    }
+  }
+}

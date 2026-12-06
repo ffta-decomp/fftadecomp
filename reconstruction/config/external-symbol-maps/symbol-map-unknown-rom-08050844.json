@@ -1,0 +1,33 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gInputState": {
+      "address": 50331648,
+      "kind": "data"
+    },
+    "ResetInputState": {
+      "address": 134226897,
+      "kind": "thumb"
+    },
+    "PageMenu": {
+      "address": 134548213,
+      "kind": "thumb"
+    },
+    "ClearSelection": {
+      "address": 134548465,
+      "kind": "thumb"
+    },
+    "PlaySound": {
+      "address": 135533889,
+      "kind": "thumb"
+    },
+    "SetCursor": {
+      "address": 134315953,
+      "kind": "thumb"
+    },
+    "UpdateSelectionStyle": {
+      "address": 134548381,
+      "kind": "thumb"
+    }
+  }
+}

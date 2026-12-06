@@ -1,0 +1,53 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "MR04_PanelTileAddress": {
+      "address": 134789421,
+      "kind": "thumb"
+    },
+    "TextRoutine_08015110": {
+      "address": 134304017,
+      "kind": "thumb"
+    },
+    "WriteHalfwordTextWithMode": {
+      "address": 134300381,
+      "kind": "thumb"
+    },
+    "MR04_DrawRewardRow": {
+      "address": 134445617,
+      "kind": "thumb"
+    },
+    "MR04_CpuSet": {
+      "address": 135534701,
+      "kind": "thumb"
+    },
+    "MR04_FillRewardArea": {
+      "address": 134779753,
+      "kind": "thumb"
+    },
+    "IT01_QueuePending": {
+      "address": 134449241,
+      "kind": "thumb"
+    },
+    "MR04_SelectRandomReward": {
+      "address": 135078313,
+      "kind": "thumb"
+    },
+    "GetGameFlag": {
+      "address": 135042369,
+      "kind": "thumb"
+    },
+    "battle_words": {
+      "address": 139814896,
+      "kind": "data"
+    },
+    "data_03002810": {
+      "address": 50341904,
+      "kind": "data"
+    },
+    "data_085668B0": {
+      "address": 139880624,
+      "kind": "data"
+    }
+  }
+}

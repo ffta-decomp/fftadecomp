@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gUnitSelectionState": {
+      "address": 33562832,
+      "kind": "data"
+    },
+    "ReadUnitIndices": {
+      "address": 134684105,
+      "kind": "thumb"
+    }
+  }
+}

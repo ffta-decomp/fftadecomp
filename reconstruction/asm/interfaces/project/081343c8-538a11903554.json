@@ -1,0 +1,77 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "UnitField19IsZero": {
+      "address": 135037569,
+      "kind": "thumb"
+    },
+    "UnitStateE8HasBit6": {
+      "address": 135059757,
+      "kind": "thumb"
+    },
+    "ReadUnitField": {
+      "address": 135036581,
+      "kind": "thumb"
+    },
+    "GetUnitProperty": {
+      "address": 135041777,
+      "kind": "thumb"
+    },
+    "FindSelectedAbilityGroupValue": {
+      "address": 135478649,
+      "kind": "thumb"
+    },
+    "GetAbilityProperty": {
+      "address": 135056721,
+      "kind": "thumb"
+    },
+    "GetItemProperty": {
+      "address": 135047077,
+      "kind": "thumb"
+    },
+    "GetEquipmentItemsForUnit": {
+      "address": 135459033,
+      "kind": "thumb"
+    },
+    "UnitField03InRange6To18": {
+      "address": 135037829,
+      "kind": "thumb"
+    },
+    "AllocateBattleMemory": {
+      "address": 134359105,
+      "kind": "thumb"
+    },
+    "FreeBattleMemory": {
+      "address": 134359125,
+      "kind": "thumb"
+    },
+    "EvaluateCopiedUnitStatus": {
+      "address": 135480013,
+      "kind": "thumb"
+    },
+    "__udivsi3": {
+      "address": 135539377,
+      "kind": "thumb"
+    },
+    "_call_via_r3": {
+      "address": 135537233,
+      "kind": "thumb"
+    },
+    "gBattleActionMemory": {
+      "address": 33554432,
+      "kind": "data"
+    },
+    "gSimulatedStatusIds": {
+      "address": 138054716,
+      "kind": "data"
+    },
+    "gSpecialTargetClassRule": {
+      "address": 139629652,
+      "kind": "data"
+    },
+    "gCopyBytes": {
+      "address": 137811132,
+      "kind": "data"
+    }
+  }
+}

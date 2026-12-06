@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gMenuCommitContext": {
+      "address": 33616936,
+      "kind": "data"
+    },
+    "PlayMenuCommit": {
+      "address": 135533889,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "PanelOwner": {
+      "address": 33616972,
+      "kind": "data"
+    },
+    "RetailCall_080099a4": {
+      "address": 134257061,
+      "kind": "thumb"
+    },
+    "RetailCall_0806025c": {
+      "address": 134611549,
+      "kind": "thumb"
+    },
+    "RetailCall_0805f670": {
+      "address": 134608497,
+      "kind": "thumb"
+    }
+  }
+}

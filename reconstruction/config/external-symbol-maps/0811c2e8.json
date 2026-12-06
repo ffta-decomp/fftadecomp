@@ -1,0 +1,93 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gSceneDisplay": {
+      "address": 50334016,
+      "kind": "data"
+    },
+    "gLayerSceneStartingCoordinates": {
+      "address": 138046488,
+      "kind": "data"
+    },
+    "RetailCall_080034B8": {
+      "address": 134231225,
+      "kind": "thumb"
+    },
+    "RetailCall_08003508": {
+      "address": 134231305,
+      "kind": "thumb"
+    },
+    "RetailCall_08003558": {
+      "address": 134231385,
+      "kind": "thumb"
+    },
+    "RetailCall_080035A8": {
+      "address": 134231465,
+      "kind": "thumb"
+    },
+    "RetailCall_08003A74": {
+      "address": 134232693,
+      "kind": "thumb"
+    },
+    "RetailCall_08003A80": {
+      "address": 134232705,
+      "kind": "thumb"
+    },
+    "RetailCall_0801C960": {
+      "address": 134334817,
+      "kind": "thumb"
+    },
+    "RetailCall_080D35D8": {
+      "address": 135083481,
+      "kind": "thumb"
+    },
+    "RetailCall_080D3E9C": {
+      "address": 135085725,
+      "kind": "thumb"
+    },
+    "RetailCall_080D3F08": {
+      "address": 135085833,
+      "kind": "thumb"
+    },
+    "RetailCall_080D4020": {
+      "address": 135086113,
+      "kind": "thumb"
+    },
+    "RetailCall_080DBA5C": {
+      "address": 135117405,
+      "kind": "thumb"
+    },
+    "RetailCall_080DBDC8": {
+      "address": 135118281,
+      "kind": "thumb"
+    },
+    "RetailCall_080DBEB4": {
+      "address": 135118517,
+      "kind": "thumb"
+    },
+    "RetailCall_080DC1E8": {
+      "address": 135119337,
+      "kind": "thumb"
+    },
+    "RetailCall_080DC224": {
+      "address": 135119397,
+      "kind": "thumb"
+    },
+    "RetailCall_080DFD8C": {
+      "address": 135134605,
+      "kind": "thumb"
+    },
+    "RetailCall_080E0608": {
+      "address": 135136777,
+      "kind": "thumb"
+    },
+    "RetailCall_080E064C": {
+      "address": 135136845,
+      "kind": "thumb"
+    },
+    "RetailCall_080E0690": {
+      "address": 135136913,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ReadActorCellValue": {
+      "address": 134847517,
+      "kind": "thumb"
+    }
+  }
+}

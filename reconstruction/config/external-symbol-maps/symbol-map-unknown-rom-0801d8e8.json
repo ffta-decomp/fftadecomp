@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gContinuationState": {
+      "address": 33587560,
+      "kind": "data"
+    },
+    "SetSharedUpdateFlagTwo": {
+      "address": 134338841,
+      "kind": "thumb"
+    }
+  }
+}

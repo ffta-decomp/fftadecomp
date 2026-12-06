@@ -1,0 +1,29 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ReadTargetValue": {
+      "address": 135046125,
+      "kind": "thumb"
+    },
+    "EvaluateTargetValue": {
+      "address": 135539377,
+      "kind": "thumb"
+    },
+    "CheckActorTargetValue": {
+      "address": 135451765,
+      "kind": "thumb"
+    },
+    "CoreContinuation_0012C8DC": {
+      "address": 135448797,
+      "kind": "thumb"
+    },
+    "ReadTargetKind": {
+      "address": 135058701,
+      "kind": "thumb"
+    },
+    "CoreContinuation_0012D5A0": {
+      "address": 135452065,
+      "kind": "thumb"
+    }
+  }
+}

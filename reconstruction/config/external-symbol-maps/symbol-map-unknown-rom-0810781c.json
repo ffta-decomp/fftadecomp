@@ -1,0 +1,137 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "CreateInitialSequence": {
+      "address": 135136249,
+      "kind": "thumb"
+    },
+    "AdvanceCurrentSequenceState": {
+      "address": 135084213,
+      "kind": "thumb"
+    },
+    "PollInitialSequence": {
+      "address": 135136733,
+      "kind": "thumb"
+    },
+    "ReadSourceUnavailable": {
+      "address": 135084885,
+      "kind": "thumb"
+    },
+    "CreateSecondarySequence": {
+      "address": 135134605,
+      "kind": "thumb"
+    },
+    "CreateActorReadySequence": {
+      "address": 135126889,
+      "kind": "thumb"
+    },
+    "CreateOppositePhaseTask": {
+      "address": 134241133,
+      "kind": "thumb"
+    },
+    "CheckSourceStage": {
+      "address": 135104601,
+      "kind": "thumb"
+    },
+    "ReadSequenceTarget": {
+      "address": 135124133,
+      "kind": "thumb"
+    },
+    "ProjectActorWithDefaultTransition": {
+      "address": 135124809,
+      "kind": "thumb"
+    },
+    "QueryProjectedActorAdjustment": {
+      "address": 135124797,
+      "kind": "thumb"
+    },
+    "CreatePositionedDefinitionTask": {
+      "address": 135094425,
+      "kind": "thumb"
+    },
+    "ConfigureDefinitionCoordinates": {
+      "address": 135088637,
+      "kind": "thumb"
+    },
+    "CreateDefinitionResource": {
+      "address": 135088997,
+      "kind": "thumb"
+    },
+    "ReadDisplayHighBitMask": {
+      "address": 134231465,
+      "kind": "thumb"
+    },
+    "CreateAuthoredSequence": {
+      "address": 135085725,
+      "kind": "thumb"
+    },
+    "CreateTargetSequence": {
+      "address": 135122917,
+      "kind": "thumb"
+    },
+    "PollAuthoredSequence": {
+      "address": 135085833,
+      "kind": "thumb"
+    },
+    "PollDefinitionResource": {
+      "address": 135089453,
+      "kind": "thumb"
+    },
+    "PollAndReleaseChild": {
+      "address": 135136541,
+      "kind": "thumb"
+    },
+    "PollPositionedDefinition": {
+      "address": 135094581,
+      "kind": "thumb"
+    },
+    "PollTargetSequence": {
+      "address": 135117405,
+      "kind": "thumb"
+    },
+    "InitialSequenceData": {
+      "address": 138022036,
+      "kind": "data"
+    },
+    "SecondaryStartData": {
+      "address": 138022152,
+      "kind": "data"
+    },
+    "ReadyParameters": {
+      "address": 138022128,
+      "kind": "data"
+    },
+    "ReadySequences": {
+      "address": 138022120,
+      "kind": "data"
+    },
+    "PositionedSequence": {
+      "address": 138022084,
+      "kind": "data"
+    },
+    "DisplayResource": {
+      "address": 143584084,
+      "kind": "data"
+    },
+    "AuthoredSequence": {
+      "address": 143972420,
+      "kind": "data"
+    },
+    "TargetSequenceData": {
+      "address": 138022132,
+      "kind": "data"
+    },
+    "SecondaryImpactData": {
+      "address": 138022184,
+      "kind": "data"
+    },
+    "DisplayShadowControl": {
+      "address": 50334016,
+      "kind": "data"
+    },
+    "HandshakeActorCallback": {
+      "address": 135296217,
+      "kind": "thumb"
+    }
+  }
+}

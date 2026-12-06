@@ -1,0 +1,21 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ResolveScriptUnit": {
+      "address": 135419257,
+      "kind": "thumb"
+    },
+    "UnitField27HasBit5": {
+      "address": 135037769,
+      "kind": "thumb"
+    },
+    "UnitField27HasBit8": {
+      "address": 135037797,
+      "kind": "thumb"
+    },
+    "UnitField27HasBit14": {
+      "address": 135037625,
+      "kind": "thumb"
+    }
+  }
+}

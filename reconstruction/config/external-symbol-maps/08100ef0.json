@@ -1,0 +1,113 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "Nested": {
+      "address": 135124093,
+      "kind": "thumb"
+    },
+    "Source": {
+      "address": 135118173,
+      "kind": "thumb"
+    },
+    "Destination": {
+      "address": 135105405,
+      "kind": "thumb"
+    },
+    "Id": {
+      "address": 135124105,
+      "kind": "thumb"
+    },
+    "Create": {
+      "address": 135094233,
+      "kind": "thumb"
+    },
+    "Enable": {
+      "address": 134285445,
+      "kind": "thumb"
+    },
+    "Visible": {
+      "address": 134287709,
+      "kind": "thumb"
+    },
+    "FlagA": {
+      "address": 134287609,
+      "kind": "thumb"
+    },
+    "FlagB": {
+      "address": 134288105,
+      "kind": "thumb"
+    },
+    "SpriteInfo": {
+      "address": 134287341,
+      "kind": "thumb"
+    },
+    "Child": {
+      "address": 134288201,
+      "kind": "thumb"
+    },
+    "ChildMode": {
+      "address": 134287785,
+      "kind": "thumb"
+    },
+    "Motion": {
+      "address": 135094917,
+      "kind": "thumb"
+    },
+    "Started": {
+      "address": 135095241,
+      "kind": "thumb"
+    },
+    "Attach": {
+      "address": 135095709,
+      "kind": "thumb"
+    },
+    "Stop": {
+      "address": 135093281,
+      "kind": "thumb"
+    },
+    "Aux": {
+      "address": 135134605,
+      "kind": "thumb"
+    },
+    "Transform": {
+      "address": 134288077,
+      "kind": "thumb"
+    },
+    "Tick": {
+      "address": 135095601,
+      "kind": "thumb"
+    },
+    "UpdateRecord": {
+      "address": 135105749,
+      "kind": "thumb"
+    },
+    "Position": {
+      "address": 134285269,
+      "kind": "thumb"
+    },
+    "Busy": {
+      "address": 135105357,
+      "kind": "thumb"
+    },
+    "Complete": {
+      "address": 135095417,
+      "kind": "thumb"
+    },
+    "Destroy": {
+      "address": 134288425,
+      "kind": "thumb"
+    },
+    "DestroyChildren": {
+      "address": 135094133,
+      "kind": "thumb"
+    },
+    "InitialAngles": {
+      "address": 138013528,
+      "kind": "data"
+    },
+    "ReturnAngles": {
+      "address": 138013534,
+      "kind": "data"
+    }
+  }
+}

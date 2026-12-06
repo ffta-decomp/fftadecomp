@@ -1,0 +1,125 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "CreateIndexedInitial": {
+      "address": 135136249,
+      "kind": "thumb"
+    },
+    "PollIndexedInitial": {
+      "address": 135136733,
+      "kind": "thumb"
+    },
+    "CountIndexedTargets": {
+      "address": 135104601,
+      "kind": "thumb"
+    },
+    "GetIndexedTarget": {
+      "address": 135124133,
+      "kind": "thumb"
+    },
+    "ProjectIndexedTarget": {
+      "address": 135124809,
+      "kind": "thumb"
+    },
+    "ReadIndexedProjectedActorFlag": {
+      "address": 135124797,
+      "kind": "thumb"
+    },
+    "CreateIndexedPositioned": {
+      "address": 135094425,
+      "kind": "thumb"
+    },
+    "ConfigureIndexedResourceCoordinates": {
+      "address": 135088637,
+      "kind": "thumb"
+    },
+    "CreateIndexedResource": {
+      "address": 135088997,
+      "kind": "thumb"
+    },
+    "IndexedDisplayMask": {
+      "address": 134231465,
+      "kind": "thumb"
+    },
+    "CreateIndexedSequence": {
+      "address": 135085725,
+      "kind": "thumb"
+    },
+    "CreateIndexedSecondary": {
+      "address": 135122917,
+      "kind": "thumb"
+    },
+    "CreateIndexedStage": {
+      "address": 135134605,
+      "kind": "thumb"
+    },
+    "PollIndexedSequence": {
+      "address": 135085833,
+      "kind": "thumb"
+    },
+    "PollIndexedResource": {
+      "address": 135089453,
+      "kind": "thumb"
+    },
+    "PollIndexedPositioned": {
+      "address": 135094581,
+      "kind": "thumb"
+    },
+    "PollIndexedSecondary": {
+      "address": 135117405,
+      "kind": "thumb"
+    },
+    "_call_via_r2": {
+      "address": 135537229,
+      "kind": "thumb"
+    },
+    "IndexedInitialCounts": {
+      "address": 138009244,
+      "kind": "data"
+    },
+    "IndexedPositionedIds": {
+      "address": 138009488,
+      "kind": "data"
+    },
+    "IndexedSecondaryParameters": {
+      "address": 138009616,
+      "kind": "data"
+    },
+    "IndexedInitialResources": {
+      "address": 138009224,
+      "kind": "data"
+    },
+    "IndexedPositionedSequences": {
+      "address": 138009468,
+      "kind": "data"
+    },
+    "IndexedResourceDescriptors": {
+      "address": 138009624,
+      "kind": "data"
+    },
+    "IndexedSequences": {
+      "address": 138009644,
+      "kind": "data"
+    },
+    "IndexedSecondarySequences": {
+      "address": 138009596,
+      "kind": "data"
+    },
+    "IndexedResourceValues": {
+      "address": 138008776,
+      "kind": "data"
+    },
+    "IndexedStageParameters": {
+      "address": 138009664,
+      "kind": "data"
+    },
+    "IndexedStageInitializer": {
+      "address": 137811128,
+      "kind": "data"
+    },
+    "IndexedDisplayFlags": {
+      "address": 50334016,
+      "kind": "data"
+    }
+  }
+}

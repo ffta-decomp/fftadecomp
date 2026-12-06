@@ -1,0 +1,145 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ReadDefinitionTargetCount": {
+      "address": 135124117,
+      "kind": "thumb"
+    },
+    "GetDefinitionTargetComponent": {
+      "address": 135124149,
+      "kind": "thumb"
+    },
+    "RefreshDefinitionTarget": {
+      "address": 135127657,
+      "kind": "thumb"
+    },
+    "CleanupDefinitionInputs": {
+      "address": 135084213,
+      "kind": "thumb"
+    },
+    "GetActorNestedRecord": {
+      "address": 135124093,
+      "kind": "thumb"
+    },
+    "SetNestedRecordCurrentValue": {
+      "address": 135127309,
+      "kind": "thumb"
+    },
+    "CreateNestedRecordTask": {
+      "address": 135128241,
+      "kind": "thumb"
+    },
+    "CreateSequenceStage": {
+      "address": 135134605,
+      "kind": "thumb"
+    },
+    "CreatePaletteTask": {
+      "address": 135087877,
+      "kind": "thumb"
+    },
+    "PollAndReleasePalette": {
+      "address": 135087989,
+      "kind": "thumb"
+    },
+    "CreateRecordMotionTask": {
+      "address": 135133613,
+      "kind": "thumb"
+    },
+    "PollAndReleaseMotion": {
+      "address": 135117405,
+      "kind": "thumb"
+    },
+    "CreateOppositePhaseChild": {
+      "address": 134241133,
+      "kind": "thumb"
+    },
+    "PollAndReleaseChild": {
+      "address": 135136541,
+      "kind": "thumb"
+    },
+    "SelectActorFlag256": {
+      "address": 135127997,
+      "kind": "thumb"
+    },
+    "GetDefinitionValues": {
+      "address": 135084293,
+      "kind": "thumb"
+    },
+    "AllocateSequenceBuffer": {
+      "address": 134260309,
+      "kind": "thumb"
+    },
+    "MapDefinitionValues": {
+      "address": 135562009,
+      "kind": "thumb"
+    },
+    "BeginSavedRangeTransition": {
+      "address": 135560493,
+      "kind": "thumb"
+    },
+    "ReleaseCompletedRangeRequest": {
+      "address": 135562445,
+      "kind": "thumb"
+    },
+    "FreeSequenceBuffer": {
+      "address": 134260329,
+      "kind": "thumb"
+    },
+    "GetDefinitionTarget": {
+      "address": 135124133,
+      "kind": "thumb"
+    },
+    "ReadOptionalTargetObject": {
+      "address": 135124165,
+      "kind": "thumb"
+    },
+    "SelectObjectViewport": {
+      "address": 135116857,
+      "kind": "thumb"
+    },
+    "QuerySequenceReadiness": {
+      "address": 135105357,
+      "kind": "thumb"
+    },
+    "PollMotionArray": {
+      "address": 135117497,
+      "kind": "thumb"
+    },
+    "CreateTargetMotion": {
+      "address": 135122917,
+      "kind": "thumb"
+    },
+    "RunFirstStageChild": {
+      "address": 135367177,
+      "kind": "thumb"
+    },
+    "RunSecondStageChild": {
+      "address": 135367361,
+      "kind": "thumb"
+    },
+    "RunThirdStageChild": {
+      "address": 135367573,
+      "kind": "thumb"
+    },
+    "RunFourthStageChild": {
+      "address": 135367757,
+      "kind": "thumb"
+    },
+    "gAuthoredOpeningStage": {
+      "address": 138043980,
+      "kind": "data"
+    },
+    "gAuthoredSecondStage": {
+      "address": 138043988,
+      "kind": "data"
+    },
+    "gAuthoredPalette": {
+      "address": 143967064,
+      "kind": "data"
+    },
+    "gAuthoredTargetMotion": {
+      "address": 138043960,
+      "kind": "data"
+    }
+  }
+}

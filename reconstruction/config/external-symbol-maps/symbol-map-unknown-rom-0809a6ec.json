@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "VisitLinkedNodes": {
+      "address": 135036097,
+      "kind": "thumb"
+    },
+    "VisitListOwnerWord": {
+      "address": 134851561,
+      "kind": "thumb"
+    },
+    "CoreClosure31_0009ACB4": {
+      "address": 134851765,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gRecordCopy": {
+      "address": 137811132,
+      "kind": "data"
+    },
+    "CallRecordCopy": {
+      "address": 135537233,
+      "kind": "thumb"
+    }
+  }
+}

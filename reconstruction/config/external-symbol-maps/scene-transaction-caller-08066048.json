@@ -1,0 +1,37 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gContext": {
+      "address": 33616980,
+      "kind": "data"
+    },
+    "gCopyRoutine": {
+      "address": 137811132,
+      "kind": "data"
+    },
+    "AllocateBuffer": {
+      "address": 134241025,
+      "kind": "thumb"
+    },
+    "FreeBuffer": {
+      "address": 134241037,
+      "kind": "thumb"
+    },
+    "GetGameFlag": {
+      "address": 135042369,
+      "kind": "thumb"
+    },
+    "SetGameFlag": {
+      "address": 135042421,
+      "kind": "thumb"
+    },
+    "FillRecords": {
+      "address": 135080405,
+      "kind": "thumb"
+    },
+    "CopyTrampoline": {
+      "address": 135537233,
+      "kind": "thumb"
+    }
+  }
+}

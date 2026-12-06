@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "CoreRegion_0012C7F4": {
+      "address": 135448565,
+      "kind": "thumb"
+    }
+  }
+}

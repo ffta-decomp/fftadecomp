@@ -1,0 +1,109 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "func_080DD47C": {
+      "address": 135124093,
+      "kind": "thumb"
+    },
+    "func_080DBDEC": {
+      "address": 135118317,
+      "kind": "thumb"
+    },
+    "func_080E03F8": {
+      "address": 135136249,
+      "kind": "thumb"
+    },
+    "func_080D38B4": {
+      "address": 135084213,
+      "kind": "thumb"
+    },
+    "func_080E05DC": {
+      "address": 135136733,
+      "kind": "thumb"
+    },
+    "func_080DFD68": {
+      "address": 135134569,
+      "kind": "thumb"
+    },
+    "func_080DFED8": {
+      "address": 135134937,
+      "kind": "thumb"
+    },
+    "func_080DFD8C": {
+      "address": 135134605,
+      "kind": "thumb"
+    },
+    "func_08005B6C": {
+      "address": 134241133,
+      "kind": "thumb"
+    },
+    "func_08005BFC": {
+      "address": 134241277,
+      "kind": "thumb"
+    },
+    "func_08005B58": {
+      "address": 134241113,
+      "kind": "thumb"
+    },
+    "func_080D3E9C": {
+      "address": 135085725,
+      "kind": "thumb"
+    },
+    "func_080D3F08": {
+      "address": 135085833,
+      "kind": "thumb"
+    },
+    "func_0801E5E0": {
+      "address": 134342113,
+      "kind": "thumb"
+    },
+    "func_080DFE28": {
+      "address": 135134761,
+      "kind": "thumb"
+    },
+    "func_080EDB80": {
+      "address": 135191425,
+      "kind": "thumb"
+    },
+    "func_080D8858": {
+      "address": 135104601,
+      "kind": "thumb"
+    },
+    "func_080EDB98": {
+      "address": 135191449,
+      "kind": "thumb"
+    },
+    "func_080EDBDC": {
+      "address": 135191517,
+      "kind": "thumb"
+    },
+    "func_080EC7DC": {
+      "address": 135186397,
+      "kind": "thumb"
+    },
+    "func_080EC6D8": {
+      "address": 135186137,
+      "kind": "thumb"
+    },
+    "func_080ECCDC": {
+      "address": 135187677,
+      "kind": "thumb"
+    },
+    "data_083990C8": {
+      "address": 137990344,
+      "kind": "data"
+    },
+    "data_0839923C": {
+      "address": 137990716,
+      "kind": "data"
+    },
+    "data_08399160": {
+      "address": 137990496,
+      "kind": "data"
+    },
+    "data_0894D710": {
+      "address": 143972112,
+      "kind": "data"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "scratch_object": {
+      "address": 33569968,
+      "kind": "data"
+    },
+    "decode": {
+      "address": 134239001,
+      "kind": "thumb"
+    },
+    "copy": {
+      "address": 135534701,
+      "kind": "thumb"
+    },
+    "divide": {
+      "address": 135539377,
+      "kind": "thumb"
+    },
+    "modulo": {
+      "address": 135539497,
+      "kind": "thumb"
+    }
+  }
+}

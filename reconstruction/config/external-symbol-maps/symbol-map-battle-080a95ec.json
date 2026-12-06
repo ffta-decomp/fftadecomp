@@ -1,0 +1,25 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ReadUnitEffectOutput": {
+      "address": 135459033,
+      "kind": "thumb"
+    },
+    "TestUnitCoordinates": {
+      "address": 135455145,
+      "kind": "thumb"
+    },
+    "ReadUnitEffectValue": {
+      "address": 135455025,
+      "kind": "thumb"
+    },
+    "TestEffectChance": {
+      "address": 135459293,
+      "kind": "thumb"
+    },
+    "UnitField03InRange6To18": {
+      "address": 135037829,
+      "kind": "thumb"
+    }
+  }
+}

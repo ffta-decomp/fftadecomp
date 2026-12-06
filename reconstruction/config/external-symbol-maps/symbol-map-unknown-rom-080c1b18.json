@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gBattleRecordedActionView": {
+      "address": 33620472,
+      "kind": "data"
+    }
+  }
+}

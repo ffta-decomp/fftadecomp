@@ -1,0 +1,21 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ResolveSceneUnit": {
+      "address": 135419257,
+      "kind": "thumb"
+    },
+    "DetermineSceneFacing": {
+      "address": 135416525,
+      "kind": "thumb"
+    },
+    "ProcessSceneActorDirectionTransition": {
+      "address": 135425021,
+      "kind": "thumb"
+    },
+    "CreateSceneCommandTask": {
+      "address": 135404429,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "GetInventoryChoiceState": {
+      "address": 134241277,
+      "kind": "thumb"
+    },
+    "gInventoryFixedContentIds": {
+      "address": 139632356,
+      "kind": "data"
+    }
+  }
+}

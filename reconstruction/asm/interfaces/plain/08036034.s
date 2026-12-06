@@ -1,0 +1,10 @@
+.global CollectUpdatedMissionRecords
+.thumb_set CollectUpdatedMissionRecords, 0x80d1c95
+.global MissionCollectionRoot
+.set MissionCollectionRoot, 0x3002810
+.global MissionSnapshotsDiffer
+.thumb_set MissionSnapshotsDiffer, 0x8035fc5
+.global ReloadMissionSnapshotFromSave
+.thumb_set ReloadMissionSnapshotFromSave, 0x8035f8d
+.global StoreCachedMissionRecord
+.thumb_set StoreCachedMissionRecord, 0x80301b1

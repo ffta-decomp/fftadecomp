@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gRandomChoiceDefinitions": {
+      "address": 139579776,
+      "kind": "data"
+    },
+    "gRandomMissionItemChoices": {
+      "address": 33562416,
+      "kind": "data"
+    },
+    "MissionItemSignedRemainder": {
+      "address": 135539025,
+      "kind": "thumb"
+    }
+  }
+}

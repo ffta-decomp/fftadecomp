@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "SelectAudioCue": {
+      "address": 135533889,
+      "kind": "thumb"
+    },
+    "CheckGameFlag": {
+      "address": 135042369,
+      "kind": "thumb"
+    }
+  }
+}

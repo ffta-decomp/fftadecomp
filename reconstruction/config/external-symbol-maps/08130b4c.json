@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "UnitField19IsZero": {
+      "address": 135037569,
+      "kind": "thumb"
+    },
+    "UnsignedEffectRemainder": {
+      "address": 135539497,
+      "kind": "thumb"
+    }
+  }
+}

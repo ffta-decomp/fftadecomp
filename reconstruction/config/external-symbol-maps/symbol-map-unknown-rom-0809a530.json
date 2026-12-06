@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ThumbCall_08021e28": {
+      "address": 134356521,
+      "kind": "thumb"
+    }
+  }
+}

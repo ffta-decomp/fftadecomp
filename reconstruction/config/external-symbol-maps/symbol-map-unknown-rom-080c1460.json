@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gBattleRecordBufferView": {
+      "address": 33620472,
+      "kind": "data"
+    },
+    "ReleaseBattleRecordMemory": {
+      "address": 134359125,
+      "kind": "thumb"
+    }
+  }
+}

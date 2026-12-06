@@ -1,0 +1,41 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gSceneRequest": {
+      "address": 33616784,
+      "kind": "data"
+    },
+    "gSelectedSceneUnit": {
+      "address": 50341876,
+      "kind": "data"
+    },
+    "gSelectedSceneObject": {
+      "address": 50341844,
+      "kind": "data"
+    },
+    "GetUnitTaskHandle": {
+      "address": 134403885,
+      "kind": "thumb"
+    },
+    "ReadUnitTaskState": {
+      "address": 134396033,
+      "kind": "thumb"
+    },
+    "BeginSceneRequestTransition": {
+      "address": 134360277,
+      "kind": "thumb"
+    },
+    "GetSelectedBattleUnit": {
+      "address": 134386941,
+      "kind": "thumb"
+    },
+    "GetBattleActionRegistry": {
+      "address": 134835581,
+      "kind": "thumb"
+    },
+    "FindPrimaryActor": {
+      "address": 134845793,
+      "kind": "thumb"
+    }
+  }
+}

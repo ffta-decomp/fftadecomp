@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "PrepareSelectionContents": {
+      "address": 134483261,
+      "kind": "thumb"
+    },
+    "DrawSelectionAtOffset": {
+      "address": 134483365,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "PrepareRangeRemoval": {
+      "address": 135563065,
+      "kind": "thumb"
+    },
+    "FreeRangeRecord": {
+      "address": 134246769,
+      "kind": "thumb"
+    }
+  }
+}

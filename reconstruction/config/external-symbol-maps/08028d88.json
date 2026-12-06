@@ -1,0 +1,25 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "PollManagedSelectionTransition": {
+      "address": 134289505,
+      "kind": "thumb"
+    },
+    "RestoreManagedBattleRecordMode": {
+      "address": 134367933,
+      "kind": "thumb"
+    },
+    "RestoreManagedWidgetMode": {
+      "address": 134315289,
+      "kind": "thumb"
+    },
+    "RefreshManagedWidget": {
+      "address": 134315561,
+      "kind": "thumb"
+    },
+    "WriteManagedEffectByte": {
+      "address": 134911097,
+      "kind": "thumb"
+    }
+  }
+}

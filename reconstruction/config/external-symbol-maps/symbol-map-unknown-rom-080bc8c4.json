@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gBattleNodeWorkspace": {
+      "address": 33620272,
+      "kind": "data"
+    },
+    "gClearBytesRoutine": {
+      "address": 137811128,
+      "kind": "data"
+    },
+    "CallMemoryRoutine": {
+      "address": 135537229,
+      "kind": "thumb"
+    }
+  }
+}

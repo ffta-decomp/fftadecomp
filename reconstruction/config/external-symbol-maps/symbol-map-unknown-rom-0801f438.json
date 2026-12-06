@@ -1,0 +1,29 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "BiosCpuFastSet": {
+      "address": 135534697,
+      "kind": "thumb"
+    },
+    "BiosLz77UnCompWram": {
+      "address": 135534737,
+      "kind": "thumb"
+    },
+    "WriteMapTerrainRuns": {
+      "address": 134344857,
+      "kind": "thumb"
+    },
+    "gAuthoredMapRecords": {
+      "address": 139890948,
+      "kind": "data"
+    },
+    "gMapTerrainCells": {
+      "address": 33586352,
+      "kind": "data"
+    },
+    "gMapTerrainScratch": {
+      "address": 33569968,
+      "kind": "data"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "KeyState": {
+      "address": 50331648,
+      "kind": "data"
+    },
+    "ChoiceView": {
+      "address": 33562832,
+      "kind": "data"
+    },
+    "RequestDefinitionRoute": {
+      "address": 135533937,
+      "kind": "thumb"
+    },
+    "RequestFixedDefinition": {
+      "address": 135533889,
+      "kind": "thumb"
+    },
+    "ResetDialogTextState": {
+      "address": 134296421,
+      "kind": "thumb"
+    },
+    "RenderDialogRecord": {
+      "address": 134290225,
+      "kind": "thumb"
+    }
+  }
+}

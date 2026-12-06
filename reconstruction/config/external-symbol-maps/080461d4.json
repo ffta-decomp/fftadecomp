@@ -1,0 +1,45 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "g_table_0855AE4C": {
+      "address": 139832908,
+      "kind": "data"
+    },
+    "g_state_02000000": {
+      "address": 33554432,
+      "kind": "data"
+    },
+    "data_0600AFE0": {
+      "address": 100708320,
+      "kind": "data"
+    },
+    "g_state_03002810": {
+      "address": 50341904,
+      "kind": "data"
+    },
+    "data_085668B0": {
+      "address": 139880624,
+      "kind": "data"
+    },
+    "func_0808B92C": {
+      "address": 134789421,
+      "kind": "thumb"
+    },
+    "func_080142DC": {
+      "address": 134300381,
+      "kind": "thumb"
+    },
+    "func_08015110": {
+      "address": 134304017,
+      "kind": "thumb"
+    },
+    "func_080379A8": {
+      "address": 134445481,
+      "kind": "thumb"
+    },
+    "func_080378C8": {
+      "address": 134445257,
+      "kind": "thumb"
+    }
+  }
+}

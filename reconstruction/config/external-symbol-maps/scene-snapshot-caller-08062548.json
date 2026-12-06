@@ -1,0 +1,21 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gChoiceFlowContext": {
+      "address": 33616976,
+      "kind": "data"
+    },
+    "PollChoiceFlowInput": {
+      "address": 135033817,
+      "kind": "thumb"
+    },
+    "RequestFlowMode": {
+      "address": 135033269,
+      "kind": "thumb"
+    },
+    "SelectFlowContentRecord": {
+      "address": 134618269,
+      "kind": "thumb"
+    }
+  }
+}

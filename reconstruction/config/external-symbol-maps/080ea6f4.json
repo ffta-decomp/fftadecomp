@@ -1,0 +1,69 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "DisplayShadow": {
+      "address": 50334016,
+      "kind": "data"
+    },
+    "CopyHalfwords": {
+      "address": 135534701,
+      "kind": "thumb"
+    },
+    "PlaceResource": {
+      "address": 135098913,
+      "kind": "thumb"
+    },
+    "CreateRenderer": {
+      "address": 135109157,
+      "kind": "thumb"
+    },
+    "ReadDisplayPair": {
+      "address": 134342161,
+      "kind": "thumb"
+    },
+    "LowMask": {
+      "address": 134231545,
+      "kind": "thumb"
+    },
+    "HighMask": {
+      "address": 134231465,
+      "kind": "thumb"
+    },
+    "InitializeCurve": {
+      "address": 134247885,
+      "kind": "thumb"
+    },
+    "AdvanceCurve": {
+      "address": 134248097,
+      "kind": "thumb"
+    },
+    "CurveComplete": {
+      "address": 134248577,
+      "kind": "thumb"
+    },
+    "CreatePalette": {
+      "address": 135087877,
+      "kind": "thumb"
+    },
+    "CreateStage": {
+      "address": 135134605,
+      "kind": "thumb"
+    },
+    "PollPalette": {
+      "address": 135087989,
+      "kind": "thumb"
+    },
+    "UpdateRenderer": {
+      "address": 135109257,
+      "kind": "thumb"
+    },
+    "SetRendererPosition": {
+      "address": 135109341,
+      "kind": "thumb"
+    },
+    "PollRenderer": {
+      "address": 135109477,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gPubPanel": {
+      "address": 33616972,
+      "kind": "data"
+    },
+    "RetailCall_08005A24": {
+      "address": 134240805,
+      "kind": "thumb"
+    },
+    "RetailCall_08005B18": {
+      "address": 134241049,
+      "kind": "thumb"
+    },
+    "RetailCall_08005C34": {
+      "address": 134241333,
+      "kind": "thumb"
+    },
+    "RetailCall_08022854": {
+      "address": 134359125,
+      "kind": "thumb"
+    }
+  }
+}

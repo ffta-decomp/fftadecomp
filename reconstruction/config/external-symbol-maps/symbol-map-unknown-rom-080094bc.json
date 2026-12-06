@@ -1,0 +1,29 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gSavedOptionsContext": {
+      "address": 33591688,
+      "kind": "data"
+    },
+    "gDefaultSavedSettings": {
+      "address": 139573838,
+      "kind": "data"
+    },
+    "CompareSavedSettingsBytes": {
+      "address": 134256305,
+      "kind": "thumb"
+    },
+    "ApplySavedCursorSpeed": {
+      "address": 134256929,
+      "kind": "thumb"
+    },
+    "ReadOptionSelectionRow": {
+      "address": 134314857,
+      "kind": "thumb"
+    },
+    "RetailCopyBytes": {
+      "address": 135545853,
+      "kind": "thumb"
+    }
+  }
+}

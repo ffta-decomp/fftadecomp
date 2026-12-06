@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "SubmitTaskGraphic": {
+      "address": 134225137,
+      "kind": "thumb"
+    }
+  }
+}

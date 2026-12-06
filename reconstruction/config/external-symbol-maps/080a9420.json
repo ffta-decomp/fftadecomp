@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "TraverseBattleTreeReverse": {
+      "address": 135036273,
+      "kind": "thumb"
+    },
+    "UpdateBattleTreeNode": {
+      "address": 134909453,
+      "kind": "thumb"
+    }
+  }
+}

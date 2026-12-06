@@ -1,0 +1,61 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "PairContext": {
+      "address": 33616964,
+      "kind": "data"
+    },
+    "WorkTiles": {
+      "address": 33571440,
+      "kind": "data"
+    },
+    "_call_via_r2": {
+      "address": 135537229,
+      "kind": "thumb"
+    },
+    "PairBank": {
+      "address": 33554432,
+      "kind": "data"
+    },
+    "Definitions": {
+      "address": 139628340,
+      "kind": "data"
+    },
+    "FallbackText": {
+      "address": 139814896,
+      "kind": "data"
+    },
+    "TransferBank": {
+      "address": 50333872,
+      "kind": "data"
+    },
+    "ClearBytesCell": {
+      "address": 137811128,
+      "kind": "data"
+    },
+    "LookupPairLabel": {
+      "address": 135050465,
+      "kind": "thumb"
+    },
+    "RenderPairLabel": {
+      "address": 134304017,
+      "kind": "thumb"
+    },
+    "BuildPairTileRow": {
+      "address": 134305705,
+      "kind": "thumb"
+    },
+    "TakePairRequest": {
+      "address": 134406093,
+      "kind": "thumb"
+    },
+    "QueuePairTiles": {
+      "address": 134220509,
+      "kind": "thumb"
+    },
+    "InitializePairMarker": {
+      "address": 134406153,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "RetailCall_080d8b5c": {
+      "address": 135105373,
+      "kind": "thumb"
+    },
+    "RetailCall_0801cc18": {
+      "address": 134335513,
+      "kind": "thumb"
+    },
+    "RetailCall_0801ca78": {
+      "address": 134335097,
+      "kind": "thumb"
+    },
+    "RetailCall_0801c984": {
+      "address": 134334853,
+      "kind": "thumb"
+    },
+    "RetailCall_08005b6c": {
+      "address": 134241133,
+      "kind": "thumb"
+    },
+    "SequenceCallback": {
+      "address": 135196041,
+      "kind": "data"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gMarkerContext": {
+      "address": 33616936,
+      "kind": "data"
+    },
+    "DrawMenuRowMarker": {
+      "address": 134562309,
+      "kind": "thumb"
+    },
+    "RefreshMarkerPanel": {
+      "address": 134394121,
+      "kind": "thumb"
+    }
+  }
+}

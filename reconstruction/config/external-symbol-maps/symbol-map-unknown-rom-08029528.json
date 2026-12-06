@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "BeginBattleRequest": {
+      "address": 134370953,
+      "kind": "thumb"
+    }
+  }
+}

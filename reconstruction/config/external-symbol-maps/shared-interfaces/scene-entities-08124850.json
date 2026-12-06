@@ -1,0 +1,53 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "GetSceneActionContextBase": {
+      "address": 134835581,
+      "kind": "thumb"
+    },
+    "CountBattleUnitRecords": {
+      "address": 134847709,
+      "kind": "thumb"
+    },
+    "UnsignedDivide": {
+      "address": 135539377,
+      "kind": "thumb"
+    },
+    "ApplySceneEntityStateMasks": {
+      "address": 134849905,
+      "kind": "thumb"
+    },
+    "EntityHelper_080C8240": {
+      "address": 135037505,
+      "kind": "thumb"
+    },
+    "EntityHelper_080C8260": {
+      "address": 135037537,
+      "kind": "thumb"
+    },
+    "EntityHelper_080C8298": {
+      "address": 135037593,
+      "kind": "thumb"
+    },
+    "EntityHelper_080C8280": {
+      "address": 135037569,
+      "kind": "thumb"
+    },
+    "EntityHelper_080CD92C": {
+      "address": 135059757,
+      "kind": "thumb"
+    },
+    "EntityHelper_080CDADC": {
+      "address": 135060189,
+      "kind": "thumb"
+    },
+    "EntityHelper_080CDA04": {
+      "address": 135059973,
+      "kind": "thumb"
+    },
+    "EntityHelper_080CDB24": {
+      "address": 135060261,
+      "kind": "thumb"
+    }
+  }
+}

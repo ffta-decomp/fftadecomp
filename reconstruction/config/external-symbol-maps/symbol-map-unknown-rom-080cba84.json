@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gGameState": {
+      "address": 33554432,
+      "kind": "data"
+    },
+    "gSelectionPalettes": {
+      "address": 138518368,
+      "kind": "data"
+    },
+    "gAlternateSelectionPalettes": {
+      "address": 138521184,
+      "kind": "data"
+    }
+  }
+}

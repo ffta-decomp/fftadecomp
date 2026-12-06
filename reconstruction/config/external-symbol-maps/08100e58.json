@@ -1,0 +1,25 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "GetRecordNestedPointer": {
+      "address": 135124093,
+      "kind": "thumb"
+    },
+    "AdvanceCurrentSequenceState": {
+      "address": 135084213,
+      "kind": "thumb"
+    },
+    "CreateOppositePhaseTask": {
+      "address": 134241133,
+      "kind": "thumb"
+    },
+    "PollAndReleaseChild": {
+      "address": 135136541,
+      "kind": "thumb"
+    },
+    "SelectedRecordChildCallback": {
+      "address": 135149449,
+      "kind": "thumb"
+    }
+  }
+}

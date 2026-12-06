@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gManagedSelection": {
+      "address": 33616952,
+      "kind": "data"
+    },
+    "FreeCurrentTaskGroupAllocation_08005B40": {
+      "address": 134241089,
+      "kind": "thumb"
+    }
+  }
+}

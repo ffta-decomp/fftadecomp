@@ -1,0 +1,101 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "RetailCall_080035a8": {
+      "address": 134231465,
+      "kind": "thumb"
+    },
+    "RetailCall_08003620": {
+      "address": 134231585,
+      "kind": "thumb"
+    },
+    "RetailCall_08005b58": {
+      "address": 134241113,
+      "kind": "thumb"
+    },
+    "RetailCall_08005b6c": {
+      "address": 134241133,
+      "kind": "thumb"
+    },
+    "RetailCall_08011484": {
+      "address": 134288517,
+      "kind": "thumb"
+    },
+    "RetailCall_080d3e9c": {
+      "address": 135085725,
+      "kind": "thumb"
+    },
+    "RetailCall_080d3f08": {
+      "address": 135085833,
+      "kind": "thumb"
+    },
+    "RetailCall_080d4704": {
+      "address": 135087877,
+      "kind": "thumb"
+    },
+    "RetailCall_080d4774": {
+      "address": 135087989,
+      "kind": "thumb"
+    },
+    "RetailCall_080d5cc0": {
+      "address": 135093441,
+      "kind": "thumb"
+    },
+    "RetailCall_080d6e30": {
+      "address": 135097905,
+      "kind": "thumb"
+    },
+    "RetailCall_080d7220": {
+      "address": 135098913,
+      "kind": "thumb"
+    },
+    "RetailCall_080d72c8": {
+      "address": 135099081,
+      "kind": "thumb"
+    },
+    "RetailCall_080d73ac": {
+      "address": 135099309,
+      "kind": "thumb"
+    },
+    "RetailCall_080d7a70": {
+      "address": 135101041,
+      "kind": "thumb"
+    },
+    "RetailCall_080d7abc": {
+      "address": 135101117,
+      "kind": "thumb"
+    },
+    "RetailCall_080d9b64": {
+      "address": 135109477,
+      "kind": "thumb"
+    },
+    "RetailCall_080d9ba8": {
+      "address": 135109545,
+      "kind": "thumb"
+    },
+    "RetailCall_080dab84": {
+      "address": 135113605,
+      "kind": "thumb"
+    },
+    "RetailCall_0814186c": {
+      "address": 135534701,
+      "kind": "thumb"
+    },
+    "StageChild_0811F28D": {
+      "address": 135393933,
+      "kind": "thumb"
+    },
+    "AuthoredStageDisplay": {
+      "address": 50334016,
+      "kind": "data"
+    },
+    "SecondStageScales": {
+      "address": 138049192,
+      "kind": "data"
+    },
+    "SecondStageTimeline": {
+      "address": 138049232,
+      "kind": "data"
+    }
+  }
+}

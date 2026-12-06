@@ -1,0 +1,21 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gMenuContext": {
+      "address": 33616972,
+      "kind": "data"
+    },
+    "GetLastMenuRow": {
+      "address": 134314985,
+      "kind": "thumb"
+    },
+    "PlayMenuSound": {
+      "address": 135533889,
+      "kind": "thumb"
+    },
+    "RebuildMenuView": {
+      "address": 134611549,
+      "kind": "thumb"
+    }
+  }
+}

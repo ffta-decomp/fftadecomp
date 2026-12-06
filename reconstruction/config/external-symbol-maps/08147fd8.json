@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "CreateNativeRangeRequest": {
+      "address": 135557049,
+      "kind": "thumb"
+    }
+  }
+}

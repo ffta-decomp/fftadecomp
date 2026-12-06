@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "RetailCall_080cb210": {
+      "address": 135049745,
+      "kind": "thumb"
+    }
+  }
+}

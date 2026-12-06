@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "CpuFastSet": {
+      "address": 135534697,
+      "kind": "thumb"
+    },
+    "CallBufferCallback": {
+      "address": 135537229,
+      "kind": "thumb"
+    }
+  }
+}

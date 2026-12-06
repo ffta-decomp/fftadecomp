@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "FindOwnerRecordRange": {
+      "address": 134353885,
+      "kind": "thumb"
+    }
+  }
+}

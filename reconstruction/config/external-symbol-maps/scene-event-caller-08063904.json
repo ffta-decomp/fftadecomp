@@ -1,0 +1,33 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "transaction": {
+      "address": 33562832,
+      "kind": "data"
+    },
+    "controller": {
+      "address": 33616976,
+      "kind": "data"
+    },
+    "GetSelectedValue": {
+      "address": 134631521,
+      "kind": "thumb"
+    },
+    "FindSelectedObjectKey": {
+      "address": 135045369,
+      "kind": "thumb"
+    },
+    "GetOriginalSelectedValue": {
+      "address": 134631757,
+      "kind": "thumb"
+    },
+    "ResetSelectionEvent": {
+      "address": 134635561,
+      "kind": "thumb"
+    },
+    "GetEventRuntimePayloadField06": {
+      "address": 134631505,
+      "kind": "thumb"
+    }
+  }
+}

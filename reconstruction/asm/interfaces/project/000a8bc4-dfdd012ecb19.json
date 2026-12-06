@@ -1,0 +1,29 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gWorkspaceDescriptors": {
+      "address": 137970684,
+      "kind": "data"
+    },
+    "gNumericWorkspaceDefinition": {
+      "address": 138526320,
+      "kind": "data"
+    },
+    "gNumericWorkspaceAsset": {
+      "address": 138530896,
+      "kind": "data"
+    },
+    "ProjectBattlePoint": {
+      "address": 134334745,
+      "kind": "thumb"
+    },
+    "QueueDmaCopy32": {
+      "address": 134220509,
+      "kind": "thumb"
+    },
+    "__divsi3": {
+      "address": 135538361,
+      "kind": "thumb"
+    }
+  }
+}

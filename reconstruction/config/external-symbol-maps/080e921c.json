@@ -1,0 +1,69 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "CreateDefinitionEffectTask": {
+      "address": 135136249,
+      "kind": "thumb"
+    },
+    "FinishDefinitionSequence": {
+      "address": 135084213,
+      "kind": "thumb"
+    },
+    "PollDefinitionEffectTask": {
+      "address": 135136733,
+      "kind": "thumb"
+    },
+    "CountDefinitionTargets": {
+      "address": 135104601,
+      "kind": "thumb"
+    },
+    "GetDefinitionResourceBuffer": {
+      "address": 135084793,
+      "kind": "thumb"
+    },
+    "TransferDefinitionResource": {
+      "address": 134220649,
+      "kind": "thumb"
+    },
+    "CopyPaletteGroups": {
+      "address": 135087569,
+      "kind": "thumb"
+    },
+    "MergeDisplayControlByte": {
+      "address": 134231585,
+      "kind": "thumb"
+    },
+    "PollDefinitionTaskArray": {
+      "address": 135136625,
+      "kind": "thumb"
+    },
+    "GetDefinitionTargetRecord": {
+      "address": 135124133,
+      "kind": "thumb"
+    },
+    "CreateDefinitionTask": {
+      "address": 134241133,
+      "kind": "thumb"
+    },
+    "ReadDisplayHighMaskWord": {
+      "address": 134231465,
+      "kind": "thumb"
+    },
+    "gOpeningSequence": {
+      "address": 137987032,
+      "kind": "data"
+    },
+    "gPalette01": {
+      "address": 143565016,
+      "kind": "data"
+    },
+    "gPalette2": {
+      "address": 143563796,
+      "kind": "data"
+    },
+    "gChildEntry": {
+      "address": 135171901,
+      "kind": "data"
+    }
+  }
+}

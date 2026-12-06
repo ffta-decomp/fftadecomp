@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "FindUnitPoolRecordById": {
+      "address": 135037901,
+      "kind": "thumb"
+    },
+    "UnitField27HasBit13": {
+      "address": 135037537,
+      "kind": "thumb"
+    },
+    "UnitField27HasBit15": {
+      "address": 135037505,
+      "kind": "thumb"
+    }
+  }
+}

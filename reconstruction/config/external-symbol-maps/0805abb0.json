@@ -1,0 +1,41 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gMenuOwner": {
+      "address": 33616936,
+      "kind": "data"
+    },
+    "gMenuKeyShadow": {
+      "address": 50331648,
+      "kind": "data"
+    },
+    "gSelectionState": {
+      "address": 33554432,
+      "kind": "data"
+    },
+    "gCommonTextPointers": {
+      "address": 139814896,
+      "kind": "data"
+    },
+    "PreserveMenuScrollObject": {
+      "address": 134315965,
+      "kind": "thumb"
+    },
+    "QueryClampedSelectionIndex": {
+      "address": 134314857,
+      "kind": "thumb"
+    },
+    "ReadMappedJobContentPointer": {
+      "address": 135056233,
+      "kind": "thumb"
+    },
+    "RenderSelectionText": {
+      "address": 134595541,
+      "kind": "thumb"
+    },
+    "ApplySceneKeyIfResolved": {
+      "address": 134314117,
+      "kind": "thumb"
+    }
+  }
+}

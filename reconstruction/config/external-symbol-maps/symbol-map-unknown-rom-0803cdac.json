@@ -1,0 +1,37 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gChoices": {
+      "address": 137960732,
+      "kind": "data"
+    },
+    "gDescriptors": {
+      "address": 139880624,
+      "kind": "data"
+    },
+    "gCategory3": {
+      "address": 137960224,
+      "kind": "data"
+    },
+    "gCategory4": {
+      "address": 137960044,
+      "kind": "data"
+    },
+    "gCategory5": {
+      "address": 137960264,
+      "kind": "data"
+    },
+    "gCategory6": {
+      "address": 137960272,
+      "kind": "data"
+    },
+    "gCategory7": {
+      "address": 137960280,
+      "kind": "data"
+    },
+    "GetGameFlag": {
+      "address": 135042369,
+      "kind": "thumb"
+    }
+  }
+}

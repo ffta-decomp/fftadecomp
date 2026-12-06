@@ -1,0 +1,25 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "VisitLinkedNodes": {
+      "address": 135036097,
+      "kind": "thumb"
+    },
+    "ReleaseNodeOwnedContainer": {
+      "address": 134357173,
+      "kind": "thumb"
+    },
+    "ReleaseNodeAllocation": {
+      "address": 134357197,
+      "kind": "thumb"
+    },
+    "DestroyTreeContainer": {
+      "address": 135035145,
+      "kind": "thumb"
+    },
+    "ReleasePoolAllocation": {
+      "address": 134246769,
+      "kind": "thumb"
+    }
+  }
+}

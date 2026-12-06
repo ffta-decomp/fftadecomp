@@ -1,0 +1,37 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "AllocateGlobalPoolBytes": {
+      "address": 134359105,
+      "kind": "thumb"
+    },
+    "_call_via_r0": {
+      "address": 135537221,
+      "kind": "thumb"
+    },
+    "_call_via_r1": {
+      "address": 135537225,
+      "kind": "thumb"
+    },
+    "_call_via_r2": {
+      "address": 135537229,
+      "kind": "thumb"
+    },
+    "_call_via_r3": {
+      "address": 135537233,
+      "kind": "thumb"
+    },
+    "_call_via_r4": {
+      "address": 135537237,
+      "kind": "thumb"
+    },
+    "_call_via_r5": {
+      "address": 135537241,
+      "kind": "thumb"
+    },
+    "_call_via_r6": {
+      "address": 135537245,
+      "kind": "thumb"
+    }
+  }
+}

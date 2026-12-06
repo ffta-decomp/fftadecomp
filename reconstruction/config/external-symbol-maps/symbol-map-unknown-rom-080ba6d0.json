@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ClearBattleSceneWorkspace": {
+      "address": 134396341,
+      "kind": "thumb"
+    },
+    "ReleaseGlobalPoolAllocation": {
+      "address": 134359125,
+      "kind": "thumb"
+    }
+  }
+}

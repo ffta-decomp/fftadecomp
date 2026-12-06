@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ResetNativeRecordWindowBounds": {
+      "address": 134390821,
+      "kind": "thumb"
+    },
+    "ConfigureNativeRecordWindowFirst": {
+      "address": 134390465,
+      "kind": "thumb"
+    },
+    "ConfigureNativeRecordWindowSecond": {
+      "address": 134390641,
+      "kind": "thumb"
+    }
+  }
+}

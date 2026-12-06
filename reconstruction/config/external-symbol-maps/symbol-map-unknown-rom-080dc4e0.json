@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "record_flag": {
+      "address": 134907993,
+      "kind": "thumb"
+    }
+  }
+}

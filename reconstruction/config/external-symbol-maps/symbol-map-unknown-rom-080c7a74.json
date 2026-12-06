@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "AllocateListNode": {
+      "address": 134246713,
+      "kind": "thumb"
+    }
+  }
+}

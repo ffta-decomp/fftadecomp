@@ -1,0 +1,49 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "RetailCall_08142950": {
+      "address": 135539025,
+      "kind": "thumb"
+    },
+    "RetailCall_08005318": {
+      "address": 134239001,
+      "kind": "thumb"
+    },
+    "RetailCall_0814186c": {
+      "address": 135534701,
+      "kind": "thumb"
+    },
+    "RetailCall_08035cac": {
+      "address": 134438061,
+      "kind": "thumb"
+    },
+    "RetailCall_08015110": {
+      "address": 134304017,
+      "kind": "thumb"
+    },
+    "RetailCall_0808a604": {
+      "address": 134784517,
+      "kind": "thumb"
+    },
+    "NativeCounterScratch": {
+      "address": 33569968,
+      "kind": "data"
+    },
+    "NativeCounterFrame": {
+      "address": 138071400,
+      "kind": "data"
+    },
+    "NativeCounterVariants": {
+      "address": 137959770,
+      "kind": "data"
+    },
+    "NativeCounterState": {
+      "address": 33554432,
+      "kind": "data"
+    },
+    "NativeCounterFontOwner": {
+      "address": 50341904,
+      "kind": "data"
+    }
+  }
+}

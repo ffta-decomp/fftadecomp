@@ -1,0 +1,25 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "AbilityProperty": {
+      "address": 135056721,
+      "kind": "thumb"
+    },
+    "MissionAdjustedField": {
+      "address": 135460613,
+      "kind": "thumb"
+    },
+    "AdjustValueByKind": {
+      "address": 135460721,
+      "kind": "thumb"
+    },
+    "AdjustValueByStatus": {
+      "address": 135460761,
+      "kind": "thumb"
+    },
+    "AddEquipmentValue": {
+      "address": 135460981,
+      "kind": "thumb"
+    }
+  }
+}

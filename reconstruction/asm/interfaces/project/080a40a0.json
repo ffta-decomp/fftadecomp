@@ -1,0 +1,57 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "BattleEffectWorkspace": {
+      "address": 33616880,
+      "kind": "data"
+    },
+    "BattleCopyBytes": {
+      "address": 137811132,
+      "kind": "data"
+    },
+    "BattleEffectAmounts": {
+      "address": 33616912,
+      "kind": "data"
+    },
+    "InitializeEffect": {
+      "address": 135459493,
+      "kind": "thumb"
+    },
+    "SelectEffectUnit": {
+      "address": 135459661,
+      "kind": "thumb"
+    },
+    "SelectEffectChannel": {
+      "address": 135459625,
+      "kind": "thumb"
+    },
+    "EffectChannelEnabled": {
+      "address": 135466941,
+      "kind": "thumb"
+    },
+    "PrepareEffectChannel": {
+      "address": 135459741,
+      "kind": "thumb"
+    },
+    "CalculateEffectAmount": {
+      "address": 135469857,
+      "kind": "thumb"
+    },
+    "ApplySelectedEffect": {
+      "address": 135477389,
+      "kind": "thumb"
+    },
+    "DispatchEffectCopy": {
+      "address": 135537233,
+      "kind": "thumb"
+    },
+    "_call_via_r3": {
+      "address": 135537233,
+      "kind": "thumb"
+    },
+    "_call_via_r4": {
+      "address": 135537237,
+      "kind": "thumb"
+    }
+  }
+}

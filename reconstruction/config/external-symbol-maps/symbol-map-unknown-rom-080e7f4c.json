@@ -1,0 +1,73 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "CreateDefinitionEffectTaskWordMode": {
+      "address": 135136249,
+      "kind": "thumb"
+    },
+    "FinishDefinitionSequence": {
+      "address": 135084213,
+      "kind": "thumb"
+    },
+    "PollDefinitionEffectTask": {
+      "address": 135136733,
+      "kind": "thumb"
+    },
+    "ReadSceneBlocked": {
+      "address": 135084885,
+      "kind": "thumb"
+    },
+    "CreateRecordPhaseTask": {
+      "address": 135126889,
+      "kind": "thumb"
+    },
+    "QueryRecordPositionBoundary": {
+      "address": 135105749,
+      "kind": "thumb"
+    },
+    "QueryDefinitionReadiness": {
+      "address": 135105357,
+      "kind": "thumb"
+    },
+    "CountDefinitionTargets": {
+      "address": 135104601,
+      "kind": "thumb"
+    },
+    "PollDefinitionTaskArray": {
+      "address": 135136625,
+      "kind": "thumb"
+    },
+    "GetDefinitionTargetRecord": {
+      "address": 135124133,
+      "kind": "thumb"
+    },
+    "CreateDefinitionTask": {
+      "address": 134241133,
+      "kind": "thumb"
+    },
+    "PollDefinitionRecordHandles": {
+      "address": 135127537,
+      "kind": "thumb"
+    },
+    "gOpeningCounts": {
+      "address": 137985024,
+      "kind": "data"
+    },
+    "gOpeningSequences": {
+      "address": 137985012,
+      "kind": "data"
+    },
+    "gRecordPhaseSequence": {
+      "address": 137985276,
+      "kind": "data"
+    },
+    "gChildDelays": {
+      "address": 137985248,
+      "kind": "data"
+    },
+    "gChildEntry": {
+      "address": 135167265,
+      "kind": "data"
+    }
+  }
+}

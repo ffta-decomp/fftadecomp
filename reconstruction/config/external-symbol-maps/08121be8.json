@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gSceneOwner": {
+      "address": 33642956,
+      "kind": "data"
+    }
+  }
+}

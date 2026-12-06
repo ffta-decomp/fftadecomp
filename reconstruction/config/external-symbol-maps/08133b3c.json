@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ReadSharedEffectStateMask": {
+      "address": 135478053,
+      "kind": "thumb"
+    }
+  }
+}

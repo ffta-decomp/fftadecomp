@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gSelectionRequest": {
+      "address": 33616784,
+      "kind": "data"
+    },
+    "BeginManagedSelection": {
+      "address": 134370349,
+      "kind": "thumb"
+    },
+    "ServiceManagedSelection": {
+      "address": 134370405,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "CreateNotifiedInitial": {
+      "address": 135136249,
+      "kind": "thumb"
+    },
+    "CleanupNotifiedInputs": {
+      "address": 135084213,
+      "kind": "thumb"
+    },
+    "PollNotifiedInitial": {
+      "address": 135136733,
+      "kind": "thumb"
+    },
+    "IsNotifiedRecordBlocked": {
+      "address": 135084885,
+      "kind": "thumb"
+    },
+    "CreateNotifiedActorSequence": {
+      "address": 135126889,
+      "kind": "thumb"
+    },
+    "IsNotifiedTargetEligible": {
+      "address": 135104601,
+      "kind": "thumb"
+    },
+    "Definition84VariantChild": {
+      "address": 135175721,
+      "kind": "thumb"
+    },
+    "CreateNotifiedTask": {
+      "address": 134241133,
+      "kind": "thumb"
+    },
+    "PollNotifiedChild": {
+      "address": 135136541,
+      "kind": "thumb"
+    }
+  }
+}

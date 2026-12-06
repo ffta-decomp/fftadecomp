@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "InitializeBattleFollowup_080C68EC": {
+      "address": 135031021,
+      "kind": "thumb"
+    }
+  }
+}

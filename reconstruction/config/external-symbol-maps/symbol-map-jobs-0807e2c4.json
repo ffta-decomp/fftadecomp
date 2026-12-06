@@ -1,0 +1,45 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gAbilitySelection": {
+      "address": 50341912,
+      "kind": "data"
+    },
+    "gAbilityChoiceTasks": {
+      "address": 50341680,
+      "kind": "data"
+    },
+    "gAbilitySelectionWindows": {
+      "address": 50334176,
+      "kind": "data"
+    },
+    "gAbilityWaitWindowIndex": {
+      "address": 33616443,
+      "kind": "data"
+    },
+    "gAbilityWaitContinuation": {
+      "address": 33616442,
+      "kind": "data"
+    },
+    "PrepareAbilityCategory": {
+      "address": 134732141,
+      "kind": "thumb"
+    },
+    "ResetAbilitySelectionDisplay": {
+      "address": 134723673,
+      "kind": "thumb"
+    },
+    "BeginAbilityWindowOperation": {
+      "address": 134784517,
+      "kind": "thumb"
+    },
+    "AttachAbilityChoiceCallback": {
+      "address": 134245085,
+      "kind": "thumb"
+    },
+    "StepAbilityCategoryChoices": {
+      "address": 134727657,
+      "kind": "thumb"
+    }
+  }
+}

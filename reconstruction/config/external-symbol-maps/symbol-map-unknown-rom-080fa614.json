@@ -1,0 +1,73 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "CreateTransitionInitial": {
+      "address": 135136249,
+      "kind": "thumb"
+    },
+    "CleanupTransitionInputs": {
+      "address": 135084213,
+      "kind": "thumb"
+    },
+    "PollTransitionInitial": {
+      "address": 135136733,
+      "kind": "thumb"
+    },
+    "CountTransitionTargets": {
+      "address": 135104601,
+      "kind": "thumb"
+    },
+    "CreateTransitionActorSequence": {
+      "address": 135126889,
+      "kind": "thumb"
+    },
+    "SetTransitionActorOption": {
+      "address": 135127997,
+      "kind": "thumb"
+    },
+    "DestroyTransitionActorSequence": {
+      "address": 135117393,
+      "kind": "thumb"
+    },
+    "ReplaceTransitionActorSequence": {
+      "address": 135128309,
+      "kind": "thumb"
+    },
+    "CreateTransitionStage": {
+      "address": 135134605,
+      "kind": "thumb"
+    },
+    "IsTransitionActorFinished": {
+      "address": 135127537,
+      "kind": "thumb"
+    },
+    "TransitionDefinitionChild": {
+      "address": 135163409,
+      "kind": "thumb"
+    },
+    "CreateTransitionTask": {
+      "address": 134241133,
+      "kind": "thumb"
+    },
+    "PollTransitionFollowup": {
+      "address": 135136541,
+      "kind": "thumb"
+    },
+    "TransitionInitialResource": {
+      "address": 138004524,
+      "kind": "data"
+    },
+    "TransitionSetupResource": {
+      "address": 138004572,
+      "kind": "data"
+    },
+    "TransitionReplacementResource": {
+      "address": 138004576,
+      "kind": "data"
+    },
+    "TransitionStageResource": {
+      "address": 138004580,
+      "kind": "data"
+    }
+  }
+}

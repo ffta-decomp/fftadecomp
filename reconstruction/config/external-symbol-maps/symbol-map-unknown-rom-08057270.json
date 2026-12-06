@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "SceneStateRoot": {
+      "address": 33616936,
+      "kind": "data"
+    },
+    "PlaySceneCue": {
+      "address": 135533889,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "RetailCall_0804018c": {
+      "address": 134480269,
+      "kind": "thumb"
+    },
+    "RetailCall_080401f4": {
+      "address": 134480373,
+      "kind": "thumb"
+    }
+  }
+}

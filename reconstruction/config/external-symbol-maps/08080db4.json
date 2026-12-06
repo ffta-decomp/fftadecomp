@@ -1,0 +1,21 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "JobChangeUpdateDerivedBytes": {
+      "address": 135045865,
+      "kind": "thumb"
+    },
+    "JobChangeReadEquipmentValue16": {
+      "address": 135046037,
+      "kind": "thumb"
+    },
+    "JobChangeRefreshDerivedByte": {
+      "address": 135046673,
+      "kind": "thumb"
+    },
+    "JobChangeReadCombinedEquipmentValue": {
+      "address": 135046597,
+      "kind": "thumb"
+    }
+  }
+}

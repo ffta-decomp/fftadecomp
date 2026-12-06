@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "MenuOrigin": {
+      "address": 33616972,
+      "kind": "data"
+    },
+    "ResolveMenuGlyph": {
+      "address": 134611285,
+      "kind": "thumb"
+    }
+  }
+}

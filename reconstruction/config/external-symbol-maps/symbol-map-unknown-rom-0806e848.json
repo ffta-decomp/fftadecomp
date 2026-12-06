@@ -1,0 +1,37 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "MenuTileLayer": {
+      "address": 50333872,
+      "kind": "data"
+    },
+    "MenuWorkspace": {
+      "address": 33616936,
+      "kind": "data"
+    },
+    "QuerySelectionIndex": {
+      "address": 134314857,
+      "kind": "thumb"
+    },
+    "SignedModulo": {
+      "address": 135539025,
+      "kind": "thumb"
+    },
+    "ClearTileUnits": {
+      "address": 134298249,
+      "kind": "thumb"
+    },
+    "ProcessText": {
+      "address": 134304017,
+      "kind": "thumb"
+    },
+    "DrawValue": {
+      "address": 134387613,
+      "kind": "thumb"
+    },
+    "DrawTileRowPair": {
+      "address": 134392677,
+      "kind": "thumb"
+    }
+  }
+}

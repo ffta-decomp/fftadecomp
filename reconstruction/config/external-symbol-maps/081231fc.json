@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ResolveCommandActor": {
+      "address": 135419337,
+      "kind": "thumb"
+    },
+    "ReadUnitPropertyAndSlot": {
+      "address": 134357561,
+      "kind": "thumb"
+    }
+  }
+}

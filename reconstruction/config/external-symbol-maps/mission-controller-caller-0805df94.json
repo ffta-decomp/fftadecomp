@@ -1,0 +1,61 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gMissionController": {
+      "address": 33616968,
+      "kind": "data"
+    },
+    "gMissionDataBase": {
+      "address": 33554432,
+      "kind": "data"
+    },
+    "gMissionMessage": {
+      "address": 33562832,
+      "kind": "data"
+    },
+    "gMissionClearEntry": {
+      "address": 137811128,
+      "kind": "data"
+    },
+    "GetMissionProperty": {
+      "address": 135062749,
+      "kind": "thumb"
+    },
+    "CollectEligibleUnits": {
+      "address": 134615537,
+      "kind": "thumb"
+    },
+    "ResetSelectionPair": {
+      "address": 134614509,
+      "kind": "thumb"
+    },
+    "ResolveCurrentSceneSelector": {
+      "address": 134439761,
+      "kind": "thumb"
+    },
+    "CountStatusRecordsWithBits0And1": {
+      "address": 135064821,
+      "kind": "thumb"
+    },
+    "CalculateMissionCost": {
+      "address": 135064697,
+      "kind": "thumb"
+    },
+    "_call_via_r2": {
+      "address": 135537229,
+      "kind": "thumb"
+    },
+    "CollectUnlinkedStatusRecords": {
+      "address": 134615753,
+      "kind": "thumb"
+    },
+    "FindStatusRecordForItem": {
+      "address": 134601997,
+      "kind": "thumb"
+    },
+    "QueryNextMissionState": {
+      "address": 134599105,
+      "kind": "thumb"
+    }
+  }
+}

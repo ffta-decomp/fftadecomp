@@ -1,0 +1,33 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gDisplayControl": {
+      "address": 50333872,
+      "kind": "data"
+    },
+    "ResolveMenuRowTile": {
+      "address": 134314909,
+      "kind": "thumb"
+    },
+    "ClearMenuRow": {
+      "address": 134298249,
+      "kind": "thumb"
+    },
+    "ResolveMenuSelection": {
+      "address": 134314857,
+      "kind": "thumb"
+    },
+    "ResolveRowCaption": {
+      "address": 134547021,
+      "kind": "thumb"
+    },
+    "PrepareRowBuffer": {
+      "address": 134547253,
+      "kind": "thumb"
+    },
+    "DrawText": {
+      "address": 134304017,
+      "kind": "thumb"
+    }
+  }
+}

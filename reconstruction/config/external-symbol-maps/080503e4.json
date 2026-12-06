@@ -1,0 +1,33 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "init1": {
+      "address": 134545501,
+      "kind": "thumb"
+    },
+    "init2": {
+      "address": 134545585,
+      "kind": "thumb"
+    },
+    "clear": {
+      "address": 134544737,
+      "kind": "thumb"
+    },
+    "init3": {
+      "address": 134545869,
+      "kind": "thumb"
+    },
+    "cell": {
+      "address": 134308257,
+      "kind": "thumb"
+    },
+    "digits": {
+      "address": 134544677,
+      "kind": "thumb"
+    },
+    "widget": {
+      "address": 134315945,
+      "kind": "thumb"
+    }
+  }
+}

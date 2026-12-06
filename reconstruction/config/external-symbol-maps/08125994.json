@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ReadGameFlag": {
+      "address": 135042369,
+      "kind": "thumb"
+    }
+  }
+}

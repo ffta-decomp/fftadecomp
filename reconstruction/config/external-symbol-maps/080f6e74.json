@@ -1,0 +1,97 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "data_08149D3C": {
+      "address": 135568700,
+      "kind": "data"
+    },
+    "data_0839BA10": {
+      "address": 138000912,
+      "kind": "data"
+    },
+    "data_0839BA50": {
+      "address": 138000976,
+      "kind": "data"
+    },
+    "data_0839BA58": {
+      "address": 138000984,
+      "kind": "data"
+    },
+    "data_088EAA30": {
+      "address": 143567408,
+      "kind": "data"
+    },
+    "func_08005B6C": {
+      "address": 134241133,
+      "kind": "thumb"
+    },
+    "func_080D38B4": {
+      "address": 135084213,
+      "kind": "thumb"
+    },
+    "func_080D45D0": {
+      "address": 135087569,
+      "kind": "thumb"
+    },
+    "func_080D8924": {
+      "address": 135104805,
+      "kind": "thumb"
+    },
+    "func_080DBA5C": {
+      "address": 135117405,
+      "kind": "thumb"
+    },
+    "func_080DBB14": {
+      "address": 135117589,
+      "kind": "thumb"
+    },
+    "func_080DBC88": {
+      "address": 135117961,
+      "kind": "thumb"
+    },
+    "func_080DBDA0": {
+      "address": 135118241,
+      "kind": "thumb"
+    },
+    "func_080DD47C": {
+      "address": 135124093,
+      "kind": "thumb"
+    },
+    "func_080DD494": {
+      "address": 135124117,
+      "kind": "thumb"
+    },
+    "func_080DD4A4": {
+      "address": 135124133,
+      "kind": "thumb"
+    },
+    "func_080DDF68": {
+      "address": 135126889,
+      "kind": "thumb"
+    },
+    "func_080DE244": {
+      "address": 135127621,
+      "kind": "thumb"
+    },
+    "func_080DFD8C": {
+      "address": 135134605,
+      "kind": "thumb"
+    },
+    "func_080E03F8": {
+      "address": 135136249,
+      "kind": "thumb"
+    },
+    "func_080E0570": {
+      "address": 135136625,
+      "kind": "thumb"
+    },
+    "func_080E05DC": {
+      "address": 135136733,
+      "kind": "thumb"
+    },
+    "func_080F6C48": {
+      "address": 135228489,
+      "kind": "thumb"
+    }
+  }
+}

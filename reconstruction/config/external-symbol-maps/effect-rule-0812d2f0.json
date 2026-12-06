@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "QueryEffectFeasibility": {
+      "address": 135451101,
+      "kind": "thumb"
+    },
+    "CheckEffectTargetState": {
+      "address": 135477849,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gBattleUnitCategoryPairs": {
+      "address": 138052772,
+      "kind": "data"
+    }
+  }
+}

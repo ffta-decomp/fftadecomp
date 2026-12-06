@@ -1,0 +1,33 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "InitializeTextContext": {
+      "address": 134296873,
+      "kind": "thumb"
+    },
+    "AdvanceTextContextPointerByStoredStride": {
+      "address": 134297017,
+      "kind": "thumb"
+    },
+    "AdjustTextContextOffset": {
+      "address": 134297385,
+      "kind": "thumb"
+    },
+    "SetTextContextColorStyle": {
+      "address": 134297537,
+      "kind": "thumb"
+    },
+    "UsesExtendedStreamProfile": {
+      "address": 134317117,
+      "kind": "thumb"
+    },
+    "UsesAlternateStreamSurface": {
+      "address": 134317189,
+      "kind": "thumb"
+    },
+    "gDialogRowFieldValues": {
+      "address": 137811504,
+      "kind": "data"
+    }
+  }
+}

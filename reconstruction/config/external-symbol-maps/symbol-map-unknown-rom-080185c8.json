@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gNativeDialogWindow": {
+      "address": 33591696,
+      "kind": "data"
+    },
+    "gNativeClearRoutine": {
+      "address": 137811128,
+      "kind": "data"
+    },
+    "DispatchNativeClear": {
+      "address": 135537229,
+      "kind": "thumb"
+    }
+  }
+}

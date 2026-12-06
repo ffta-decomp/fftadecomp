@@ -1,0 +1,41 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ActionSimulation": {
+      "address": 33616880,
+      "kind": "data"
+    },
+    "Import_081306E0_Call_0812F0D8": {
+      "address": 135459033,
+      "kind": "thumb"
+    },
+    "Import_081306E0_Call_0812F2A4": {
+      "address": 135459493,
+      "kind": "thumb"
+    },
+    "Import_081306E0_Call_0812F328": {
+      "address": 135459625,
+      "kind": "thumb"
+    },
+    "Import_081306E0_Call_0812F34C": {
+      "address": 135459661,
+      "kind": "thumb"
+    },
+    "Import_081306E0_Call_08130FBC": {
+      "address": 135466941,
+      "kind": "thumb"
+    },
+    "Import_081306E0_Call_0812F39C": {
+      "address": 135459741,
+      "kind": "thumb"
+    },
+    "Import_081306E0_Call_0812F358": {
+      "address": 135459673,
+      "kind": "thumb"
+    },
+    "Import_081306E0_Call_08131B20": {
+      "address": 135469857,
+      "kind": "thumb"
+    }
+  }
+}

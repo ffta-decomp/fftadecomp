@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "SignedDivide": {
+      "address": 135538361,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "CreateSceneResource": {
+      "address": 135093441,
+      "kind": "thumb"
+    },
+    "SetResourceSortKey": {
+      "address": 134287449,
+      "kind": "thumb"
+    },
+    "StartRamp": {
+      "address": 135136777,
+      "kind": "thumb"
+    },
+    "AdvanceRamp": {
+      "address": 135136845,
+      "kind": "thumb"
+    },
+    "IsRampComplete": {
+      "address": 135136913,
+      "kind": "thumb"
+    },
+    "AdvanceResource": {
+      "address": 134288517,
+      "kind": "thumb"
+    },
+    "SetResourcePosition": {
+      "address": 134285269,
+      "kind": "thumb"
+    },
+    "ReleaseResources": {
+      "address": 135094133,
+      "kind": "thumb"
+    }
+  }
+}

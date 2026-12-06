@@ -1,0 +1,41 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "CheckUnitNeighborhood": {
+      "address": 134992733,
+      "kind": "thumb"
+    },
+    "FindNearbyPosition": {
+      "address": 134993877,
+      "kind": "thumb"
+    },
+    "ReadScaledEquipmentValue": {
+      "address": 135046125,
+      "kind": "thumb"
+    },
+    "PrepareNodeObject": {
+      "address": 134848161,
+      "kind": "thumb"
+    },
+    "StartNodeObject": {
+      "address": 134848257,
+      "kind": "thumb"
+    },
+    "ApplySelectedNode": {
+      "address": 134850017,
+      "kind": "thumb"
+    },
+    "IsObjectReady": {
+      "address": 135566185,
+      "kind": "thumb"
+    },
+    "ReleaseCandidateArray": {
+      "address": 134359125,
+      "kind": "thumb"
+    },
+    "__udivsi3": {
+      "address": 135539377,
+      "kind": "thumb"
+    }
+  }
+}

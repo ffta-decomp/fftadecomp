@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gInputSnapshot": {
+      "address": 50331648,
+      "kind": "data"
+    },
+    "AdvanceCurrentStream": {
+      "address": 134293841,
+      "kind": "thumb"
+    }
+  }
+}

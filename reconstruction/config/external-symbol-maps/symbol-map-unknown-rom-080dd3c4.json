@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "CapturePrimaryBattleRecords": {
+      "address": 135123953,
+      "kind": "thumb"
+    },
+    "CaptureSecondaryBattleRecords": {
+      "address": 135124021,
+      "kind": "thumb"
+    }
+  }
+}

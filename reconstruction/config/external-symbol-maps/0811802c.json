@@ -1,0 +1,125 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "data_03003920": {
+      "address": 50346272,
+      "kind": "data"
+    },
+    "data_083A5144": {
+      "address": 138039620,
+      "kind": "data"
+    },
+    "data_083A51A4": {
+      "address": 138039716,
+      "kind": "data"
+    },
+    "data_083A51D4": {
+      "address": 138039764,
+      "kind": "data"
+    },
+    "data_083A5FEC": {
+      "address": 138043372,
+      "kind": "data"
+    },
+    "data_083A6000": {
+      "address": 138043392,
+      "kind": "data"
+    },
+    "data_083A6018": {
+      "address": 138043416,
+      "kind": "data"
+    },
+    "data_083A6028": {
+      "address": 138043432,
+      "kind": "data"
+    },
+    "func_08005B6C": {
+      "address": 134241133,
+      "kind": "thumb"
+    },
+    "func_0801E6F0": {
+      "address": 134342385,
+      "kind": "thumb"
+    },
+    "func_080D38B4": {
+      "address": 135084213,
+      "kind": "thumb"
+    },
+    "func_080D6098": {
+      "address": 135094425,
+      "kind": "thumb"
+    },
+    "func_080D6134": {
+      "address": 135094581,
+      "kind": "thumb"
+    },
+    "func_080D8B4C": {
+      "address": 135105357,
+      "kind": "thumb"
+    },
+    "func_080DB838": {
+      "address": 135116857,
+      "kind": "thumb"
+    },
+    "func_080DBAB8": {
+      "address": 135117497,
+      "kind": "thumb"
+    },
+    "func_080DCFE4": {
+      "address": 135122917,
+      "kind": "thumb"
+    },
+    "func_080DD494": {
+      "address": 135124117,
+      "kind": "thumb"
+    },
+    "func_080DD4A4": {
+      "address": 135124133,
+      "kind": "thumb"
+    },
+    "func_080DD4B4": {
+      "address": 135124149,
+      "kind": "thumb"
+    },
+    "func_080DD4C4": {
+      "address": 135124165,
+      "kind": "thumb"
+    },
+    "func_080DD580": {
+      "address": 135124353,
+      "kind": "thumb"
+    },
+    "func_080DE268": {
+      "address": 135127657,
+      "kind": "thumb"
+    },
+    "func_080DFD8C": {
+      "address": 135134605,
+      "kind": "thumb"
+    },
+    "func_080E03F8": {
+      "address": 135136249,
+      "kind": "thumb"
+    },
+    "func_080E051C": {
+      "address": 135136541,
+      "kind": "thumb"
+    },
+    "func_080E05DC": {
+      "address": 135136733,
+      "kind": "thumb"
+    },
+    "func_081179B4": {
+      "address": 135362997,
+      "kind": "thumb"
+    },
+    "func_08117B9C": {
+      "address": 135363485,
+      "kind": "thumb"
+    },
+    "func_0814186C": {
+      "address": 135534701,
+      "kind": "thumb"
+    }
+  }
+}

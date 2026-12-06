@@ -1,0 +1,29 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "CreateDefinitionScanlineObject": {
+      "address": 134267853,
+      "kind": "thumb"
+    },
+    "ReadDefinitionObjectDataWord": {
+      "address": 134268437,
+      "kind": "thumb"
+    },
+    "DestroyDefinitionScanlineObject": {
+      "address": 134268521,
+      "kind": "thumb"
+    },
+    "RequestDefinitionScanlinePublish": {
+      "address": 134268609,
+      "kind": "thumb"
+    },
+    "CopyDefinitionWindowScanlines": {
+      "address": 135114353,
+      "kind": "thumb"
+    },
+    "gDefinitionWindowTargets": {
+      "address": 135568172,
+      "kind": "data"
+    }
+  }
+}

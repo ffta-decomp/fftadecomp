@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "StepBattleObjectSequence": {
+      "address": 134909369,
+      "kind": "thumb"
+    }
+  }
+}

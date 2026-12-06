@@ -1,0 +1,89 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gOpening": {
+      "address": 138045456,
+      "kind": "data"
+    },
+    "gPositionedSequence": {
+      "address": 138045492,
+      "kind": "data"
+    },
+    "gOpeningStage": {
+      "address": 138045516,
+      "kind": "data"
+    },
+    "gChildStage": {
+      "address": 138045524,
+      "kind": "data"
+    },
+    "gBufferBase": {
+      "address": 50346624,
+      "kind": "data"
+    },
+    "CreateDefinitionEffectTask": {
+      "address": 135136249,
+      "kind": "thumb"
+    },
+    "CleanupDefinitionInputs": {
+      "address": 135084213,
+      "kind": "thumb"
+    },
+    "PollDefinitionEffect": {
+      "address": 135136733,
+      "kind": "thumb"
+    },
+    "ApplyBufferOperation": {
+      "address": 135561941,
+      "kind": "thumb"
+    },
+    "GetActorNestedRecord": {
+      "address": 135124093,
+      "kind": "thumb"
+    },
+    "ConfigureRecordDelay": {
+      "address": 135127309,
+      "kind": "thumb"
+    },
+    "CreateRecordMotion": {
+      "address": 135128241,
+      "kind": "thumb"
+    },
+    "ProjectRecordPosition": {
+      "address": 135118281,
+      "kind": "thumb"
+    },
+    "CreatePositionedTask": {
+      "address": 135094425,
+      "kind": "thumb"
+    },
+    "CreateSequenceStage": {
+      "address": 135134605,
+      "kind": "thumb"
+    },
+    "CreateOppositePhaseChild": {
+      "address": 134241133,
+      "kind": "thumb"
+    },
+    "RunAuthoredFirstChild": {
+      "address": 135375685,
+      "kind": "thumb"
+    },
+    "RunAuthoredSecondChild": {
+      "address": 135376117,
+      "kind": "thumb"
+    },
+    "PollPositionedTask": {
+      "address": 135094581,
+      "kind": "thumb"
+    },
+    "PollAndReleaseMotion": {
+      "address": 135117405,
+      "kind": "thumb"
+    },
+    "PollAndReleaseChild": {
+      "address": 135136541,
+      "kind": "thumb"
+    }
+  }
+}

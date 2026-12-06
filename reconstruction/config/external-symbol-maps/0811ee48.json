@@ -1,0 +1,49 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "RetailCall_080D5CC0": {
+      "address": 135093441,
+      "kind": "thumb"
+    },
+    "RetailCall_08011058": {
+      "address": 134287449,
+      "kind": "thumb"
+    },
+    "RetailCall_08011138": {
+      "address": 134287673,
+      "kind": "thumb"
+    },
+    "RetailCall_080E0608": {
+      "address": 135136777,
+      "kind": "thumb"
+    },
+    "RetailCall_080E064C": {
+      "address": 135136845,
+      "kind": "thumb"
+    },
+    "RetailCall_080107D4": {
+      "address": 134285269,
+      "kind": "thumb"
+    },
+    "RetailCall_08011484": {
+      "address": 134288517,
+      "kind": "thumb"
+    },
+    "SceneTrajectoryMap": {
+      "address": 138048936,
+      "kind": "data"
+    },
+    "SceneTrajectoryOffsetX": {
+      "address": 138049000,
+      "kind": "data"
+    },
+    "SceneTrajectoryOffsetY": {
+      "address": 138049064,
+      "kind": "data"
+    },
+    "SceneTrajectories": {
+      "address": 138049128,
+      "kind": "data"
+    }
+  }
+}

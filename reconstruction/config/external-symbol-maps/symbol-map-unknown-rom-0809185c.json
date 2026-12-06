@@ -1,0 +1,49 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gBattleState": {
+      "address": 50334016,
+      "kind": "data"
+    },
+    "gCurrentCopiedState": {
+      "address": 50346080,
+      "kind": "data"
+    },
+    "gClearRoutine": {
+      "address": 137811128,
+      "kind": "data"
+    },
+    "gCopyRoutine": {
+      "address": 137811132,
+      "kind": "data"
+    },
+    "AllocateSnapshot": {
+      "address": 134359105,
+      "kind": "thumb"
+    },
+    "CallClear": {
+      "address": 135537229,
+      "kind": "thumb"
+    },
+    "CallCopy": {
+      "address": 135537233,
+      "kind": "thumb"
+    },
+    "InitializeZeroMode": {
+      "address": 134810873,
+      "kind": "thumb"
+    },
+    "InitializeZeroHighMode": {
+      "address": 134811189,
+      "kind": "thumb"
+    },
+    "InitializeOtherMode": {
+      "address": 134810241,
+      "kind": "thumb"
+    },
+    "InitializeOtherHighMode": {
+      "address": 134810557,
+      "kind": "thumb"
+    }
+  }
+}

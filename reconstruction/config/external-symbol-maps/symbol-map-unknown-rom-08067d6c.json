@@ -1,0 +1,25 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "last": {
+      "address": 134314985,
+      "kind": "thumb"
+    },
+    "sound": {
+      "address": 135533889,
+      "kind": "thumb"
+    },
+    "refresh_a": {
+      "address": 134644453,
+      "kind": "thumb"
+    },
+    "refresh_b": {
+      "address": 134639321,
+      "kind": "thumb"
+    },
+    "notify": {
+      "address": 134638633,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "CopyBytes": {
+      "address": 135545853,
+      "kind": "thumb"
+    },
+    "CreateInitialSequence": {
+      "address": 135136249,
+      "kind": "thumb"
+    },
+    "CopyCountedPaletteGroupsToShadow": {
+      "address": 135087569,
+      "kind": "thumb"
+    },
+    "AdvanceCurrentSequenceState": {
+      "address": 135084213,
+      "kind": "thumb"
+    },
+    "PollInitialSequence": {
+      "address": 135136733,
+      "kind": "thumb"
+    },
+    "ReadSourceUnavailable": {
+      "address": 135084885,
+      "kind": "thumb"
+    },
+    "CreateActorReadySequence": {
+      "address": 135126889,
+      "kind": "thumb"
+    },
+    "QueryRecordPositionBoundary": {
+      "address": 135105749,
+      "kind": "thumb"
+    },
+    "QueryDefinitionReadiness": {
+      "address": 135105357,
+      "kind": "thumb"
+    },
+    "CheckSourceStage": {
+      "address": 135104601,
+      "kind": "thumb"
+    },
+    "ReadSequenceTarget": {
+      "address": 135124133,
+      "kind": "thumb"
+    },
+    "ProjectActorWithDefaultTransition": {
+      "address": 135124809,
+      "kind": "thumb"
+    },
+    "ConfigureDefinitionCoordinates": {
+      "address": 135088637,
+      "kind": "thumb"
+    },
+    "CreateDefinitionResource": {
+      "address": 135088997,
+      "kind": "thumb"
+    },
+    "ReadDisplayHighBitMask": {
+      "address": 134231465,
+      "kind": "thumb"
+    },
+    "CreateAuthoredSequence": {
+      "address": 135085725,
+      "kind": "thumb"
+    },
+    "CreateDefinitionPaletteTask": {
+      "address": 135087877,
+      "kind": "thumb"
+    },
+    "CreateSecondarySequence": {
+      "address": 135134605,
+      "kind": "thumb"
+    },
+    "PollAuthoredSequence": {
+      "address": 135085833,
+      "kind": "thumb"
+    },
+    "PollStageHandleArray": {
+      "address": 135088349,
+      "kind": "thumb"
+    },
+    "PollDefinitionResource": {
+      "address": 135089453,
+      "kind": "thumb"
+    },
+    "ReadRecordPropertyLowByte": {
+      "address": 135124593,
+      "kind": "thumb"
+    },
+    "CreatePositionedDefinitionTask": {
+      "address": 135094425,
+      "kind": "thumb"
+    },
+    "CreateTargetSequence": {
+      "address": 135122917,
+      "kind": "thumb"
+    },
+    "PollPositionedDefinition": {
+      "address": 135094581,
+      "kind": "thumb"
+    },
+    "PollTargetSequence": {
+      "address": 135117405,
+      "kind": "thumb"
+    },
+    "InitialGroupParameters": {
+      "address": 135568952,
+      "kind": "data"
+    },
+    "PropertySelectors": {
+      "address": 135568957,
+      "kind": "data"
+    },
+    "InitialSequenceData": {
+      "address": 138017216,
+      "kind": "data"
+    },
+    "VariantPaletteRecords": {
+      "address": 138017380,
+      "kind": "data"
+    },
+    "FixedObjectPaletteRecord": {
+      "address": 143563888,
+      "kind": "data"
+    },
+    "ReadySequenceData": {
+      "address": 138017560,
+      "kind": "data"
+    },
+    "DisplayResourceRecord": {
+      "address": 143580164,
+      "kind": "data"
+    },
+    "AuthoredSequenceData": {
+      "address": 143972324,
+      "kind": "data"
+    },
+    "VariantPaletteSequences": {
+      "address": 138017400,
+      "kind": "data"
+    },
+    "SecondaryStartData": {
+      "address": 138017568,
+      "kind": "data"
+    },
+    "PositionedSequences": {
+      "address": 138017360,
+      "kind": "data"
+    },
+    "SecondaryImpactData": {
+      "address": 138017576,
+      "kind": "data"
+    },
+    "TargetSequences": {
+      "address": 138017460,
+      "kind": "data"
+    },
+    "DisplayShadowControl": {
+      "address": 50334016,
+      "kind": "data"
+    }
+  }
+}

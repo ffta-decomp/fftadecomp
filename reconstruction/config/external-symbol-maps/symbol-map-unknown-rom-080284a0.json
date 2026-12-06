@@ -1,0 +1,25 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ContextCell": {
+      "address": 33616952,
+      "kind": "data"
+    },
+    "Call_08017BE8": {
+      "address": 134314985,
+      "kind": "thumb"
+    },
+    "Call_08017B68": {
+      "address": 134314857,
+      "kind": "thumb"
+    },
+    "Call_08141540": {
+      "address": 135533889,
+      "kind": "thumb"
+    },
+    "Call_08025DC8": {
+      "address": 134372809,
+      "kind": "thumb"
+    }
+  }
+}

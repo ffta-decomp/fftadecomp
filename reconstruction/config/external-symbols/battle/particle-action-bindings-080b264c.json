@@ -1,0 +1,101 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "AdvanceStep": {
+      "address": 134249169,
+      "kind": "thumb"
+    },
+    "Random": {
+      "address": 134227973,
+      "kind": "thumb"
+    },
+    "SignedRemainder": {
+      "address": 135539025,
+      "kind": "thumb"
+    },
+    "Draw": {
+      "address": 134224033,
+      "kind": "thumb"
+    },
+    "Project": {
+      "address": 134334853,
+      "kind": "thumb"
+    },
+    "Emit": {
+      "address": 135146497,
+      "kind": "thumb"
+    },
+    "Cue": {
+      "address": 135533857,
+      "kind": "thumb"
+    },
+    "Animate": {
+      "address": 134841197,
+      "kind": "thumb"
+    },
+    "ChangeFlags": {
+      "address": 134849905,
+      "kind": "thumb"
+    },
+    "PollTask": {
+      "address": 135084153,
+      "kind": "thumb"
+    },
+    "PublishCoordinates": {
+      "address": 135145545,
+      "kind": "thumb"
+    },
+    "DirectionStep": {
+      "address": 134862445,
+      "kind": "thumb"
+    },
+    "Allocate": {
+      "address": 134359105,
+      "kind": "thumb"
+    },
+    "Free": {
+      "address": 134359125,
+      "kind": "thumb"
+    },
+    "Clear": {
+      "address": 135537229,
+      "kind": "thumb"
+    },
+    "MoveActor": {
+      "address": 134913645,
+      "kind": "thumb"
+    },
+    "PendingCode": {
+      "address": 134847541,
+      "kind": "thumb"
+    },
+    "PollHandles": {
+      "address": 134847589,
+      "kind": "thumb"
+    },
+    "AdmitParticle": {
+      "address": 134911665,
+      "kind": "thumb"
+    },
+    "AdmitDirectedParticle": {
+      "address": 134911981,
+      "kind": "thumb"
+    },
+    "CellPolicy": {
+      "address": 134847517,
+      "kind": "thumb"
+    },
+    "_call_via_r4": {
+      "address": 135537237,
+      "kind": "thumb"
+    },
+    "gHandleRoutine": {
+      "address": 137969716,
+      "kind": "data"
+    },
+    "Import_080B264C_DisplayShadowBytes": {
+      "address": 50334016,
+      "kind": "data"
+    }
+  }
+}

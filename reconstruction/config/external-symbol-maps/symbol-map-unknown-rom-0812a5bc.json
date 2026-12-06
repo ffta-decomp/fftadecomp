@@ -1,0 +1,93 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "PrimaryLiveName": {
+      "address": 33562396,
+      "kind": "data"
+    },
+    "SecondaryLiveName": {
+      "address": 33563040,
+      "kind": "data"
+    },
+    "PrimaryDefaultNames": {
+      "address": 139794128,
+      "kind": "data"
+    },
+    "SecondaryDefaultNames": {
+      "address": 139878164,
+      "kind": "data"
+    },
+    "ResetNameReference": {
+      "address": 138052228,
+      "kind": "data"
+    },
+    "NameDialogText": {
+      "address": 50333872,
+      "kind": "data"
+    },
+    "NameDialogStyle": {
+      "address": 50334096,
+      "kind": "data"
+    },
+    "IsNameBufferBlank": {
+      "address": 135443825,
+      "kind": "thumb"
+    },
+    "IsSamePaddedName": {
+      "address": 135440409,
+      "kind": "thumb"
+    },
+    "CopyNormalizedEditedName": {
+      "address": 135440505,
+      "kind": "thumb"
+    },
+    "CopyEncodedTextToBuffer": {
+      "address": 134319141,
+      "kind": "thumb"
+    },
+    "BiosCpuSet": {
+      "address": 135534701,
+      "kind": "thumb"
+    },
+    "NameByteLength": {
+      "address": 135546041,
+      "kind": "thumb"
+    },
+    "PadEditedName": {
+      "address": 135443869,
+      "kind": "thumb"
+    },
+    "UpdateSaveNameEditor": {
+      "address": 135442061,
+      "kind": "thumb"
+    },
+    "ShowNameDialog": {
+      "address": 134289229,
+      "kind": "thumb"
+    },
+    "ConfigureNameDialog": {
+      "address": 134296477,
+      "kind": "thumb"
+    },
+    "PollNameDialog": {
+      "address": 134289505,
+      "kind": "thumb"
+    },
+    "QueryNameDialogChoice": {
+      "address": 134296449,
+      "kind": "thumb"
+    },
+    "PrepareSaveReset": {
+      "address": 135533937,
+      "kind": "thumb"
+    },
+    "EraseAllSaveSectorsWithRetries": {
+      "address": 135511089,
+      "kind": "thumb"
+    },
+    "FinishNameDialog": {
+      "address": 135533889,
+      "kind": "thumb"
+    }
+  }
+}

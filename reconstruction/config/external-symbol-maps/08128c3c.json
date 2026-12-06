@@ -1,0 +1,21 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "UnitReductionDivisors": {
+      "address": 138052192,
+      "kind": "data"
+    },
+    "GetUnitProperty": {
+      "address": 135041777,
+      "kind": "thumb"
+    },
+    "DivideUnsigned": {
+      "address": 135539377,
+      "kind": "thumb"
+    },
+    "DivideSigned": {
+      "address": 135538361,
+      "kind": "thumb"
+    }
+  }
+}

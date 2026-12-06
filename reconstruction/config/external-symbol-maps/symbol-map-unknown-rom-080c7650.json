@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "BattleSubmission": {
+      "address": 33642672,
+      "kind": "data"
+    },
+    "AdvanceBattleSubmission": {
+      "address": 135032953,
+      "kind": "thumb"
+    }
+  }
+}

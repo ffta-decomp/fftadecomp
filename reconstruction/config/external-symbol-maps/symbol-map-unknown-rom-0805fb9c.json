@@ -1,0 +1,53 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gDescriptorCopy": {
+      "address": 137811132,
+      "kind": "data"
+    },
+    "gPanelTemplates": {
+      "address": 137967760,
+      "kind": "data"
+    },
+    "gPanelDimensions": {
+      "address": 137967888,
+      "kind": "data"
+    },
+    "gPanelRoot": {
+      "address": 33616972,
+      "kind": "data"
+    },
+    "InvokeDescriptorCopy": {
+      "address": 135537233,
+      "kind": "thumb"
+    },
+    "QueryPanelStorage": {
+      "address": 134298449,
+      "kind": "thumb"
+    },
+    "AllocatePanelStorage": {
+      "address": 134241065,
+      "kind": "thumb"
+    },
+    "CreateDescriptorPanel": {
+      "address": 134313105,
+      "kind": "thumb"
+    },
+    "PopulateDescriptorPanel": {
+      "address": 134298493,
+      "kind": "thumb"
+    },
+    "SetDescriptorPanelMode": {
+      "address": 134311057,
+      "kind": "thumb"
+    },
+    "RegisterDescriptorCallback": {
+      "address": 134256885,
+      "kind": "thumb"
+    },
+    "DescriptorPanelCallback": {
+      "address": 134611957,
+      "kind": "thumb"
+    }
+  }
+}

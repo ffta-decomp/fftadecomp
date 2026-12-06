@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "HasManagedTaskPayloadBitZero": {
+      "address": 135084401,
+      "kind": "thumb"
+    },
+    "HasManagedTaskPayloadBitOne": {
+      "address": 135084465,
+      "kind": "thumb"
+    }
+  }
+}

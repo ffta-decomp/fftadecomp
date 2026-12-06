@@ -1,0 +1,105 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "CreateChildScript": {
+      "address": 135087877,
+      "kind": "thumb"
+    },
+    "CopyDispatch": {
+      "address": 137811132,
+      "kind": "data"
+    },
+    "CreateTask": {
+      "address": 134241133,
+      "kind": "thumb"
+    },
+    "ChildCallback": {
+      "address": 135114765,
+      "kind": "thumb"
+    },
+    "PollTask": {
+      "address": 135117405,
+      "kind": "thumb"
+    },
+    "CopyBytes": {
+      "address": 135545853,
+      "kind": "thumb"
+    },
+    "MapBits": {
+      "address": 134232693,
+      "kind": "thumb"
+    },
+    "TileBits": {
+      "address": 134232705,
+      "kind": "thumb"
+    },
+    "SetLayerControl": {
+      "address": 134231225,
+      "kind": "thumb"
+    },
+    "LayerMask": {
+      "address": 134231465,
+      "kind": "thumb"
+    },
+    "DisplayShadow": {
+      "address": 50334016,
+      "kind": "data"
+    },
+    "ProjectActor": {
+      "address": 135118281,
+      "kind": "thumb"
+    },
+    "ResolveOffsets": {
+      "address": 135119397,
+      "kind": "thumb"
+    },
+    "SetLayerX": {
+      "address": 134231305,
+      "kind": "thumb"
+    },
+    "SetLayerY": {
+      "address": 134231385,
+      "kind": "thumb"
+    },
+    "CreateScript": {
+      "address": 135085725,
+      "kind": "thumb"
+    },
+    "ConfigureScript": {
+      "address": 135085957,
+      "kind": "thumb"
+    },
+    "PollScripts": {
+      "address": 135088349,
+      "kind": "thumb"
+    },
+    "PollScript": {
+      "address": 135085833,
+      "kind": "thumb"
+    },
+    "SetActorMode": {
+      "address": 135118517,
+      "kind": "thumb"
+    },
+    "LayerModes": {
+      "address": 135568228,
+      "kind": "data"
+    },
+    "ModeControl": {
+      "address": 135568232,
+      "kind": "data"
+    },
+    "ScriptResource": {
+      "address": 143972912,
+      "kind": "data"
+    },
+    "ScriptA": {
+      "address": 143959932,
+      "kind": "data"
+    },
+    "ScriptB": {
+      "address": 143960012,
+      "kind": "data"
+    }
+  }
+}

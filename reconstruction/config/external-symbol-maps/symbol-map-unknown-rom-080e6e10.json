@@ -1,0 +1,61 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gOpeningSequence": {
+      "address": 137983292,
+      "kind": "data"
+    },
+    "gFirstChildEntry": {
+      "address": 135162441,
+      "kind": "data"
+    },
+    "gSecondChildEntry": {
+      "address": 135162641,
+      "kind": "data"
+    },
+    "gThirdChildEntry": {
+      "address": 135163221,
+      "kind": "data"
+    },
+    "gStageSequence": {
+      "address": 137983588,
+      "kind": "data"
+    },
+    "CreateDefinitionEffectTask": {
+      "address": 135136249,
+      "kind": "thumb"
+    },
+    "FinishDefinitionSequence": {
+      "address": 135084213,
+      "kind": "thumb"
+    },
+    "PollDefinitionEffectTask": {
+      "address": 135136733,
+      "kind": "thumb"
+    },
+    "PollDefinitionChild": {
+      "address": 135136541,
+      "kind": "thumb"
+    },
+    "CountDefinitionTargets": {
+      "address": 135104601,
+      "kind": "thumb"
+    },
+    "GetDefinitionTargetRecord": {
+      "address": 135124133,
+      "kind": "thumb"
+    },
+    "TestRecordFlag7": {
+      "address": 135124353,
+      "kind": "thumb"
+    },
+    "CreateDefinitionTask": {
+      "address": 134241133,
+      "kind": "thumb"
+    },
+    "CreateDefinitionStageTask": {
+      "address": 135134605,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ResolveMenuSelection": {
+      "address": 134314857,
+      "kind": "thumb"
+    },
+    "SetMenuRowStyle": {
+      "address": 134314741,
+      "kind": "thumb"
+    }
+  }
+}

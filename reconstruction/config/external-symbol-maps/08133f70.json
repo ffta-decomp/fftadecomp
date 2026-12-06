@@ -1,0 +1,37 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "UnitAbilityCollectionBlocked": {
+      "address": 135037593,
+      "kind": "thumb"
+    },
+    "ReadUnitAbilityList": {
+      "address": 135056993,
+      "kind": "thumb"
+    },
+    "UnitUsesInventoryAbilityMapping": {
+      "address": 135478213,
+      "kind": "thumb"
+    },
+    "ReadAbilityInventoryItem": {
+      "address": 135050121,
+      "kind": "thumb"
+    },
+    "HasAbilityInventoryItem": {
+      "address": 135049909,
+      "kind": "thumb"
+    },
+    "IsUnitAbilityListEntryAvailable": {
+      "address": 135058785,
+      "kind": "thumb"
+    },
+    "AbilityOutputContains": {
+      "address": 135479113,
+      "kind": "thumb"
+    },
+    "CanUseAbilityInCollectionMode": {
+      "address": 135478809,
+      "kind": "thumb"
+    }
+  }
+}

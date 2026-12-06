@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "AllocateBattleRecordBytes": {
+      "address": 134359105,
+      "kind": "thumb"
+    },
+    "gBattleRecordClearFunction": {
+      "address": 137811128,
+      "kind": "data"
+    }
+  }
+}

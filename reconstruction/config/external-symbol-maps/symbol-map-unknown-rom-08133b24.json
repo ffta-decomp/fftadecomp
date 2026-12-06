@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gBattleStatusGateBits": {
+      "address": 139623964,
+      "kind": "data"
+    },
+    "ReadPackedStatusBit": {
+      "address": 135470501,
+      "kind": "thumb"
+    }
+  }
+}

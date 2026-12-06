@@ -1,0 +1,15 @@
+#include "ffta/unsigned_types.h"
+extern void ResolveDialogRecordLocation_08019A50(u32, u8 *, u16 *);
+extern void InitializeDialogRecordObject_0801174C(void *, u32, u32, void *, void *,
+                                                u32, u32, u32, u32, u32);
+extern void SetDialogOutputFlags_0801339C(u32);
+void InitializeBattleSelectionDialogRecord(void *object, u16 record_id,
+                                           void *first_data, void *second_data)
+{
+    u8 bank;
+    u16 ordinal;
+    ResolveDialogRecordLocation_08019A50(record_id, &bank, &ordinal);
+    InitializeDialogRecordObject_0801174C(object, bank, ordinal,
+        first_data, second_data, 2, 2, 24, 4, 928);
+    SetDialogOutputFlags_0801339C(2);
+}

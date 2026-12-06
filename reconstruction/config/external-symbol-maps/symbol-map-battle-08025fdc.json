@@ -1,0 +1,29 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gContext": {
+      "address": 33616952,
+      "kind": "data"
+    },
+    "GetOptions": {
+      "address": 135056993,
+      "kind": "thumb"
+    },
+    "GetContentContext": {
+      "address": 134835581,
+      "kind": "thumb"
+    },
+    "FindRecord": {
+      "address": 134836457,
+      "kind": "thumb"
+    },
+    "CheckOption": {
+      "address": 135058785,
+      "kind": "thumb"
+    },
+    "ReadOptionProperty": {
+      "address": 135056721,
+      "kind": "thumb"
+    }
+  }
+}

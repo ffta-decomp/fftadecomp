@@ -1,0 +1,33 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gNativeShopItemRecords": {
+      "address": 139579776,
+      "kind": "data"
+    },
+    "gNativeShopItemText": {
+      "address": 139617920,
+      "kind": "data"
+    },
+    "ClearNativeShopItemText": {
+      "address": 134298249,
+      "kind": "thumb"
+    },
+    "LoadNativeShopItemIcon": {
+      "address": 135051649,
+      "kind": "thumb"
+    },
+    "CopyNativeShopItemIcon": {
+      "address": 135534701,
+      "kind": "thumb"
+    },
+    "DrawNativeShopItemText": {
+      "address": 134304017,
+      "kind": "thumb"
+    },
+    "ReadNativeShopItemPalette": {
+      "address": 135051677,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "Import_08126118_DisplayShadow": {
+      "address": 50334016,
+      "kind": "data"
+    },
+    "Import_08126118_BankA": {
+      "address": 50334096,
+      "kind": "data"
+    },
+    "Import_08126118_BankB": {
+      "address": 50333872,
+      "kind": "data"
+    },
+    "Import_08126118_CurrentClearFunction": {
+      "address": 137811128,
+      "kind": "data"
+    },
+    "Import_08126118_PrimaryScheduler": {
+      "address": 50341648,
+      "kind": "data"
+    },
+    "Import_08126118_SecondaryScheduler": {
+      "address": 50341856,
+      "kind": "data"
+    },
+    "Import_08126118_PrepareSceneSubsystem": {
+      "address": 134339449,
+      "kind": "thumb"
+    },
+    "Import_08126118_RefreshSubsystem": {
+      "address": 135549685,
+      "kind": "thumb"
+    },
+    "Import_08126118_PrepareSecondarySubsystem": {
+      "address": 135562561,
+      "kind": "thumb"
+    },
+    "Import_08126118_CompleteSceneSubsystem": {
+      "address": 134361537,
+      "kind": "thumb"
+    },
+    "Import_08126118_ActivateSubsystem": {
+      "address": 135550873,
+      "kind": "thumb"
+    },
+    "Import_08126118_ConfigureSubsystemMode": {
+      "address": 134359341,
+      "kind": "thumb"
+    },
+    "Import_08126118_CallClear": {
+      "address": 135537229,
+      "kind": "thumb"
+    },
+    "Import_08126118_InitializeFill": {
+      "address": 134220649,
+      "kind": "thumb"
+    },
+    "Import_08126118_InitializeTransfer": {
+      "address": 134220577,
+      "kind": "thumb"
+    },
+    "Import_08126118_ClearSchedulerGroup": {
+      "address": 134245345,
+      "kind": "thumb"
+    },
+    "Import_08126118_ConfigureLayer": {
+      "address": 134341721,
+      "kind": "thumb"
+    },
+    "Import_08126118_CreateResource": {
+      "address": 135404389,
+      "kind": "thumb"
+    },
+    "Import_08126118_ReleaseResource": {
+      "address": 135404409,
+      "kind": "thumb"
+    },
+    "Import_08126118_ConfigureResource": {
+      "address": 134289229,
+      "kind": "thumb"
+    },
+    "Import_08126118_ResourceReady": {
+      "address": 134289505,
+      "kind": "thumb"
+    },
+    "Import_08126118_ConfigureDisplayMode": {
+      "address": 134296477,
+      "kind": "thumb"
+    },
+    "Import_08126118_Bytes030039A0": {
+      "address": 50346400,
+      "kind": "data"
+    }
+  }
+}

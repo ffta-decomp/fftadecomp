@@ -1,0 +1,29 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "SceneBackground": {
+      "address": 138052248,
+      "kind": "data"
+    },
+    "SceneMarker": {
+      "address": 138052332,
+      "kind": "data"
+    },
+    "SceneMarkerPositions": {
+      "address": 138052245,
+      "kind": "data"
+    },
+    "SpriteActive": {
+      "address": 134225717,
+      "kind": "thumb"
+    },
+    "SpriteBank": {
+      "address": 134225137,
+      "kind": "thumb"
+    },
+    "RenderEncodedSprites": {
+      "address": 135441885,
+      "kind": "thumb"
+    }
+  }
+}

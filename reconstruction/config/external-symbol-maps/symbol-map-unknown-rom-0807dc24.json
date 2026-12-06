@@ -1,0 +1,57 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gAbilityMenuOwner": {
+      "address": 50341912,
+      "kind": "data"
+    },
+    "gAbilityMenuBufferRoot": {
+      "address": 50341696,
+      "kind": "data"
+    },
+    "gAbilityMenuDisplay": {
+      "address": 50334176,
+      "kind": "data"
+    },
+    "gAbilityMenuTitleWork": {
+      "address": 33569968,
+      "kind": "data"
+    },
+    "ResolveAbilityMenuTilemap": {
+      "address": 134789349,
+      "kind": "thumb"
+    },
+    "FillAbilityMenuRow": {
+      "address": 134789209,
+      "kind": "thumb"
+    },
+    "ConfigureAbilityMenuGroup": {
+      "address": 134783593,
+      "kind": "thumb"
+    },
+    "CpuSetAbilityMenu": {
+      "address": 135534701,
+      "kind": "thumb"
+    },
+    "BuildAbilityMenuContents": {
+      "address": 134746989,
+      "kind": "thumb"
+    },
+    "ConfigureAbilityMenuSurface": {
+      "address": 134308677,
+      "kind": "thumb"
+    },
+    "ConfigureAbilityMenuFrame": {
+      "address": 134309217,
+      "kind": "thumb"
+    },
+    "ReadAbilityMenuTitle": {
+      "address": 134317349,
+      "kind": "thumb"
+    },
+    "DrawAbilityMenuTitle": {
+      "address": 134436473,
+      "kind": "thumb"
+    }
+  }
+}

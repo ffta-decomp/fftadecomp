@@ -1,0 +1,33 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gOwnerSelectionRoot": {
+      "address": 50341912,
+      "kind": "data"
+    },
+    "PreserveMenuScrollObject": {
+      "address": 134315965,
+      "kind": "thumb"
+    },
+    "QueryClampedSelectionIndex": {
+      "address": 134314857,
+      "kind": "thumb"
+    },
+    "DispatchGuardedRowAttribute": {
+      "address": 134314741,
+      "kind": "thumb"
+    },
+    "SetSelectionRowPosition": {
+      "address": 134315953,
+      "kind": "thumb"
+    },
+    "ApplySceneKeyWithCallerTag": {
+      "address": 134314117,
+      "kind": "thumb"
+    },
+    "HandleSelectionByOrdinal": {
+      "address": 134761113,
+      "kind": "thumb"
+    }
+  }
+}

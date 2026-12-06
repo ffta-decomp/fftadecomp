@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "CopyRangeNodeWords": {
+      "address": 135035769,
+      "kind": "thumb"
+    }
+  }
+}

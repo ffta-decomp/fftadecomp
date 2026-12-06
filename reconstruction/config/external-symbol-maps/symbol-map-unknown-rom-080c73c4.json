@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "InitializeSequence": {
+      "address": 135028065,
+      "kind": "thumb"
+    }
+  }
+}

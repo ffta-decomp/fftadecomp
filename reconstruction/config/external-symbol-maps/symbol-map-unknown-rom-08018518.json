@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gNativeWindowDescriptors": {
+      "address": 137811684,
+      "kind": "data"
+    }
+  }
+}

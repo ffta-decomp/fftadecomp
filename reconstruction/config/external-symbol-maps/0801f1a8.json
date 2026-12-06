@@ -1,0 +1,41 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "MapRenderState": {
+      "address": 33587008,
+      "kind": "data"
+    },
+    "MapResourceRecords": {
+      "address": 139890948,
+      "kind": "data"
+    },
+    "MapPatchScratch": {
+      "address": 33569968,
+      "kind": "data"
+    },
+    "SelectMapBank": {
+      "address": 134327581,
+      "kind": "thumb"
+    },
+    "ReadMapBankFill": {
+      "address": 134342373,
+      "kind": "thumb"
+    },
+    "CopyMapBank": {
+      "address": 135534697,
+      "kind": "thumb"
+    },
+    "DecompressMapBank": {
+      "address": 135534737,
+      "kind": "thumb"
+    },
+    "ApplyMapBankPatches": {
+      "address": 134344997,
+      "kind": "thumb"
+    },
+    "QueueMapBankTransfer": {
+      "address": 134343973,
+      "kind": "thumb"
+    }
+  }
+}

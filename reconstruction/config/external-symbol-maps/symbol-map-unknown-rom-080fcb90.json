@@ -1,0 +1,157 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gOpening": {
+      "address": 138007704,
+      "kind": "data"
+    },
+    "gSpecialPalette": {
+      "address": 143568088,
+      "kind": "data"
+    },
+    "gLayerResource": {
+      "address": 143607500,
+      "kind": "data"
+    },
+    "gOpeningStage": {
+      "address": 138007792,
+      "kind": "data"
+    },
+    "gTargetResource": {
+      "address": 139471872,
+      "kind": "data"
+    },
+    "gPaletteSequence": {
+      "address": 143960752,
+      "kind": "data"
+    },
+    "gTargetMotions": {
+      "address": 138007752,
+      "kind": "data"
+    },
+    "gDisplayShadow": {
+      "address": 50334016,
+      "kind": "data"
+    },
+    "gLayerContext": {
+      "address": 50346080,
+      "kind": "data"
+    },
+    "CreateDefinitionEffectTask": {
+      "address": 135136249,
+      "kind": "thumb"
+    },
+    "CleanupDefinitionInputs": {
+      "address": 135084213,
+      "kind": "thumb"
+    },
+    "PollDefinitionEffect": {
+      "address": 135136733,
+      "kind": "thumb"
+    },
+    "CopyPaletteGroups": {
+      "address": 135087569,
+      "kind": "thumb"
+    },
+    "CreateRecordContinuation": {
+      "address": 135257689,
+      "kind": "thumb"
+    },
+    "GetDefinitionTarget": {
+      "address": 135124133,
+      "kind": "thumb"
+    },
+    "ProjectTargetActor": {
+      "address": 135124809,
+      "kind": "thumb"
+    },
+    "CreateActorLayer": {
+      "address": 135119465,
+      "kind": "thumb"
+    },
+    "LoadLayerResource": {
+      "address": 135099081,
+      "kind": "thumb"
+    },
+    "CreateDefinitionObject": {
+      "address": 135113605,
+      "kind": "thumb"
+    },
+    "InitializeRamp": {
+      "address": 135136777,
+      "kind": "thumb"
+    },
+    "ReadCurrentBytePair": {
+      "address": 134342161,
+      "kind": "thumb"
+    },
+    "ReadLowDisplayMask": {
+      "address": 134231505,
+      "kind": "thumb"
+    },
+    "CreateSequenceStage": {
+      "address": 135134605,
+      "kind": "thumb"
+    },
+    "IsRampComplete": {
+      "address": 135136913,
+      "kind": "thumb"
+    },
+    "AdvanceRamp": {
+      "address": 135136845,
+      "kind": "thumb"
+    },
+    "ConfigureDefinitionObject": {
+      "address": 135113857,
+      "kind": "thumb"
+    },
+    "UpdateDefinitionObject": {
+      "address": 135109529,
+      "kind": "thumb"
+    },
+    "PollAndReleaseMotion": {
+      "address": 135117405,
+      "kind": "thumb"
+    },
+    "CreateTargetResource": {
+      "address": 135093441,
+      "kind": "thumb"
+    },
+    "CreatePaletteSequence": {
+      "address": 135087877,
+      "kind": "thumb"
+    },
+    "PollResourceArray": {
+      "address": 135094053,
+      "kind": "thumb"
+    },
+    "CreateLayerExit": {
+      "address": 135119601,
+      "kind": "thumb"
+    },
+    "ClearDefinitionObject": {
+      "address": 135114237,
+      "kind": "thumb"
+    },
+    "ReadHighDisplayMask": {
+      "address": 134231465,
+      "kind": "thumb"
+    },
+    "CreateTargetMotion": {
+      "address": 135122917,
+      "kind": "thumb"
+    },
+    "PollPaletteSequence": {
+      "address": 135087989,
+      "kind": "thumb"
+    },
+    "PollRecordContinuation": {
+      "address": 135257789,
+      "kind": "thumb"
+    },
+    "PollDefinitionObject": {
+      "address": 135109477,
+      "kind": "thumb"
+    }
+  }
+}

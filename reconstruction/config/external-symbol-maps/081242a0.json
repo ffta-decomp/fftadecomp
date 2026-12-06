@@ -1,0 +1,61 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "_call_via_r3": {
+      "address": 135537233,
+      "kind": "thumb"
+    },
+    "gTemplateTables": {
+      "address": 139776476,
+      "kind": "data"
+    },
+    "gDefaultTemplate": {
+      "address": 139604556,
+      "kind": "data"
+    },
+    "gUnitPool": {
+      "address": 33554560,
+      "kind": "data"
+    },
+    "gCopyTemplate": {
+      "address": 137811132,
+      "kind": "data"
+    },
+    "NFindSpecial": {
+      "address": 135404725,
+      "kind": "thumb"
+    },
+    "NFindUnit": {
+      "address": 135037901,
+      "kind": "thumb"
+    },
+    "NFindEmpty": {
+      "address": 135037861,
+      "kind": "thumb"
+    },
+    "NSpecialRef": {
+      "address": 135404657,
+      "kind": "thumb"
+    },
+    "NConstruct": {
+      "address": 135042629,
+      "kind": "thumb"
+    },
+    "NFinishActor": {
+      "address": 135415569,
+      "kind": "thumb"
+    },
+    "NActorSystem": {
+      "address": 134835581,
+      "kind": "thumb"
+    },
+    "NFindActor": {
+      "address": 134845793,
+      "kind": "thumb"
+    },
+    "NCreateActor": {
+      "address": 134816833,
+      "kind": "thumb"
+    }
+  }
+}

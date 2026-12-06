@@ -1,0 +1,33 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "RefreshActorDirection": {
+      "address": 135127657,
+      "kind": "thumb"
+    },
+    "CopyActorPaletteToSlot": {
+      "address": 135117913,
+      "kind": "thumb"
+    },
+    "ExchangeActorPaletteSlot": {
+      "address": 135117849,
+      "kind": "thumb"
+    },
+    "CreateActorScript": {
+      "address": 135087877,
+      "kind": "thumb"
+    },
+    "BindActorScriptPalette": {
+      "address": 135088093,
+      "kind": "thumb"
+    },
+    "ReleaseCompletedActorScript": {
+      "address": 135087989,
+      "kind": "thumb"
+    },
+    "ActorPaletteScripts": {
+      "address": 138023036,
+      "kind": "data"
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ClearMenuTask": {
+      "address": 134245261,
+      "kind": "thumb"
+    },
+    "InitializeMenuPool": {
+      "address": 134531585,
+      "kind": "thumb"
+    },
+    "AllocateMenuState": {
+      "address": 134531673,
+      "kind": "thumb"
+    },
+    "gMenuState": {
+      "address": 33682752,
+      "kind": "data"
+    },
+    "ClearMenuMemory": {
+      "address": 137811128,
+      "kind": "data"
+    },
+    "CopyMenuHalfwords": {
+      "address": 135534701,
+      "kind": "thumb"
+    },
+    "ConfigureMenuTasks": {
+      "address": 134244989,
+      "kind": "thumb"
+    },
+    "AttachMenuTask": {
+      "address": 134245085,
+      "kind": "thumb"
+    }
+  }
+}

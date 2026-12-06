@@ -1,0 +1,69 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gTransitionCleanup": {
+      "address": 33616812,
+      "kind": "data"
+    },
+    "gTransitionSave": {
+      "address": 33554432,
+      "kind": "data"
+    },
+    "gTransitionIwram": {
+      "address": 50331648,
+      "kind": "data"
+    },
+    "gTransitionTransient": {
+      "address": 33616784,
+      "kind": "data"
+    },
+    "gTransitionPaletteControl": {
+      "address": 50346080,
+      "kind": "data"
+    },
+    "ReleaseTransitionAllocation": {
+      "address": 134367229,
+      "kind": "thumb"
+    },
+    "ReleaseTransitionResources": {
+      "address": 134835385,
+      "kind": "thumb"
+    },
+    "FinishTransitionCallbacks": {
+      "address": 134360529,
+      "kind": "thumb"
+    },
+    "ReleaseTransitionHeap": {
+      "address": 134359085,
+      "kind": "thumb"
+    },
+    "EnterTransitionResetLoop": {
+      "address": 134361537,
+      "kind": "thumb"
+    },
+    "IsTransitionDisplayActive": {
+      "address": 134232413,
+      "kind": "thumb"
+    },
+    "ClearTransitionDisplayWithFlag": {
+      "address": 134232373,
+      "kind": "thumb"
+    },
+    "GetTransitionGameFlag": {
+      "address": 135042369,
+      "kind": "thumb"
+    },
+    "SetTransitionDisplayValue": {
+      "address": 134232297,
+      "kind": "thumb"
+    },
+    "SetTransitionDisplayValueHighBit": {
+      "address": 134232265,
+      "kind": "thumb"
+    },
+    "CompactDeferredUnitRoster": {
+      "address": 134779325,
+      "kind": "thumb"
+    }
+  }
+}

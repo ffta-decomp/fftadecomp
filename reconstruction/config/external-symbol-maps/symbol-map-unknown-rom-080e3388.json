@@ -1,0 +1,113 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gOpeningDescriptor": {
+      "address": 137978024,
+      "kind": "data"
+    },
+    "gFirstAuxiliary": {
+      "address": 137978104,
+      "kind": "data"
+    },
+    "gSecondAuxiliary": {
+      "address": 137978114,
+      "kind": "data"
+    },
+    "gPositionedSequences": {
+      "address": 137978096,
+      "kind": "data"
+    },
+    "gStage": {
+      "address": 137978124,
+      "kind": "data"
+    },
+    "gDisplayControl": {
+      "address": 50334016,
+      "kind": "data"
+    },
+    "RefreshRecordDirection": {
+      "address": 135127657,
+      "kind": "thumb"
+    },
+    "CleanupDefinitionInputs": {
+      "address": 135084213,
+      "kind": "thumb"
+    },
+    "ReadRecordPhaseStatus": {
+      "address": 135128201,
+      "kind": "thumb"
+    },
+    "CreateManagedTaskChild": {
+      "address": 135101041,
+      "kind": "thumb"
+    },
+    "PollManagedTaskChild": {
+      "address": 135101117,
+      "kind": "thumb"
+    },
+    "StartRecordLayerTask": {
+      "address": 135119337,
+      "kind": "thumb"
+    },
+    "PollRecordLayer": {
+      "address": 135117405,
+      "kind": "thumb"
+    },
+    "ExtractFirstControlBits": {
+      "address": 134232693,
+      "kind": "thumb"
+    },
+    "ExtractSecondControlBits": {
+      "address": 134232705,
+      "kind": "thumb"
+    },
+    "SetDisplayGroupA": {
+      "address": 134231225,
+      "kind": "thumb"
+    },
+    "ReadDisplayMaskWord": {
+      "address": 134231465,
+      "kind": "thumb"
+    },
+    "ProjectRecordPosition": {
+      "address": 135118281,
+      "kind": "thumb"
+    },
+    "ComputeRecordCenter": {
+      "address": 135119397,
+      "kind": "thumb"
+    },
+    "SetDisplayGroupB": {
+      "address": 134231305,
+      "kind": "thumb"
+    },
+    "SetDisplayGroupC": {
+      "address": 134231385,
+      "kind": "thumb"
+    },
+    "CreateAuxiliaryTask": {
+      "address": 135085725,
+      "kind": "thumb"
+    },
+    "CreatePositionedTask": {
+      "address": 135094425,
+      "kind": "thumb"
+    },
+    "CreateSequenceStage": {
+      "address": 135134605,
+      "kind": "thumb"
+    },
+    "PollAuxiliary": {
+      "address": 135085833,
+      "kind": "thumb"
+    },
+    "SetRecordFlag": {
+      "address": 135118517,
+      "kind": "thumb"
+    },
+    "PollPositioned": {
+      "address": 135094581,
+      "kind": "thumb"
+    }
+  }
+}

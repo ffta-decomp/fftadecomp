@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "GetUnitExcludedItemIds": {
+      "address": 135459033,
+      "kind": "thumb"
+    },
+    "GetUnitDefaultProperty10": {
+      "address": 135464993,
+      "kind": "thumb"
+    }
+  }
+}

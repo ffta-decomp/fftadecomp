@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gEffectSurfaceConfig": {
+      "address": 50333872,
+      "kind": "data"
+    },
+    "gEffectClearRequest": {
+      "address": 33617020,
+      "kind": "data"
+    },
+    "QueueDmaFixedSource16": {
+      "address": 134220577,
+      "kind": "thumb"
+    }
+  }
+}

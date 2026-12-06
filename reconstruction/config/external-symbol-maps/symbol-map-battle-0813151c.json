@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "UnitValueSuppression": {
+      "address": 135060045,
+      "kind": "thumb"
+    }
+  }
+}

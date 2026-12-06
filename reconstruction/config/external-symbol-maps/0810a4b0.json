@@ -1,0 +1,21 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "GetTargetCount": {
+      "address": 135124117,
+      "kind": "thumb"
+    },
+    "Cleanup": {
+      "address": 135084213,
+      "kind": "thumb"
+    },
+    "PollChild": {
+      "address": 135136541,
+      "kind": "thumb"
+    },
+    "CreateCallback": {
+      "address": 134241133,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gItemRecords": {
+      "address": 139579776,
+      "kind": "data"
+    },
+    "PropertyPredicate_000CCD50": {
+      "address": 135056721,
+      "kind": "thumb"
+    }
+  }
+}

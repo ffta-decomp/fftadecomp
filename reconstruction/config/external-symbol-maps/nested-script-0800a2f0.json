@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ResolveScriptUnit": {
+      "address": 135419257,
+      "kind": "thumb"
+    },
+    "GetContentContextPointerAt4": {
+      "address": 134835593,
+      "kind": "thumb"
+    }
+  }
+}

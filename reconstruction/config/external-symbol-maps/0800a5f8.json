@@ -1,0 +1,145 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "func_08006ADC": {
+      "address": 134245085,
+      "kind": "thumb"
+    },
+    "func_080070C8": {
+      "address": 134246601,
+      "kind": "thumb"
+    },
+    "func_0800BC08": {
+      "address": 134265865,
+      "kind": "thumb"
+    },
+    "func_0800BC28": {
+      "address": 134265897,
+      "kind": "thumb"
+    },
+    "func_0800C2C0": {
+      "address": 134267585,
+      "kind": "thumb"
+    },
+    "func_0800C6CC": {
+      "address": 134268621,
+      "kind": "thumb"
+    },
+    "func_08011040": {
+      "address": 134287425,
+      "kind": "thumb"
+    },
+    "func_080112D4": {
+      "address": 134288085,
+      "kind": "thumb"
+    },
+    "func_0801159C": {
+      "address": 134288797,
+      "kind": "thumb"
+    },
+    "func_08017514": {
+      "address": 134313237,
+      "kind": "thumb"
+    },
+    "func_08017AC4": {
+      "address": 134314693,
+      "kind": "thumb"
+    },
+    "func_0801CD4C": {
+      "address": 134335821,
+      "kind": "thumb"
+    },
+    "func_0801E68C": {
+      "address": 134342285,
+      "kind": "thumb"
+    },
+    "func_0804C524": {
+      "address": 134530341,
+      "kind": "thumb"
+    },
+    "func_0804C5F8": {
+      "address": 134530553,
+      "kind": "thumb"
+    },
+    "func_0804C788": {
+      "address": 134530953,
+      "kind": "thumb"
+    },
+    "func_08063F18": {
+      "address": 134627097,
+      "kind": "thumb"
+    },
+    "func_08064004": {
+      "address": 134627333,
+      "kind": "thumb"
+    },
+    "func_08064278": {
+      "address": 134627961,
+      "kind": "thumb"
+    },
+    "func_08092084": {
+      "address": 134815877,
+      "kind": "thumb"
+    },
+    "func_0809D620": {
+      "address": 134862369,
+      "kind": "thumb"
+    },
+    "func_080DBD5C": {
+      "address": 135118173,
+      "kind": "thumb"
+    },
+    "func_0814860C": {
+      "address": 135562765,
+      "kind": "thumb"
+    },
+    "g_state_02001940": {
+      "address": 33560896,
+      "kind": "data"
+    },
+    "g_state_020020D0": {
+      "address": 33562832,
+      "kind": "data"
+    },
+    "g_table_0854CD54": {
+      "address": 139775316,
+      "kind": "data"
+    },
+    "g_table_08563A70": {
+      "address": 139868784,
+      "kind": "data"
+    },
+    "_call_via_r0": {
+      "address": 135537221,
+      "kind": "thumb"
+    },
+    "_call_via_r1": {
+      "address": 135537225,
+      "kind": "thumb"
+    },
+    "_call_via_r2": {
+      "address": 135537229,
+      "kind": "thumb"
+    },
+    "_call_via_r3": {
+      "address": 135537233,
+      "kind": "thumb"
+    },
+    "_call_via_r4": {
+      "address": 135537237,
+      "kind": "thumb"
+    },
+    "_call_via_r5": {
+      "address": 135537241,
+      "kind": "thumb"
+    },
+    "_call_via_r6": {
+      "address": 135537245,
+      "kind": "thumb"
+    },
+    "_call_via_r7": {
+      "address": 135537249,
+      "kind": "thumb"
+    }
+  }
+}

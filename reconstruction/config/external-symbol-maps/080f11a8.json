@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "CreateTask": {
+      "address": 134241133,
+      "kind": "thumb"
+    },
+    "gActionCopySequenceEntry": {
+      "address": 135204185,
+      "kind": "data"
+    }
+  }
+}

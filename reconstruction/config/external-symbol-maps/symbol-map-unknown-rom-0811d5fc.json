@@ -1,0 +1,85 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "RetailCall_080DBDC8": {
+      "address": 135118281,
+      "kind": "thumb"
+    },
+    "RetailCall_080D49FC": {
+      "address": 135088637,
+      "kind": "thumb"
+    },
+    "RetailCall_080D4B64": {
+      "address": 135088997,
+      "kind": "thumb"
+    },
+    "RetailCall_080035A8": {
+      "address": 134231465,
+      "kind": "thumb"
+    },
+    "RetailCall_080D3E9C": {
+      "address": 135085725,
+      "kind": "thumb"
+    },
+    "RetailCall_080D3F84": {
+      "address": 135085957,
+      "kind": "thumb"
+    },
+    "RetailCall_080D4704": {
+      "address": 135087877,
+      "kind": "thumb"
+    },
+    "RetailCall_080DBB14": {
+      "address": 135117589,
+      "kind": "thumb"
+    },
+    "RetailCall_080DFD8C": {
+      "address": 135134605,
+      "kind": "thumb"
+    },
+    "RetailCall_080D4D2C": {
+      "address": 135089453,
+      "kind": "thumb"
+    },
+    "RetailCall_080D3F08": {
+      "address": 135085833,
+      "kind": "thumb"
+    },
+    "RetailCall_080D4774": {
+      "address": 135087989,
+      "kind": "thumb"
+    },
+    "RetailCall_080D4020": {
+      "address": 135086113,
+      "kind": "thumb"
+    },
+    "RetailCall_080DBA5C": {
+      "address": 135117405,
+      "kind": "thumb"
+    },
+    "gSceneDisplayFlags": {
+      "address": 50334016,
+      "kind": "data"
+    },
+    "gSceneObjectDefinition": {
+      "address": 143596372,
+      "kind": "data"
+    },
+    "gEffectResource": {
+      "address": 143972008,
+      "kind": "data"
+    },
+    "gSecondaryA": {
+      "address": 143968688,
+      "kind": "data"
+    },
+    "gSecondaryB": {
+      "address": 143961232,
+      "kind": "data"
+    },
+    "gSceneOverlay": {
+      "address": 138047660,
+      "kind": "data"
+    }
+  }
+}

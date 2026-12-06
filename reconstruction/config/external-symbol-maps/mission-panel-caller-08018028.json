@@ -1,0 +1,37 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gFixedTextPointers": {
+      "address": 137811576,
+      "kind": "data"
+    },
+    "gMissionTextContext": {
+      "address": 33562832,
+      "kind": "data"
+    },
+    "gEwramTextState": {
+      "address": 33554432,
+      "kind": "data"
+    },
+    "LookupCodeText": {
+      "address": 134257189,
+      "kind": "thumb"
+    },
+    "RemapCode": {
+      "address": 134257297,
+      "kind": "thumb"
+    },
+    "GetMissionProperty": {
+      "address": 135062749,
+      "kind": "thumb"
+    },
+    "ReadSaveByte": {
+      "address": 135042473,
+      "kind": "thumb"
+    },
+    "CanUseCurrentContent": {
+      "address": 135064925,
+      "kind": "thumb"
+    }
+  }
+}

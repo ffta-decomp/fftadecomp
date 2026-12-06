@@ -1,0 +1,41 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ObjectResources": {
+      "address": 137995200,
+      "kind": "data"
+    },
+    "CreateObject": {
+      "address": 135093441,
+      "kind": "thumb"
+    },
+    "SetObjectFlag": {
+      "address": 134287785,
+      "kind": "thumb"
+    },
+    "SetObjectDepth": {
+      "address": 134287901,
+      "kind": "thumb"
+    },
+    "SetOutputVisible": {
+      "address": 134287709,
+      "kind": "thumb"
+    },
+    "InitCurve": {
+      "address": 135136777,
+      "kind": "thumb"
+    },
+    "UpdateOrbit": {
+      "address": 135203521,
+      "kind": "thumb"
+    },
+    "CreateAux": {
+      "address": 135134605,
+      "kind": "thumb"
+    },
+    "CloseObjects": {
+      "address": 135094133,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ActorOffsets": {
+      "address": 135568788,
+      "kind": "data"
+    },
+    "CpuSet": {
+      "address": 135534701,
+      "kind": "thumb"
+    },
+    "CreateInitial": {
+      "address": 135136249,
+      "kind": "thumb"
+    },
+    "PollInitial": {
+      "address": 135136733,
+      "kind": "thumb"
+    },
+    "CreateActorEffect": {
+      "address": 135126889,
+      "kind": "thumb"
+    },
+    "ProjectActor": {
+      "address": 135118281,
+      "kind": "thumb"
+    },
+    "ActorDirection": {
+      "address": 135117961,
+      "kind": "thumb"
+    },
+    "PlaceResource": {
+      "address": 135098913,
+      "kind": "thumb"
+    },
+    "CreateScript": {
+      "address": 135085725,
+      "kind": "thumb"
+    },
+    "ConfigureScript": {
+      "address": 135085957,
+      "kind": "thumb"
+    },
+    "CreateChildScript": {
+      "address": 135087877,
+      "kind": "thumb"
+    },
+    "CreateContinuation": {
+      "address": 135134605,
+      "kind": "thumb"
+    },
+    "PollScripts": {
+      "address": 135088349,
+      "kind": "thumb"
+    },
+    "PollScript": {
+      "address": 135085833,
+      "kind": "thumb"
+    },
+    "LayerMask": {
+      "address": 134231465,
+      "kind": "thumb"
+    },
+    "DisplayShadow": {
+      "address": 50334016,
+      "kind": "data"
+    },
+    "SetActorFlag": {
+      "address": 135127997,
+      "kind": "thumb"
+    },
+    "CancelActorTask": {
+      "address": 135117393,
+      "kind": "thumb"
+    },
+    "CreateActorContinuation": {
+      "address": 135128309,
+      "kind": "thumb"
+    },
+    "SelectTarget": {
+      "address": 135124133,
+      "kind": "thumb"
+    },
+    "ResolveRecord": {
+      "address": 135124809,
+      "kind": "thumb"
+    },
+    "RequestCamera": {
+      "address": 135119037,
+      "kind": "thumb"
+    },
+    "CameraBusy": {
+      "address": 135105357,
+      "kind": "thumb"
+    },
+    "ApplyEffectGate": {
+      "address": 135104601,
+      "kind": "thumb"
+    },
+    "ActorReady": {
+      "address": 135127537,
+      "kind": "thumb"
+    },
+    "InitialSequence": {
+      "address": 138008548,
+      "kind": "data"
+    },
+    "FirstActorSequence": {
+      "address": 138008572,
+      "kind": "data"
+    },
+    "SecondActorSequence": {
+      "address": 138008576,
+      "kind": "data"
+    },
+    "ScreenResource": {
+      "address": 143612128,
+      "kind": "data"
+    },
+    "ScreenScript": {
+      "address": 143971996,
+      "kind": "data"
+    },
+    "ScriptA": {
+      "address": 143958056,
+      "kind": "data"
+    },
+    "ScriptB": {
+      "address": 143958096,
+      "kind": "data"
+    },
+    "ScriptC": {
+      "address": 143965828,
+      "kind": "data"
+    },
+    "ScriptD": {
+      "address": 143965868,
+      "kind": "data"
+    },
+    "FirstContinuation": {
+      "address": 138008580,
+      "kind": "data"
+    },
+    "SecondContinuation": {
+      "address": 138008588,
+      "kind": "data"
+    },
+    "Import_080FDB98_PaletteHalfwords": {
+      "address": 50346272,
+      "kind": "data"
+    }
+  }
+}

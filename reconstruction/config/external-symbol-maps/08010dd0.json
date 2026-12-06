@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "data_02009170": {
+      "address": 33591664,
+      "kind": "data"
+    }
+  }
+}

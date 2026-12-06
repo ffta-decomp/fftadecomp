@@ -1,0 +1,53 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gScenePalette": {
+      "address": 50346080,
+      "kind": "data"
+    },
+    "gCompletionRecords": {
+      "address": 138045936,
+      "kind": "data"
+    },
+    "RetailCall_08000B68": {
+      "address": 134220649,
+      "kind": "thumb"
+    },
+    "RetailCall_0801B73C": {
+      "address": 134330173,
+      "kind": "thumb"
+    },
+    "RetailCall_080D35D8": {
+      "address": 135083481,
+      "kind": "thumb"
+    },
+    "RetailCall_080D3904": {
+      "address": 135084293,
+      "kind": "thumb"
+    },
+    "RetailCall_080D39F0": {
+      "address": 135084529,
+      "kind": "thumb"
+    },
+    "RetailCall_080D3AF8": {
+      "address": 135084793,
+      "kind": "thumb"
+    },
+    "RetailCall_080D4704": {
+      "address": 135087877,
+      "kind": "thumb"
+    },
+    "RetailCall_080D4774": {
+      "address": 135087989,
+      "kind": "thumb"
+    },
+    "RetailCall_080DFD8C": {
+      "address": 135134605,
+      "kind": "thumb"
+    },
+    "RetailCall_0814186C": {
+      "address": 135534701,
+      "kind": "thumb"
+    }
+  }
+}

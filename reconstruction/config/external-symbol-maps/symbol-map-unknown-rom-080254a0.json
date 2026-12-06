@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gActiveSelection": {
+      "address": 33616952,
+      "kind": "data"
+    },
+    "gSelectionStatus": {
+      "address": 33616784,
+      "kind": "data"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "AllocateRecordMemory": {
+      "address": 134246713,
+      "kind": "thumb"
+    },
+    "AppendRecordPointer": {
+      "address": 135035509,
+      "kind": "thumb"
+    },
+    "_call_via_r2": {
+      "address": 135537229,
+      "kind": "thumb"
+    }
+  }
+}

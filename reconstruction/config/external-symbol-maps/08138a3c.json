@@ -1,0 +1,49 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "NativeDialogScratch": {
+      "address": 33569968,
+      "kind": "data"
+    },
+    "DialogResourceRoot": {
+      "address": 50341848,
+      "kind": "data"
+    },
+    "DialogWorkspaceState": {
+      "address": 50341696,
+      "kind": "data"
+    },
+    "NativeDialogState": {
+      "address": 50334176,
+      "kind": "data"
+    },
+    "RetailCall_0808a268": {
+      "address": 134783593,
+      "kind": "thumb"
+    },
+    "RetailCall_0814186c": {
+      "address": 135534701,
+      "kind": "thumb"
+    },
+    "RetailCall_08016344": {
+      "address": 134308677,
+      "kind": "thumb"
+    },
+    "RetailCall_08016560": {
+      "address": 134309217,
+      "kind": "thumb"
+    },
+    "RetailCall_0808b8e4": {
+      "address": 134789349,
+      "kind": "thumb"
+    },
+    "RetailCall_08018524": {
+      "address": 134317349,
+      "kind": "thumb"
+    },
+    "RetailCall_08035678": {
+      "address": 134436473,
+      "kind": "thumb"
+    }
+  }
+}

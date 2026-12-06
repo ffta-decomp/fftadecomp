@@ -1,0 +1,2 @@
+.global ReadAdvancedAudioParameter
+.thumb_set ReadAdvancedAudioParameter, 0x8144963

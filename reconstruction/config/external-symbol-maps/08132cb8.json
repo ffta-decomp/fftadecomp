@@ -1,0 +1,49 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ScanEquipmentMask81": {
+      "address": 135050573,
+      "kind": "thumb"
+    },
+    "EffectDirect_00131BB8": {
+      "address": 135470009,
+      "kind": "thumb"
+    },
+    "RemoveInventoryItem": {
+      "address": 135047657,
+      "kind": "thumb"
+    },
+    "UpdateUnitDerivedBytes": {
+      "address": 135045865,
+      "kind": "thumb"
+    },
+    "ReadUnitField": {
+      "address": 135036581,
+      "kind": "thumb"
+    },
+    "GetItemProperty": {
+      "address": 135047077,
+      "kind": "thumb"
+    },
+    "NextRandom15": {
+      "address": 134227973,
+      "kind": "thumb"
+    },
+    "SignedModulo": {
+      "address": 135539025,
+      "kind": "thumb"
+    },
+    "ReplaceEquipmentSlotForScan": {
+      "address": 135049081,
+      "kind": "thumb"
+    },
+    "AddInventoryItem": {
+      "address": 135047425,
+      "kind": "thumb"
+    },
+    "__modsi3": {
+      "address": 135539025,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "Call_08017FBC": {
+      "address": 134315965,
+      "kind": "thumb"
+    },
+    "Call_08017FB0": {
+      "address": 134315953,
+      "kind": "thumb"
+    },
+    "Call_08025B54": {
+      "address": 134372181,
+      "kind": "thumb"
+    },
+    "Call_08017884": {
+      "address": 134314117,
+      "kind": "thumb"
+    },
+    "Call_08017AF4": {
+      "address": 134314741,
+      "kind": "thumb"
+    }
+  }
+}

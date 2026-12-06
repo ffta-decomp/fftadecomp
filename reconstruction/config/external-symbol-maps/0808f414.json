@@ -1,0 +1,57 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "sceneRectProjector": {
+      "address": 137969696,
+      "kind": "data"
+    },
+    "ReadSceneHandle": {
+      "address": 134356381,
+      "kind": "thumb"
+    },
+    "ReadSceneOffsets": {
+      "address": 134356297,
+      "kind": "thumb"
+    },
+    "QuerySceneDescriptors": {
+      "address": 134343801,
+      "kind": "thumb"
+    },
+    "ProjectSceneCoordinates": {
+      "address": 134334745,
+      "kind": "thumb"
+    },
+    "_call_via_r0": {
+      "address": 135537221,
+      "kind": "thumb"
+    },
+    "_call_via_r1": {
+      "address": 135537225,
+      "kind": "thumb"
+    },
+    "_call_via_r2": {
+      "address": 135537229,
+      "kind": "thumb"
+    },
+    "_call_via_r3": {
+      "address": 135537233,
+      "kind": "thumb"
+    },
+    "_call_via_r4": {
+      "address": 135537237,
+      "kind": "thumb"
+    },
+    "_call_via_r5": {
+      "address": 135537241,
+      "kind": "thumb"
+    },
+    "_call_via_r6": {
+      "address": 135537245,
+      "kind": "thumb"
+    },
+    "_call_via_r7": {
+      "address": 135537249,
+      "kind": "thumb"
+    }
+  }
+}

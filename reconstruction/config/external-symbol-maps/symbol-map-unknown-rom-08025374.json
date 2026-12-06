@@ -1,0 +1,25 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gCurrentManagedResult": {
+      "address": 33616952,
+      "kind": "data"
+    },
+    "RunTaskTree": {
+      "address": 134240805,
+      "kind": "thumb"
+    },
+    "RemoveFirstTaskRoot": {
+      "address": 134241049,
+      "kind": "thumb"
+    },
+    "ReleaseTaskGroupStorage": {
+      "address": 134241333,
+      "kind": "thumb"
+    },
+    "ReleaseGlobalPoolAllocation": {
+      "address": 134359125,
+      "kind": "thumb"
+    }
+  }
+}

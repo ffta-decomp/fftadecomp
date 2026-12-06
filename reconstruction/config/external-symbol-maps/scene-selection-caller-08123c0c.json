@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "game_state": {
+      "address": 33554432,
+      "kind": "data"
+    },
+    "region_definitions": {
+      "address": 139868784,
+      "kind": "data"
+    }
+  }
+}

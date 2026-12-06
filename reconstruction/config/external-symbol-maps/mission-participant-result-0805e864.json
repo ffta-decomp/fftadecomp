@@ -1,0 +1,21 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gMissionChoiceContext": {
+      "address": 33616968,
+      "kind": "data"
+    },
+    "ReadMissionSelectorResult": {
+      "address": 134614485,
+      "kind": "thumb"
+    },
+    "ReadMissionSelectedIndex": {
+      "address": 134614469,
+      "kind": "thumb"
+    },
+    "QueryMissionChoice": {
+      "address": 134599105,
+      "kind": "thumb"
+    }
+  }
+}

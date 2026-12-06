@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ResetBattleGrid": {
+      "address": 134994861,
+      "kind": "thumb"
+    },
+    "ReleaseGameBlock": {
+      "address": 134359125,
+      "kind": "thumb"
+    }
+  }
+}

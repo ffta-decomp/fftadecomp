@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gLocationSave": {
+      "address": 33554432,
+      "kind": "data"
+    }
+  }
+}

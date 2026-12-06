@@ -1,0 +1,45 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "Begin": {
+      "address": 135126889,
+      "kind": "thumb"
+    },
+    "Select": {
+      "address": 135124133,
+      "kind": "thumb"
+    },
+    "Coordinates": {
+      "address": 135124165,
+      "kind": "thumb"
+    },
+    "GetPosition": {
+      "address": 135118281,
+      "kind": "thumb"
+    },
+    "CreateChild": {
+      "address": 135094425,
+      "kind": "thumb"
+    },
+    "Aux": {
+      "address": 135134605,
+      "kind": "thumb"
+    },
+    "CreateOther": {
+      "address": 135122917,
+      "kind": "thumb"
+    },
+    "PollChild": {
+      "address": 135094581,
+      "kind": "thumb"
+    },
+    "PollOther": {
+      "address": 135117405,
+      "kind": "thumb"
+    },
+    "Complete": {
+      "address": 135127621,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ReadNodeWord": {
+      "address": 135035765,
+      "kind": "thumb"
+    },
+    "ReleasePoolAllocation": {
+      "address": 134246769,
+      "kind": "thumb"
+    }
+  }
+}

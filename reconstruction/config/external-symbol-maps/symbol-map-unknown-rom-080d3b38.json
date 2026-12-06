@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "GetRecordIdentity": {
+      "address": 134907917,
+      "kind": "thumb"
+    }
+  }
+}

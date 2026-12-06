@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "FreePoolAllocation": {
+      "address": 134246769,
+      "kind": "thumb"
+    },
+    "gSceneTaskPool": {
+      "address": 33642948,
+      "kind": "data"
+    }
+  }
+}

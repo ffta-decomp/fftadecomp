@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gSceneHandoffMode": {
+      "address": 33616784,
+      "kind": "data"
+    },
+    "RequestSceneModeTransition": {
+      "address": 134360277,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ProjectDefinitionActorPosition": {
+      "address": 135118281,
+      "kind": "thumb"
+    },
+    "CopyDefinitionRecordCoordinates": {
+      "address": 135118173,
+      "kind": "thumb"
+    },
+    "ApplyActorDefaultDirection": {
+      "address": 135127657,
+      "kind": "thumb"
+    },
+    "ApplyDefinitionRecordCurrentValue": {
+      "address": 135127309,
+      "kind": "thumb"
+    }
+  }
+}

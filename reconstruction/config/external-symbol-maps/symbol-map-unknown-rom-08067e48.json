@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "row_index": {
+      "address": 134314857,
+      "kind": "thumb"
+    },
+    "mark": {
+      "address": 134314781,
+      "kind": "thumb"
+    }
+  }
+}

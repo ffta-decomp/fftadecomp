@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "VisitPayloadWord": {
+      "address": 134851561,
+      "kind": "thumb"
+    },
+    "WalkPayloadNodes": {
+      "address": 135036097,
+      "kind": "thumb"
+    }
+  }
+}

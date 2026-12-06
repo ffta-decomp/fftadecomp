@@ -1,0 +1,53 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "CreateSprite": {
+      "address": 134355517,
+      "kind": "thumb"
+    },
+    "FillPalette": {
+      "address": 135534701,
+      "kind": "thumb"
+    },
+    "GetSpriteAnimation": {
+      "address": 134355741,
+      "kind": "thumb"
+    },
+    "SetAnimationMode": {
+      "address": 134356473,
+      "kind": "thumb"
+    },
+    "ReleaseAnimationNode": {
+      "address": 134355925,
+      "kind": "thumb"
+    },
+    "StartAnimation": {
+      "address": 134354457,
+      "kind": "thumb"
+    },
+    "TickSprite": {
+      "address": 134356605,
+      "kind": "thumb"
+    },
+    "FreeSprite": {
+      "address": 134355665,
+      "kind": "thumb"
+    },
+    "DrawPreview": {
+      "address": 134356761,
+      "kind": "thumb"
+    },
+    "DrawMarker": {
+      "address": 134225137,
+      "kind": "thumb"
+    },
+    "gContext": {
+      "address": 50341912,
+      "kind": "data"
+    },
+    "gPreviewContinuation": {
+      "address": 33616530,
+      "kind": "data"
+    }
+  }
+}

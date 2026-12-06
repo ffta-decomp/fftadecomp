@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ReleaseNullableManagedWorkBuffer": {
+      "address": 134367229,
+      "kind": "thumb"
+    },
+    "ReleasePublishedBattleRuntime": {
+      "address": 134835385,
+      "kind": "thumb"
+    },
+    "FinishBattleSceneTasks": {
+      "address": 134360529,
+      "kind": "thumb"
+    }
+  }
+}

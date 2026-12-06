@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gBattleNodeWorkspace": {
+      "address": 33620272,
+      "kind": "data"
+    },
+    "ApplyRecordToWorkspace": {
+      "address": 134985157,
+      "kind": "thumb"
+    }
+  }
+}

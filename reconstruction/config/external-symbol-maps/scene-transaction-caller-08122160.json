@@ -1,0 +1,49 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "transition": {
+      "address": 33616784,
+      "kind": "data"
+    },
+    "live_save": {
+      "address": 33554432,
+      "kind": "data"
+    },
+    "result_records": {
+      "address": 139868784,
+      "kind": "data"
+    },
+    "active_reward": {
+      "address": 50341876,
+      "kind": "data"
+    },
+    "BeginSceneEntityTransition_081253CC": {
+      "address": 135418829,
+      "kind": "thumb"
+    },
+    "FinishSceneEntityTransition_081258AC": {
+      "address": 135420077,
+      "kind": "thumb"
+    },
+    "ResetSceneEntityTransition_081256C8": {
+      "address": 135419593,
+      "kind": "thumb"
+    },
+    "FindUnusedMissionRewardUnitSlot_0803600C": {
+      "address": 134438925,
+      "kind": "thumb"
+    },
+    "SelectWeightedMissionReward": {
+      "address": 135078941,
+      "kind": "thumb"
+    },
+    "SetGameFlag": {
+      "address": 135042421,
+      "kind": "thumb"
+    },
+    "ApplySceneState": {
+      "address": 134360721,
+      "kind": "thumb"
+    }
+  }
+}

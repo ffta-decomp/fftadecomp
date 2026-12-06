@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "EvaluateEffectFormula": {
+      "address": 135464949,
+      "kind": "thumb"
+    }
+  }
+}

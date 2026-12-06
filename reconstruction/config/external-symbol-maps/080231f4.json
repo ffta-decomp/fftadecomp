@@ -1,0 +1,25 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ProcessSceneTaskRecord": {
+      "address": 134367329,
+      "kind": "thumb"
+    },
+    "GetBattleActionRegistry": {
+      "address": 134835581,
+      "kind": "thumb"
+    },
+    "UpdateBattleActionSlots": {
+      "address": 134849677,
+      "kind": "thumb"
+    },
+    "UpdateEnabledBattleTree": {
+      "address": 134911009,
+      "kind": "thumb"
+    },
+    "ProcessScheduledSceneObjects": {
+      "address": 134805049,
+      "kind": "thumb"
+    }
+  }
+}

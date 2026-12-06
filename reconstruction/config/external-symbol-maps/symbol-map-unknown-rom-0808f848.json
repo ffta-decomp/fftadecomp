@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gRestoredBattleState": {
+      "address": 50334016,
+      "kind": "data"
+    },
+    "FreeBattleAllocation": {
+      "address": 134359125,
+      "kind": "thumb"
+    },
+    "ReleaseOwnedPayload": {
+      "address": 134815953,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "SignedDivide": {
+      "address": 135538361,
+      "kind": "thumb"
+    },
+    "ReadContentUnitCoordinateValue": {
+      "address": 134847517,
+      "kind": "thumb"
+    },
+    "InitializeMotion": {
+      "address": 134876089,
+      "kind": "thumb"
+    },
+    "__divsi3": {
+      "address": 135538361,
+      "kind": "thumb"
+    }
+  }
+}

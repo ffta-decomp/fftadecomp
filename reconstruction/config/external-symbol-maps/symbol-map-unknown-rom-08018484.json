@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "IsAlternateStreamProfile_080184D0": {
+      "address": 134317265,
+      "kind": "thumb"
+    }
+  }
+}

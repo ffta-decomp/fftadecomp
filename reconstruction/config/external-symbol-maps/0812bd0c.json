@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "Create": {
+      "address": 135404429,
+      "kind": "thumb"
+    },
+    "Callback": {
+      "address": 135444865,
+      "kind": "data"
+    }
+  }
+}

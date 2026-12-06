@@ -1,0 +1,33 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "CanTargetUnitTakeTurn": {
+      "address": 135455913,
+      "kind": "thumb"
+    },
+    "TargetUnitStateEBBit2": {
+      "address": 135060261,
+      "kind": "thumb"
+    },
+    "TargetUnitStateEABit7": {
+      "address": 135060189,
+      "kind": "thumb"
+    },
+    "AllocateTurnContext": {
+      "address": 134359105,
+      "kind": "thumb"
+    },
+    "FreeTurnContext": {
+      "address": 134359125,
+      "kind": "thumb"
+    },
+    "InitializeTargetTurnContext": {
+      "address": 134864533,
+      "kind": "thumb"
+    },
+    "RunTargetTurnManager": {
+      "address": 134865377,
+      "kind": "thumb"
+    }
+  }
+}
