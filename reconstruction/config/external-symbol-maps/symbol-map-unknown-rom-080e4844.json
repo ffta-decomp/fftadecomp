@@ -1,0 +1,93 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ProjectRecord": {
+      "address": 135124809,
+      "kind": "thumb"
+    },
+    "CopyPalette": {
+      "address": 135087569,
+      "kind": "thumb"
+    },
+    "CreateProjection": {
+      "address": 135094425,
+      "kind": "thumb"
+    },
+    "CreateRecordEffect": {
+      "address": 135122917,
+      "kind": "thumb"
+    },
+    "CreateIntroPalette": {
+      "address": 135087909,
+      "kind": "thumb"
+    },
+    "EmitDefinition": {
+      "address": 135098913,
+      "kind": "thumb"
+    },
+    "CreatePalette": {
+      "address": 135087877,
+      "kind": "thumb"
+    },
+    "CreateAuxiliary": {
+      "address": 135085725,
+      "kind": "thumb"
+    },
+    "DisplayMask": {
+      "address": 134231465,
+      "kind": "thumb"
+    },
+    "CreateTimedEffect": {
+      "address": 135134605,
+      "kind": "thumb"
+    },
+    "PollProjection": {
+      "address": 135094581,
+      "kind": "thumb"
+    },
+    "PollPalette": {
+      "address": 135087989,
+      "kind": "thumb"
+    },
+    "PollAuxiliary": {
+      "address": 135085833,
+      "kind": "thumb"
+    },
+    "PollRecordEffect": {
+      "address": 135117405,
+      "kind": "thumb"
+    },
+    "gDisplayShadow": {
+      "address": 50334016,
+      "kind": "data"
+    },
+    "InitialPalettes": {
+      "address": 137981148,
+      "kind": "data"
+    },
+    "IntroPalettes": {
+      "address": 137981164,
+      "kind": "data"
+    },
+    "EmissionDefinitions": {
+      "address": 137981156,
+      "kind": "data"
+    },
+    "TimedDefinitions": {
+      "address": 137981188,
+      "kind": "data"
+    },
+    "ProjectionDefinition": {
+      "address": 137981124,
+      "kind": "data"
+    },
+    "PaletteSequence": {
+      "address": 143953208,
+      "kind": "data"
+    },
+    "AuxiliarySequence": {
+      "address": 143972052,
+      "kind": "data"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ProjectPosition": {
+      "address": 134334853,
+      "kind": "thumb"
+    },
+    "AdmitProjectedEffect": {
+      "address": 135145925,
+      "kind": "thumb"
+    }
+  }
+}

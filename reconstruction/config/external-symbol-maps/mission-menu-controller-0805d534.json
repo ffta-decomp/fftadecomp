@@ -1,0 +1,65 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gMissionMenu": {
+      "address": 33616968,
+      "kind": "data"
+    },
+    "gMissionKeys": {
+      "address": 50331648,
+      "kind": "data"
+    },
+    "gMissionRuntime": {
+      "address": 50333872,
+      "kind": "data"
+    },
+    "ResetMissionMenuInput": {
+      "address": 134359845,
+      "kind": "thumb"
+    },
+    "ConfigureMissionMenuRuntime": {
+      "address": 134389321,
+      "kind": "thumb"
+    },
+    "InitializeMissionMenu": {
+      "address": 134615081,
+      "kind": "thumb"
+    },
+    "WaitMissionMenuPanel": {
+      "address": 134289505,
+      "kind": "thumb"
+    },
+    "PollMissionMenuOperation": {
+      "address": 134608045,
+      "kind": "thumb"
+    },
+    "OpenMissionMenu": {
+      "address": 134607949,
+      "kind": "thumb"
+    },
+    "ReadMissionSelectionStatus": {
+      "address": 134614485,
+      "kind": "thumb"
+    },
+    "BeginMissionOperation": {
+      "address": 134608089,
+      "kind": "thumb"
+    },
+    "InitializeMissionOperation": {
+      "address": 134599229,
+      "kind": "thumb"
+    },
+    "ReadMissionSelectedIndex": {
+      "address": 134614469,
+      "kind": "thumb"
+    },
+    "CloseMissionMenu": {
+      "address": 134296421,
+      "kind": "thumb"
+    },
+    "SetMissionMenuMessage": {
+      "address": 134615289,
+      "kind": "thumb"
+    }
+  }
+}

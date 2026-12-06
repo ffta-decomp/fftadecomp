@@ -1,0 +1,117 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "RetailCall_080035a8": {
+      "address": 134231465,
+      "kind": "thumb"
+    },
+    "RetailCall_0800bc90": {
+      "address": 134266001,
+      "kind": "thumb"
+    },
+    "RetailCall_0800bda4": {
+      "address": 134266277,
+      "kind": "thumb"
+    },
+    "RetailCall_080107d4": {
+      "address": 134285269,
+      "kind": "thumb"
+    },
+    "RetailCall_08011040": {
+      "address": 134287425,
+      "kind": "thumb"
+    },
+    "RetailCall_080111a8": {
+      "address": 134287785,
+      "kind": "thumb"
+    },
+    "RetailCall_08011428": {
+      "address": 134288425,
+      "kind": "thumb"
+    },
+    "RetailCall_080d3e9c": {
+      "address": 135085725,
+      "kind": "thumb"
+    },
+    "RetailCall_080d3f08": {
+      "address": 135085833,
+      "kind": "thumb"
+    },
+    "RetailCall_080d3f84": {
+      "address": 135085957,
+      "kind": "thumb"
+    },
+    "RetailCall_080d4704": {
+      "address": 135087877,
+      "kind": "thumb"
+    },
+    "RetailCall_080d4774": {
+      "address": 135087989,
+      "kind": "thumb"
+    },
+    "RetailCall_080d49fc": {
+      "address": 135088637,
+      "kind": "thumb"
+    },
+    "RetailCall_080d4b64": {
+      "address": 135088997,
+      "kind": "thumb"
+    },
+    "RetailCall_080d4d14": {
+      "address": 135089429,
+      "kind": "thumb"
+    },
+    "RetailCall_080d5cc0": {
+      "address": 135093441,
+      "kind": "thumb"
+    },
+    "RetailCall_080d979c": {
+      "address": 135108509,
+      "kind": "thumb"
+    },
+    "RetailCall_080d987c": {
+      "address": 135108733,
+      "kind": "thumb"
+    },
+    "RetailCall_080d9b64": {
+      "address": 135109477,
+      "kind": "thumb"
+    },
+    "RetailCall_080dfd8c": {
+      "address": 135134605,
+      "kind": "thumb"
+    },
+    "data_088F0B38": {
+      "address": 143592248,
+      "kind": "data"
+    },
+    "data_0894DAC0": {
+      "address": 143973056,
+      "kind": "data"
+    },
+    "data_0894B300": {
+      "address": 143962880,
+      "kind": "data"
+    },
+    "data_0839A6F0": {
+      "address": 137996016,
+      "kind": "data"
+    },
+    "data_0839A8A0": {
+      "address": 137996448,
+      "kind": "data"
+    },
+    "data_084F7174": {
+      "address": 139424116,
+      "kind": "data"
+    },
+    "data_0839A6F4": {
+      "address": 137996020,
+      "kind": "data"
+    },
+    "g_control_flags_03000940": {
+      "kind": "data",
+      "address": 50334016
+    }
+  }
+}

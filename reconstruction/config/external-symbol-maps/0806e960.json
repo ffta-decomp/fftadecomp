@@ -1,0 +1,29 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gNativeShopSaveLanguage": {
+      "address": 33554432,
+      "kind": "data"
+    },
+    "DecodeNativeShopBytes": {
+      "address": 134239293,
+      "kind": "thumb"
+    },
+    "DecodeNativeShopA7": {
+      "address": 134239001,
+      "kind": "thumb"
+    },
+    "CopyNativeShopScreen": {
+      "address": 135534701,
+      "kind": "thumb"
+    },
+    "LoadNativeShopDescriptorTiles": {
+      "address": 134317349,
+      "kind": "thumb"
+    },
+    "TransformNativeShopPalette": {
+      "address": 134677089,
+      "kind": "thumb"
+    }
+  }
+}

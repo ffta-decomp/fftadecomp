@@ -1,0 +1,25 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "Import_080989AC_ReadGridCell": {
+      "address": 135566213,
+      "kind": "thumb"
+    },
+    "Import_080989AC_TraceRoute": {
+      "address": 135566033,
+      "kind": "thumb"
+    },
+    "Import_080989AC_CheckCoordinateGate": {
+      "address": 134837509,
+      "kind": "thumb"
+    },
+    "Import_080989AC_VisitActors": {
+      "address": 135036097,
+      "kind": "thumb"
+    },
+    "CoordinateOccupantCallback": {
+      "address": 134851505,
+      "kind": "thumb"
+    }
+  }
+}

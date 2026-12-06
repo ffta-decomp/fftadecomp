@@ -1,0 +1,33 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "MissionDefinitions": {
+      "address": 139832908,
+      "kind": "data"
+    },
+    "ClearMissionRecord": {
+      "address": 137811128,
+      "kind": "data"
+    },
+    "ReadMissionProgressFlag": {
+      "address": 135042369,
+      "kind": "thumb"
+    },
+    "NextRandom15": {
+      "address": 134227973,
+      "kind": "thumb"
+    },
+    "SignedModulo": {
+      "address": 135539025,
+      "kind": "thumb"
+    },
+    "_call_via_r2": {
+      "address": 135537229,
+      "kind": "thumb"
+    },
+    "_call_via_r3": {
+      "address": 135537233,
+      "kind": "thumb"
+    }
+  }
+}

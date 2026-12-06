@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gPanelModeMarker": {
+      "address": 137968350,
+      "kind": "data"
+    },
+    "DrawPanelMarker": {
+      "address": 134225717,
+      "kind": "thumb"
+    }
+  }
+}

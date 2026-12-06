@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "Allocate_08007138": {
+      "address": 134246713,
+      "kind": "thumb"
+    },
+    "gSceneTaskPool": {
+      "address": 33642948,
+      "kind": "data"
+    }
+  }
+}

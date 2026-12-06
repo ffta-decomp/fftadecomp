@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "Call_0802A370": {
+      "address": 134390641,
+      "kind": "thumb"
+    }
+  }
+}

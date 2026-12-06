@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "HasPendingFlag": {
+      "address": 134847645,
+      "kind": "thumb"
+    },
+    "PollBattleRecordHandles": {
+      "address": 134847589,
+      "kind": "thumb"
+    }
+  }
+}

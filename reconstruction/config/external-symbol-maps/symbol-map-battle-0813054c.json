@@ -1,0 +1,29 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "UnitStateECBit1": {
+      "address": 135060045,
+      "kind": "thumb"
+    },
+    "ComputeBaseUnitEffect": {
+      "address": 135462457,
+      "kind": "thumb"
+    },
+    "ReadUnitField": {
+      "address": 135036581,
+      "kind": "thumb"
+    },
+    "NextRandom15": {
+      "address": 134227973,
+      "kind": "thumb"
+    },
+    "__udivsi3": {
+      "address": 135539377,
+      "kind": "thumb"
+    },
+    "__modsi3": {
+      "address": 135539025,
+      "kind": "thumb"
+    }
+  }
+}

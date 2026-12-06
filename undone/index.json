@@ -1,0 +1,585 @@
+{
+  "candidates": [
+    {
+      "address": "0x08000254",
+      "rom_offset": 596,
+      "original_bytes": 484,
+      "module": "Startup59_00000254",
+      "source": "undone/08000254.c",
+      "source_sha256": "d50a3bcd6fbe9b3832eaef1c69ca7737b0730d6efe8e9689686f85e5b745a274",
+      "status": "unmatched_candidate"
+    },
+    {
+      "address": "0x080004B0",
+      "rom_offset": 1200,
+      "original_bytes": 124,
+      "module": "StartupIrq59_000004B0",
+      "source": "undone/080004B0.c",
+      "source_sha256": "5af957920b50170bc6411567ea73c45ca792a708c419785017cd7ebe9ac6cbe3",
+      "status": "unmatched_candidate"
+    },
+    {
+      "address": "0x08005088",
+      "rom_offset": 20616,
+      "original_bytes": 64,
+      "module": "IsolatedCore57_ARM_00005088",
+      "source": "undone/08005088.c",
+      "source_sha256": "542a5e88d6fc587aa3ba38f1a8a18226e1cd416775668d2faba4af1a9e719598",
+      "status": "unmatched_candidate"
+    },
+    {
+      "address": "0x0800B568",
+      "rom_offset": 46440,
+      "original_bytes": 1528,
+      "module": "CoreFrontier_0000B568",
+      "source": "undone/0800B568.c",
+      "source_sha256": "437fccd3202d569e322e0471800158b896bce1ccb2edc1be40993cdcd0684161",
+      "status": "unmatched_candidate"
+    },
+    {
+      "address": "0x080191B0",
+      "rom_offset": 102832,
+      "original_bytes": 92,
+      "module": "WriteMissionContextSelectedText",
+      "source": "undone/080191B0.c",
+      "source_sha256": "fbccff132e3d74751aca6ee24379c4fb7d35ce0c099faf4413f72e6722ae410c",
+      "status": "unmatched_candidate"
+    },
+    {
+      "address": "0x080194A8",
+      "rom_offset": 103592,
+      "original_bytes": 60,
+      "module": "WriteSelectedMissionProperty30AsNumber",
+      "source": "undone/080194A8.c",
+      "source_sha256": "43598657ba2888194b63de9aa41463c5a6e4d919ef09f57c22f1d6fff675059c",
+      "status": "unmatched_candidate"
+    },
+    {
+      "address": "0x080221E4",
+      "rom_offset": 139748,
+      "original_bytes": 84,
+      "module": "InsertBattleListNode",
+      "source": "undone/080221E4.c",
+      "source_sha256": "f7dc61e55930c07413e114b3ba4ea437d578089cb48b68b6a6d5285be0867a26",
+      "status": "unmatched_candidate"
+    },
+    {
+      "address": "0x0803197C",
+      "rom_offset": 203132,
+      "original_bytes": 13080,
+      "module": "CoreRegion_0003197C",
+      "source": "undone/0803197C.c",
+      "source_sha256": "154fd4374d11acb453fdfeec7f2083bddb1b5ee3dcd36744264bd406ea557379",
+      "status": "unmatched_candidate"
+    },
+    {
+      "address": "0x08039424",
+      "rom_offset": 234532,
+      "original_bytes": 2296,
+      "module": "CoreRegion_00039424",
+      "source": "undone/08039424.c",
+      "source_sha256": "75e9e1de44bc8100ff6e01b55587733399c9fa73905431310791192201c70860",
+      "status": "unmatched_candidate"
+    },
+    {
+      "address": "0x0803AE80",
+      "rom_offset": 241280,
+      "original_bytes": 3176,
+      "module": "CoreRegion_0003AE80",
+      "source": "undone/0803AE80.c",
+      "source_sha256": "4e4e5f2f7f8950e81d2d2414e7be41272aa43e3640db89c5ccdccbd7fc88d85e",
+      "status": "unmatched_candidate"
+    },
+    {
+      "address": "0x08040B70",
+      "rom_offset": 265072,
+      "original_bytes": 460,
+      "module": "CoreRegion_00040B70",
+      "source": "undone/08040B70.c",
+      "source_sha256": "6614afdea7de6d387fe809381eb0849ac1bf443a4d31725ee6a28a781de6e42d",
+      "status": "unmatched_candidate"
+    },
+    {
+      "address": "0x08046A4C",
+      "rom_offset": 289356,
+      "original_bytes": 12756,
+      "module": "CoreRegion_00046A4C",
+      "source": "undone/08046A4C.c",
+      "source_sha256": "79f88751ba7a476432ee6dc16b180458556452240ceb202f6a5466f8f05b1738",
+      "status": "unmatched_candidate"
+    },
+    {
+      "address": "0x0804C044",
+      "rom_offset": 311364,
+      "original_bytes": 1168,
+      "module": "CoreRegion_0004C044",
+      "source": "undone/0804C044.c",
+      "source_sha256": "12cf8153ba4cdd8e738c53c39e1732bb0b5c5bb275506a376269d04703fe2f92",
+      "status": "unmatched_candidate"
+    },
+    {
+      "address": "0x0804DF08",
+      "rom_offset": 319240,
+      "original_bytes": 254,
+      "module": "CoreRegion_0004DF08",
+      "source": "undone/0804DF08.c",
+      "source_sha256": "6b51215c21503bc09ccfc1016f53a768cd8724624fb261f4e0418ea04514d30d",
+      "status": "unmatched_candidate"
+    },
+    {
+      "address": "0x08069658",
+      "rom_offset": 431704,
+      "original_bytes": 7120,
+      "module": "SceneNestedState_00069658",
+      "source": "undone/08069658.c",
+      "source_sha256": "38bbc48f3196bc4370c68dc3b41d51c6d143c1049fd18e3c0530408fe1891bbc",
+      "status": "unmatched_candidate"
+    },
+    {
+      "address": "0x0806D664",
+      "rom_offset": 448100,
+      "original_bytes": 2700,
+      "module": "SceneNestedState_0006D664",
+      "source": "undone/0806D664.c",
+      "source_sha256": "8d3cfbeef84caf612f24007026f4eec0f8d7a5d40ac4b240a3dd8bc584e04732",
+      "status": "unmatched_candidate"
+    },
+    {
+      "address": "0x0806F994",
+      "rom_offset": 457108,
+      "original_bytes": 296,
+      "module": "CoreRegion_0006F994",
+      "source": "undone/0806F994.c",
+      "source_sha256": "f76368695b80c41d00adacca57433ad3f600ca86f2e05074cea7f61cdc6a45cc",
+      "status": "unmatched_candidate"
+    },
+    {
+      "address": "0x0807A094",
+      "rom_offset": 499860,
+      "original_bytes": 1592,
+      "module": "CoreScene34_0007A094",
+      "source": "undone/0807A094.c",
+      "source_sha256": "54d2d4e1d6b2c227cb6bb98ccb48f944421cba250fb9a5ef275e3d13d3c96bb2",
+      "status": "unmatched_candidate"
+    },
+    {
+      "address": "0x0807C28C",
+      "rom_offset": 508556,
+      "original_bytes": 1372,
+      "module": "CoreScene34_0007C28C",
+      "source": "undone/0807C28C.c",
+      "source_sha256": "26c7da70c7d508677e231f64aab4e607aa0118556468f9056b3ebfcd3d91cf9d",
+      "status": "unmatched_candidate"
+    },
+    {
+      "address": "0x0807D240",
+      "rom_offset": 512576,
+      "original_bytes": 1706,
+      "module": "CoreScene34_0007D240",
+      "source": "undone/0807D240.c",
+      "source_sha256": "2a9be5f116fb7a3678056353c977dd3fd19c00d4305bf9f5b7555fc013c92562",
+      "status": "unmatched_candidate"
+    },
+    {
+      "address": "0x08082AEC",
+      "rom_offset": 535276,
+      "original_bytes": 2744,
+      "module": "CoreScene34_00082AEC",
+      "source": "undone/08082AEC.c",
+      "source_sha256": "0267fca5cec99a64471fdd51bdc1f0d1559112687560a2b01f0cbf30deea813d",
+      "status": "unmatched_candidate"
+    },
+    {
+      "address": "0x0808C630",
+      "rom_offset": 575024,
+      "original_bytes": 916,
+      "module": "CoreGlobal36_0008C630",
+      "source": "undone/0808C630.c",
+      "source_sha256": "51d3351791e1bf8cc441592502b7e52c37723131ab97c66954f9e956a672d5e3",
+      "status": "unmatched_candidate"
+    },
+    {
+      "address": "0x0808D624",
+      "rom_offset": 579108,
+      "original_bytes": 6224,
+      "module": "Registered39_0008D624",
+      "source": "undone/0808D624.c",
+      "source_sha256": "24a4c40bb1e193b047ccb7906bf316a64378e0236386f5fb60bcec1bbc37f07d",
+      "status": "unmatched_candidate"
+    },
+    {
+      "address": "0x08097504",
+      "rom_offset": 619780,
+      "original_bytes": 216,
+      "module": "CheckBattleCoordinateGate",
+      "source": "undone/08097504.c",
+      "source_sha256": "0525935c37c67a16fadde2b09b565b17cad5d77bef76942288c1d5ffbe9d2625",
+      "status": "unmatched_candidate"
+    },
+    {
+      "address": "0x08098E7C",
+      "rom_offset": 626300,
+      "original_bytes": 494,
+      "module": "EffectDirect_00098E7C",
+      "source": "undone/08098E7C.c",
+      "source_sha256": "dda3059a9386433407fadd4cd546617897a069a666e6b2177ffe3ba19e8a0b30",
+      "status": "unmatched_candidate"
+    },
+    {
+      "address": "0x0809B88C",
+      "rom_offset": 637068,
+      "original_bytes": 3626,
+      "module": "CoreStateGate_0009B88C",
+      "source": "undone/0809B88C.c",
+      "source_sha256": "d07b153a457ec7f07a8f0814ea4f26a2fca39b430bf98da139251f1d1444dda7",
+      "status": "unmatched_candidate"
+    },
+    {
+      "address": "0x080A12FC",
+      "rom_offset": 660220,
+      "original_bytes": 770,
+      "module": "CoreClosure31_000A12FC",
+      "source": "undone/080A12FC.c",
+      "source_sha256": "f9cb9a29a2f0bf5f36bc7d1d972dcc1a2b2845de184090b09ccb505c862e5232",
+      "status": "unmatched_candidate"
+    },
+    {
+      "address": "0x080A23B8",
+      "rom_offset": 664504,
+      "original_bytes": 5056,
+      "module": "BattleCoreFlow_000A23B8",
+      "source": "undone/080A23B8.c",
+      "source_sha256": "716bfaa89fda35a153aa89c7f1c2466be1f63a91f3885ea78cea291ef05c918d",
+      "status": "unmatched_candidate"
+    },
+    {
+      "address": "0x080A5B98",
+      "rom_offset": 678808,
+      "original_bytes": 5000,
+      "module": "BattleCallbackProducer_000A5B98",
+      "source": "undone/080A5B98.c",
+      "source_sha256": "4f5e5efc28577f4dd12b60d661fad2dd3c2e672630f5fe52f94f1521ec20f3aa",
+      "status": "unmatched_candidate"
+    },
+    {
+      "address": "0x080A92E4",
+      "rom_offset": 692964,
+      "original_bytes": 280,
+      "module": "CoreConsumer_000A92E4",
+      "source": "undone/080A92E4.c",
+      "source_sha256": "7aab89b2eaaa8e2ac4b296346f3699371162274c54850b3d2e6876f18d0c8112",
+      "status": "unmatched_candidate"
+    },
+    {
+      "address": "0x080AC05C",
+      "rom_offset": 704604,
+      "original_bytes": 3016,
+      "module": "CoreRegionRepair_000AC05C",
+      "source": "undone/080AC05C.c",
+      "source_sha256": "68d5e29223a8b321456b57351624548766ebef53ca0e1fc29d371792f20d1a67",
+      "status": "unmatched_candidate"
+    },
+    {
+      "address": "0x080AD66C",
+      "rom_offset": 710252,
+      "original_bytes": 4460,
+      "module": "CoreRegion_000AD66C",
+      "source": "undone/080AD66C.c",
+      "source_sha256": "5a5198b553cd9586ef22c2b4f081dec6fe6fe025fb2dcb9c29e7d392e435ee2e",
+      "status": "unmatched_candidate"
+    },
+    {
+      "address": "0x080AF230",
+      "rom_offset": 717360,
+      "original_bytes": 3392,
+      "module": "CoreRegion_000AF230",
+      "source": "undone/080AF230.c",
+      "source_sha256": "7bfe2188ea16ca2749e4d220cc1fad4fe7d5afaf0dab34a459bbba22ddcaeb7b",
+      "status": "unmatched_candidate"
+    },
+    {
+      "address": "0x080B3150",
+      "rom_offset": 733520,
+      "original_bytes": 540,
+      "module": "BattleCallbackProducer_000B3150",
+      "source": "undone/080B3150.c",
+      "source_sha256": "2264789d26aa1885f6a3b2c4dd353729cf43306c79f2e06b9153295d77dec788",
+      "status": "unmatched_candidate"
+    },
+    {
+      "address": "0x080B351C",
+      "rom_offset": 734492,
+      "original_bytes": 3248,
+      "module": "BattleCallbackProducer_000B351C",
+      "source": "undone/080B351C.c",
+      "source_sha256": "09e1ee68b542465a7340eb302e7d31403c9c36d35146f49bc301172aa432a255",
+      "status": "unmatched_candidate"
+    },
+    {
+      "address": "0x080B5A08",
+      "rom_offset": 743944,
+      "original_bytes": 8740,
+      "module": "CoreRegion30_000B5A08",
+      "source": "undone/080B5A08.c",
+      "source_sha256": "84f93b5a36a041c0dde37bd0c23988fadfb86f83ef779061c7d8b3500160198c",
+      "status": "unmatched_candidate"
+    },
+    {
+      "address": "0x080B8414",
+      "rom_offset": 754708,
+      "original_bytes": 8790,
+      "module": "CoreStateGate_000B8414",
+      "source": "undone/080B8414.c",
+      "source_sha256": "4f2ec32d4cc6920e68d9ebe0b3d2224717d3b7a6dec988b0e2698c8ed1be9c11",
+      "status": "unmatched_candidate"
+    },
+    {
+      "address": "0x080BEAC8",
+      "rom_offset": 781000,
+      "original_bytes": 1120,
+      "module": "CoreRegion30_000BEAC8",
+      "source": "undone/080BEAC8.c",
+      "source_sha256": "51a81d02ab00f4ca4c750ff89bd1458b87a78b5d3fae71ce4a40a26f4755e8e2",
+      "status": "unmatched_candidate"
+    },
+    {
+      "address": "0x080BF7C4",
+      "rom_offset": 784324,
+      "original_bytes": 1516,
+      "module": "CoreRegion30_000BF7C4",
+      "source": "undone/080BF7C4.c",
+      "source_sha256": "f9ed802c0b56b51342cb2d04bd07a0cc34cea35ffd7a0caaf5246bbed7551a87",
+      "status": "unmatched_candidate"
+    },
+    {
+      "address": "0x080D241C",
+      "rom_offset": 861212,
+      "original_bytes": 1464,
+      "module": "SelectWeightedMissionReward",
+      "source": "undone/080D241C.c",
+      "source_sha256": "777db52592cd7897557310aeba92e2e88a9291e349a53082f6da092ee3612949",
+      "status": "unmatched_candidate"
+    },
+    {
+      "address": "0x080D9CF4",
+      "rom_offset": 892148,
+      "original_bytes": 618,
+      "module": "RemainingBand43_000D9CF4",
+      "source": "undone/080D9CF4.c",
+      "source_sha256": "f2467fb263318c4ed1d2ec1f7ed3207b1a2e076d99a602cc5f1c1410e6756988",
+      "status": "unmatched_candidate"
+    },
+    {
+      "address": "0x080DB00C",
+      "rom_offset": 897036,
+      "original_bytes": 1332,
+      "module": "RemainingBand43_000DB00C",
+      "source": "undone/080DB00C.c",
+      "source_sha256": "72628adaed360f0fb92c638690464c6d9665f76beb98182b57fb69f94fa3e171",
+      "status": "unmatched_candidate"
+    },
+    {
+      "address": "0x080DF31C",
+      "rom_offset": 914204,
+      "original_bytes": 804,
+      "module": "RemainingBand43_000DF31C",
+      "source": "undone/080DF31C.c",
+      "source_sha256": "bfe3e64a8bfc0a4cf57e77af17100ca53584437387299572b6980c9d2ce1de28",
+      "status": "unmatched_candidate"
+    },
+    {
+      "address": "0x080EBB58",
+      "rom_offset": 965464,
+      "original_bytes": 2944,
+      "module": "GraphicsObjectCallback48RetailAsm",
+      "source": "undone/080EBB58.c",
+      "source_sha256": "7d3b6dc8e071bb796d64c78495ff41470340b42e8f808fb470906df008e03e17",
+      "status": "unmatched_candidate"
+    },
+    {
+      "address": "0x080EC7DC",
+      "rom_offset": 968668,
+      "original_bytes": 1280,
+      "module": "RemainingBand43_000EC7DC",
+      "source": "undone/080EC7DC.c",
+      "source_sha256": "1aa0689fcc8b25f4109d4c0730c0794d461f9c489a318812f16fb9ce0697b795",
+      "status": "unmatched_candidate"
+    },
+    {
+      "address": "0x080F29B4",
+      "rom_offset": 993716,
+      "original_bytes": 808,
+      "module": "RemainingBand43_000F29B4",
+      "source": "undone/080F29B4.c",
+      "source_sha256": "5fac95292ead75b95a720ab8ab4ba1c15c160ef8826104c31837235acb6703ea",
+      "status": "unmatched_candidate"
+    },
+    {
+      "address": "0x080F7F70",
+      "rom_offset": 1015664,
+      "original_bytes": 924,
+      "module": "OriginalActionCallback_000F7F70",
+      "source": "undone/080F7F70.c",
+      "source_sha256": "b32ff9313740a2d572104b60ade618457272f49d8df478b347ddb5f31fc20318",
+      "status": "unmatched_candidate"
+    },
+    {
+      "address": "0x080FD6E8",
+      "rom_offset": 1038056,
+      "original_bytes": 968,
+      "module": "OriginalActionCallback_000FD6E8",
+      "source": "undone/080FD6E8.c",
+      "source_sha256": "b06d4237cd3fa4bfc27012b0c2feb8f852d43878cdaa53cdc1e5959f7df5800f",
+      "status": "unmatched_candidate"
+    },
+    {
+      "address": "0x080FEE60",
+      "rom_offset": 1044064,
+      "original_bytes": 800,
+      "module": "OriginalActionCallback_000FEE60",
+      "source": "undone/080FEE60.c",
+      "source_sha256": "bc95825cc2f1bf3fe98f9e068a3a1f911390223cd3f12fb6ce579f1918f3c16c",
+      "status": "unmatched_candidate"
+    },
+    {
+      "address": "0x081023E8",
+      "rom_offset": 1057768,
+      "original_bytes": 1886,
+      "module": "RemainingBand43_001023E8",
+      "source": "undone/081023E8.c",
+      "source_sha256": "7170c29ce236afeca15e9d40f5edf808ced516d542f2f77843d6438c5dc20167",
+      "status": "unmatched_candidate"
+    },
+    {
+      "address": "0x081037B0",
+      "rom_offset": 1062832,
+      "original_bytes": 1634,
+      "module": "RemainingBand43_001037B0",
+      "source": "undone/081037B0.c",
+      "source_sha256": "3ff48a9c73ccdc34b90cfd5e1bbc74e83c8a795aedcb8070d75339c736cb6c43",
+      "status": "unmatched_candidate"
+    },
+    {
+      "address": "0x08104AEC",
+      "rom_offset": 1067756,
+      "original_bytes": 1368,
+      "module": "OriginalActionCallback_00104AEC",
+      "source": "undone/08104AEC.c",
+      "source_sha256": "d5c8f5491230d37993e552ff545c5788cd95f8bfc9786e763b24b7604bb766a9",
+      "status": "unmatched_candidate"
+    },
+    {
+      "address": "0x08134B88",
+      "rom_offset": 1264520,
+      "original_bytes": 1616,
+      "module": "CoreFrontier_00134B88",
+      "source": "undone/08134B88.c",
+      "source_sha256": "f50276fcf9841bffd278f6acc1fb448a7a17f3e5d65752f5b1c7ce07f88653fa",
+      "status": "unmatched_candidate"
+    },
+    {
+      "address": "0x08141860",
+      "rom_offset": 1316960,
+      "original_bytes": 4,
+      "module": "BiosSwi0A_08141860",
+      "source": "undone/08141860.c",
+      "source_sha256": "16f007d110041a72a3c352d57180646916d06c420ded80c9bcfbf7aca1fa7267",
+      "status": "unmatched_candidate"
+    },
+    {
+      "address": "0x08144500",
+      "rom_offset": 1328384,
+      "original_bytes": 16,
+      "module": "MultiplyUnsignedHighWord",
+      "source": "undone/08144500.c",
+      "source_sha256": "a17e699a3f615e14da5223ca07a50cbd01b5549015b2ef3f073308791876da4a",
+      "status": "unmatched_candidate"
+    },
+    {
+      "address": "0x08144D94",
+      "rom_offset": 1330580,
+      "original_bytes": 68,
+      "module": "CoreLibrary42_00144D94",
+      "source": "undone/08144D94.c",
+      "source_sha256": "c407fc3cd808607e90917121ececbcbb06b509d3d1590816ef9b40f242ff4fd2",
+      "status": "unmatched_candidate"
+    },
+    {
+      "address": "0x08144E08",
+      "rom_offset": 1330696,
+      "original_bytes": 512,
+      "module": "CoreLibrary42_00144E08",
+      "source": "undone/08144E08.c",
+      "source_sha256": "568ef70e5ac39931eae715b606e7bdcbdd3eff3c0ad51067e1489e5ddf727eb9",
+      "status": "unmatched_candidate"
+    },
+    {
+      "address": "0x08145CAC",
+      "rom_offset": 1334444,
+      "original_bytes": 1098,
+      "module": "CoreLibrary42_00145CAC",
+      "source": "undone/08145CAC.c",
+      "source_sha256": "e924928bbe9fea4a10cfb9b202eb770746e03cd3849bbfd03479f55e01d2e2f4",
+      "status": "unmatched_candidate"
+    },
+    {
+      "address": "0x08146864",
+      "rom_offset": 1337444,
+      "original_bytes": 842,
+      "module": "CoreLibrary42_00146864",
+      "source": "undone/08146864.c",
+      "source_sha256": "be4cb65565f80cc16c8f238a1738b2f53c42d80b5cc36e8a8a6effc76b6416c4",
+      "status": "unmatched_candidate"
+    },
+    {
+      "address": "0x08148A98",
+      "rom_offset": 1346200,
+      "original_bytes": 200,
+      "module": "InterpolateBattlePathRecords",
+      "source": "undone/08148A98.c",
+      "source_sha256": "adf3db9ccaa7fb8724c72135b5f63c21c01d94e697d07e0af5de49b723cd6dc3",
+      "status": "unmatched_candidate"
+    },
+    {
+      "address": "0x08A38FC8",
+      "rom_offset": 10719176,
+      "original_bytes": 300,
+      "module": "Embedded42_00A38FC8",
+      "source": "undone/08A38FC8.c",
+      "source_sha256": "d7673bc59ea327f4da8f8a645984142a2346f3002b186f275e0ce5f13575330c",
+      "status": "unmatched_candidate"
+    }
+  ],
+  "without_retained_source": [
+    {
+      "address": "08003F10",
+      "rom_offset": 16144,
+      "original_bytes": 2992,
+      "module": "Entry_08003F10"
+    },
+    {
+      "address": "080000FC",
+      "rom_offset": 252,
+      "original_bytes": 344,
+      "module": "RetailIrqDispatcher"
+    },
+    {
+      "address": "08142248",
+      "rom_offset": 1319496,
+      "original_bytes": 4,
+      "module": "CompilerCallViaR1"
+    },
+    {
+      "address": "0814224C",
+      "rom_offset": 1319500,
+      "original_bytes": 4,
+      "module": "CompilerCallViaR2"
+    },
+    {
+      "address": "08144B2C",
+      "rom_offset": 1329964,
+      "original_bytes": 616,
+      "module": "CoreLibrary42_00144B2C"
+    }
+  ]
+}

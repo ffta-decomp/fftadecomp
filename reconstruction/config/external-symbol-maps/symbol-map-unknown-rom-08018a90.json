@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gNativeDialogContext": {
+      "address": 33591696,
+      "kind": "data"
+    },
+    "RetailCall_08017180": {
+      "address": 134312321,
+      "kind": "thumb"
+    }
+  }
+}

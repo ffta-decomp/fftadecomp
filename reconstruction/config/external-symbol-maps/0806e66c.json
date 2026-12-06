@@ -1,0 +1,73 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "RecordProperty": {
+      "address": 135047077,
+      "kind": "thumb"
+    },
+    "RecordDetail": {
+      "address": 135052309,
+      "kind": "thumb"
+    },
+    "gSpecialLabel": {
+      "address": 139814896,
+      "kind": "data"
+    },
+    "gMenuRoot": {
+      "address": 33616936,
+      "kind": "data"
+    },
+    "gDisplay": {
+      "address": 50333872,
+      "kind": "data"
+    },
+    "gRecords": {
+      "address": 139579776,
+      "kind": "data"
+    },
+    "gNames": {
+      "address": 139617920,
+      "kind": "data"
+    },
+    "DecodeIcon": {
+      "address": 135051649,
+      "kind": "thumb"
+    },
+    "ResolveRow": {
+      "address": 134314857,
+      "kind": "thumb"
+    },
+    "SignedRemainder": {
+      "address": 135539025,
+      "kind": "thumb"
+    },
+    "CopyTiles": {
+      "address": 135534701,
+      "kind": "thumb"
+    },
+    "DrawText": {
+      "address": 134304017,
+      "kind": "thumb"
+    },
+    "TextWidth": {
+      "address": 134308285,
+      "kind": "thumb"
+    },
+    "ClearTiles": {
+      "address": 134298249,
+      "kind": "thumb"
+    },
+    "DrawNumber": {
+      "address": 134387613,
+      "kind": "thumb"
+    },
+    "RecordPalette": {
+      "address": 135051677,
+      "kind": "thumb"
+    },
+    "SetRowPalette": {
+      "address": 134674093,
+      "kind": "thumb"
+    }
+  }
+}

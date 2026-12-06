@@ -1,0 +1,41 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gProgressionResetSave": {
+      "address": 33554432,
+      "kind": "data"
+    },
+    "ClearFlaggedRosterStatuses": {
+      "address": 134404405,
+      "kind": "thumb"
+    },
+    "UpdateRosterProgressFlags": {
+      "address": 134404133,
+      "kind": "thumb"
+    },
+    "WriteSaveByte": {
+      "address": 135042497,
+      "kind": "thumb"
+    },
+    "SetGameFlag": {
+      "address": 135042421,
+      "kind": "thumb"
+    },
+    "ResetUnitBattleFields": {
+      "address": 134850897,
+      "kind": "thumb"
+    },
+    "ResetSerialTimerIrq": {
+      "address": 134237249,
+      "kind": "thumb"
+    },
+    "QueuePersistentContentRequest": {
+      "address": 134257405,
+      "kind": "thumb"
+    },
+    "CopySaveHalfword2194To2192AndSetFlag21F": {
+      "address": 134258641,
+      "kind": "thumb"
+    }
+  }
+}

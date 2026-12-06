@@ -1,0 +1,21 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gClearBytesRoutine": {
+      "address": 137811128,
+      "kind": "data"
+    },
+    "CallMemoryRoutine": {
+      "address": 135537229,
+      "kind": "thumb"
+    },
+    "ReadBattleGridBounds": {
+      "address": 134335821,
+      "kind": "thumb"
+    },
+    "ReadBattleScreenBounds": {
+      "address": 134335201,
+      "kind": "thumb"
+    }
+  }
+}

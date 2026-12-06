@@ -1,0 +1,41 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "CreateDefinitionEffectTask": {
+      "address": 135136249,
+      "kind": "thumb"
+    },
+    "FinishDefinitionSequence": {
+      "address": 135084213,
+      "kind": "thumb"
+    },
+    "PollDefinitionEffectTask": {
+      "address": 135136733,
+      "kind": "thumb"
+    },
+    "CountDefinitionTargets": {
+      "address": 135104601,
+      "kind": "thumb"
+    },
+    "PollDefinitionTaskArray": {
+      "address": 135136625,
+      "kind": "thumb"
+    },
+    "GetDefinitionTargetRecord": {
+      "address": 135124133,
+      "kind": "thumb"
+    },
+    "CreateDefinitionTask": {
+      "address": 134241133,
+      "kind": "thumb"
+    },
+    "gOpeningSequence": {
+      "address": 137988320,
+      "kind": "data"
+    },
+    "gChildEntry": {
+      "address": 135176697,
+      "kind": "data"
+    }
+  }
+}

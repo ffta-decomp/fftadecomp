@@ -1,0 +1,57 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "SaveStorageDevice": {
+      "address": 33616752,
+      "kind": "data"
+    },
+    "SaveFlashState": {
+      "address": 50333928,
+      "kind": "data"
+    },
+    "SaveSignature": {
+      "address": 135569400,
+      "kind": "data"
+    },
+    "SaveSequence": {
+      "address": 50333792,
+      "kind": "data"
+    },
+    "ProgramFlashTarget": {
+      "address": 33616748,
+      "kind": "data"
+    },
+    "EraseFlashTarget": {
+      "address": 33616764,
+      "kind": "data"
+    },
+    "InitializeSaveFlash": {
+      "address": 135534981,
+      "kind": "thumb"
+    },
+    "CalculateSaveImageChecksum": {
+      "address": 135507441,
+      "kind": "thumb"
+    },
+    "CollectSaveSectorCandidates": {
+      "address": 135507865,
+      "kind": "thumb"
+    },
+    "VerifyFlashSector": {
+      "address": 135535585,
+      "kind": "thumb"
+    },
+    "RefreshSaveSectorMap": {
+      "address": 135507505,
+      "kind": "thumb"
+    },
+    "_call_via_r1": {
+      "address": 135537225,
+      "kind": "thumb"
+    },
+    "_call_via_r2": {
+      "address": 135537229,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gSavedRangeRows": {
+      "address": 50347624,
+      "kind": "data"
+    },
+    "BeginRangeTransition": {
+      "address": 135556693,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "GetRecordNestedPointer": {
+      "address": 135124093,
+      "kind": "thumb"
+    },
+    "ProjectNestedRecord": {
+      "address": 135118241,
+      "kind": "thumb"
+    },
+    "QueryRecordBoundary": {
+      "address": 135105749,
+      "kind": "thumb"
+    },
+    "QueryCurrentBoundary": {
+      "address": 135103905,
+      "kind": "thumb"
+    },
+    "QueryNestedBoundary": {
+      "address": 135119313,
+      "kind": "thumb"
+    },
+    "ProjectRecordPosition": {
+      "address": 135105497,
+      "kind": "thumb"
+    },
+    "QueryPositionBoundary": {
+      "address": 135105321,
+      "kind": "thumb"
+    },
+    "CreateTaskNode_08005954": {
+      "address": 134240597,
+      "kind": "thumb"
+    },
+    "gDefinitionEffectTaskGroup": {
+      "address": 33616944,
+      "kind": "data"
+    },
+    "AdvanceDefinitionEffectChild": {
+      "address": 135134981,
+      "kind": "thumb"
+    }
+  }
+}

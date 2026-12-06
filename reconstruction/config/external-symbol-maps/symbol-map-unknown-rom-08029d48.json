@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gSurface": {
+      "address": 50333872,
+      "kind": "data"
+    },
+    "RenderNumber": {
+      "address": 134387337,
+      "kind": "thumb"
+    }
+  }
+}

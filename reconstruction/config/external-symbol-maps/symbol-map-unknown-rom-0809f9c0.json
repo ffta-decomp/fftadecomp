@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "AdvanceUnitContinuation": {
+      "address": 134868281,
+      "kind": "thumb"
+    }
+  }
+}

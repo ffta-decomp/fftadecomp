@@ -1,0 +1,22 @@
+#include "ffta/unsigned_types.h"
+struct MissionNoticeEvent {
+    u32 unused_00;
+    u8 *owner;
+    u32 unused_08[3];
+    u16 mode;
+    u8 unused_16[6];
+};
+typedef u32 (*MissionNoticeCallback)(u32,void *,void *);
+extern u32 AdvanceSelectedMissionNotice(u32,void *,void *);
+extern void *CreateMissionNoticeTask(MissionNoticeCallback,u32,const struct MissionNoticeEvent *,u32);
+
+void BeginSelectedMissionNotice(u8 *owner,u32 incoming_mode) __asm__("Scene51_001286DC");
+void BeginSelectedMissionNotice(u8 *owner,u32 incoming_mode)
+{
+    struct MissionNoticeEvent event;
+    u32 mode = (u8)incoming_mode;
+    owner[6] = 0;
+    event.owner = owner;
+    event.mode = (u16)mode;
+    CreateMissionNoticeTask(AdvanceSelectedMissionNotice,1040,&event,0);
+}

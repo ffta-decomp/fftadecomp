@@ -1,0 +1,101 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "RetailCall_08000a98": {
+      "address": 134220441,
+      "kind": "thumb"
+    },
+    "RetailCall_08000adc": {
+      "address": 134220509,
+      "kind": "thumb"
+    },
+    "RetailCall_08000b68": {
+      "address": 134220649,
+      "kind": "thumb"
+    },
+    "RetailCall_08005b28": {
+      "address": 134241065,
+      "kind": "thumb"
+    },
+    "RetailCall_08005b40": {
+      "address": 134241089,
+      "kind": "thumb"
+    },
+    "RetailCall_0800a654": {
+      "address": 134260309,
+      "kind": "thumb"
+    },
+    "RetailCall_0800a668": {
+      "address": 134260329,
+      "kind": "thumb"
+    },
+    "RetailCall_0801ad1c": {
+      "address": 134327581,
+      "kind": "thumb"
+    },
+    "RetailCall_0801e648": {
+      "address": 134342217,
+      "kind": "thumb"
+    },
+    "RetailCall_0801e658": {
+      "address": 134342233,
+      "kind": "thumb"
+    },
+    "RetailCall_0801e6a8": {
+      "address": 134342313,
+      "kind": "thumb"
+    },
+    "RetailCall_0801e6e4": {
+      "address": 134342373,
+      "kind": "thumb"
+    },
+    "RetailCall_080d3af8": {
+      "address": 135084793,
+      "kind": "thumb"
+    },
+    "RetailCall_08141868": {
+      "address": 135534697,
+      "kind": "thumb"
+    },
+    "RetailCall_0814186c": {
+      "address": 135534701,
+      "kind": "thumb"
+    },
+    "RetailCall_0814224c": {
+      "address": 135537229,
+      "kind": "thumb"
+    },
+    "data_0836D4B8": {
+      "address": 137811128,
+      "kind": "data"
+    },
+    "data_083954D8": {
+      "address": 137975000,
+      "kind": "data"
+    },
+    "data_08395500": {
+      "address": 137975040,
+      "kind": "data"
+    },
+    "data_08395528": {
+      "address": 137975080,
+      "kind": "data"
+    },
+    "data_0839552A": {
+      "address": 137975082,
+      "kind": "data"
+    },
+    "data_0839552C": {
+      "address": 137975084,
+      "kind": "data"
+    },
+    "_call_via_r2": {
+      "address": 135537229,
+      "kind": "thumb"
+    },
+    "_call_via_r3": {
+      "address": 135537233,
+      "kind": "thumb"
+    }
+  }
+}

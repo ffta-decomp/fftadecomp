@@ -1,0 +1,16 @@
+.syntax unified
+.thumb
+.global func_08FE2250
+.thumb_set func_08FE2250, 0x8fe2251
+.global func_08FE2380
+.thumb_set func_08FE2380, 0x8fe2381
+.global g_debugMonitorRegisters09FE2100
+.set g_debugMonitorRegisters09FE2100,0x9fe2100
+.global g_debugMonitorFlags09FE20F0
+.set g_debugMonitorFlags09FE20F0,0x9fe20f0
+.global g_debugMonitorSavedIme09FE20F4
+.set g_debugMonitorSavedIme09FE20F4,0x9fe20f4
+.global g_debugMonitorCommandArgument09FE20B2
+.set g_debugMonitorCommandArgument09FE20B2,0x9fe20b2
+.global g_debugMonitorStatus09FE2140
+.set g_debugMonitorStatus09FE2140,0x9fe2140

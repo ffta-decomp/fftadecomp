@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "SelectBucketItem": {
+      "address": 135081849,
+      "kind": "thumb"
+    },
+    "BuildInteraction": {
+      "address": 135013913,
+      "kind": "thumb"
+    }
+  }
+}

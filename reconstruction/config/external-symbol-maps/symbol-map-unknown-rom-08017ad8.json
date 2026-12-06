@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ApplySelectionByte_08017618": {
+      "address": 134313497,
+      "kind": "thumb"
+    },
+    "ApplySelectionHalfword_08017734": {
+      "address": 134313781,
+      "kind": "thumb"
+    }
+  }
+}

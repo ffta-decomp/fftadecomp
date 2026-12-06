@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gSceneDefinitions": {
+      "address": 139868784,
+      "kind": "data"
+    },
+    "gSceneProgress": {
+      "address": 33554432,
+      "kind": "data"
+    }
+  }
+}

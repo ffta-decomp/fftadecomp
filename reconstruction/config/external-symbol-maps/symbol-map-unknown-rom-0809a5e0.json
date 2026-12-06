@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "QueueRecordWork": {
+      "address": 135563361,
+      "kind": "thumb"
+    },
+    "AdvanceRecordWork": {
+      "address": 135563541,
+      "kind": "thumb"
+    },
+    "ApplyBattlePositionCallback": {
+      "address": 134838293,
+      "kind": "thumb"
+    }
+  }
+}

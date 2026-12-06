@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ReadPositionHeight": {
+      "address": 134335513,
+      "kind": "thumb"
+    }
+  }
+}

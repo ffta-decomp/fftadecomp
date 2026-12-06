@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gContextGate": {
+      "address": 33588440,
+      "kind": "data"
+    },
+    "gTrackedContextState": {
+      "address": 33588436,
+      "kind": "data"
+    },
+    "DispatchIndexedDefinition": {
+      "address": 135549377,
+      "kind": "thumb"
+    }
+  }
+}

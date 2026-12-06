@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "BuildControlResourceTiles_08018524": {
+      "address": 134317349,
+      "kind": "thumb"
+    }
+  }
+}

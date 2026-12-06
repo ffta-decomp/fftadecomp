@@ -1,0 +1,121 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "shadow": {
+      "address": 50334016,
+      "kind": "data"
+    },
+    "ctx": {
+      "address": 33616816,
+      "kind": "data"
+    },
+    "Allocate": {
+      "address": 135494381,
+      "kind": "thumb"
+    },
+    "ZeroDispatch": {
+      "address": 135537229,
+      "kind": "thumb"
+    },
+    "Mode": {
+      "address": 135494421,
+      "kind": "thumb"
+    },
+    "Setup1": {
+      "address": 135486273,
+      "kind": "thumb"
+    },
+    "Setup2": {
+      "address": 135487113,
+      "kind": "thumb"
+    },
+    "Palette": {
+      "address": 135560493,
+      "kind": "thumb"
+    },
+    "Refresh": {
+      "address": 135490029,
+      "kind": "thumb"
+    },
+    "Ready": {
+      "address": 135488825,
+      "kind": "thumb"
+    },
+    "Prepare": {
+      "address": 135550973,
+      "kind": "thumb"
+    },
+    "Setup3": {
+      "address": 135485829,
+      "kind": "thumb"
+    },
+    "Setup4": {
+      "address": 135486829,
+      "kind": "thumb"
+    },
+    "Connected": {
+      "address": 135534605,
+      "kind": "thumb"
+    },
+    "Sound": {
+      "address": 135534301,
+      "kind": "thumb"
+    },
+    "Wait1": {
+      "address": 135491053,
+      "kind": "thumb"
+    },
+    "Wait2": {
+      "address": 135491649,
+      "kind": "thumb"
+    },
+    "Flag": {
+      "address": 135511269,
+      "kind": "thumb"
+    },
+    "UpdateState": {
+      "address": 135490065,
+      "kind": "thumb"
+    },
+    "Cleanup": {
+      "address": 135494089,
+      "kind": "thumb"
+    },
+    "CleanupPalette": {
+      "address": 135562561,
+      "kind": "thumb"
+    },
+    "Fade": {
+      "address": 135559805,
+      "kind": "thumb"
+    },
+    "RefreshFade": {
+      "address": 135562753,
+      "kind": "thumb"
+    },
+    "EndSound": {
+      "address": 135534409,
+      "kind": "thumb"
+    },
+    "Animate": {
+      "address": 135494129,
+      "kind": "thumb"
+    },
+    "Finish1": {
+      "address": 135494401,
+      "kind": "thumb"
+    },
+    "Finish2": {
+      "address": 135494353,
+      "kind": "thumb"
+    },
+    "Remove": {
+      "address": 134245277,
+      "kind": "thumb"
+    },
+    "Common": {
+      "address": 135492061,
+      "kind": "thumb"
+    }
+  }
+}

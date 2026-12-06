@@ -1,0 +1,37 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "CreateBufferContext": {
+      "address": 134355741,
+      "kind": "thumb"
+    },
+    "AllocatePolicyBuffer": {
+      "address": 134805405,
+      "kind": "thumb"
+    },
+    "GetUnitProperty": {
+      "address": 135041777,
+      "kind": "thumb"
+    },
+    "ReadUnitField": {
+      "address": 135036581,
+      "kind": "thumb"
+    },
+    "InitializePolicyBuffer": {
+      "address": 137969712,
+      "kind": "data"
+    },
+    "LoadPolicyData": {
+      "address": 137969720,
+      "kind": "data"
+    },
+    "gSelectedPolicy": {
+      "address": 137958774,
+      "kind": "data"
+    },
+    "gDefaultPolicy": {
+      "address": 137958788,
+      "kind": "data"
+    }
+  }
+}

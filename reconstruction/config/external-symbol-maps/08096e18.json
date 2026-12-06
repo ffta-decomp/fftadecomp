@@ -1,0 +1,21 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ContentUnitDefinitionBanks": {
+      "address": 139775316,
+      "kind": "data"
+    },
+    "ContentUnitPool": {
+      "address": 33566660,
+      "kind": "data"
+    },
+    "LoadContentUnitRecords": {
+      "address": 135046981,
+      "kind": "thumb"
+    },
+    "AppendContentUnit": {
+      "address": 134816833,
+      "kind": "thumb"
+    }
+  }
+}

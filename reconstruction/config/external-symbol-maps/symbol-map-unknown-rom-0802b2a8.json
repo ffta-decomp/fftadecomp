@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ClearNativeShopRectangle": {
+      "address": 134394601,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gMenuSelectionContext": {
+      "address": 33616968,
+      "kind": "data"
+    },
+    "ResetPanel": {
+      "address": 134390465,
+      "kind": "thumb"
+    },
+    "SetupChoice": {
+      "address": 134614509,
+      "kind": "thumb"
+    },
+    "ShowChoice": {
+      "address": 134607949,
+      "kind": "thumb"
+    },
+    "SetChoiceRows": {
+      "address": 134608193,
+      "kind": "thumb"
+    },
+    "StepChoice": {
+      "address": 134608089,
+      "kind": "thumb"
+    },
+    "QueryChoice": {
+      "address": 134614541,
+      "kind": "thumb"
+    },
+    "ApplyChoice": {
+      "address": 134616017,
+      "kind": "thumb"
+    },
+    "FinishChoice": {
+      "address": 134608045,
+      "kind": "thumb"
+    }
+  }
+}

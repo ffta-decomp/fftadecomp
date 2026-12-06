@@ -1,0 +1,21 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gInitialProgressionSave": {
+      "address": 33554432,
+      "kind": "data"
+    },
+    "gPrimaryDefaultNames": {
+      "address": 139794128,
+      "kind": "data"
+    },
+    "gSecondaryDefaultNames": {
+      "address": 139878164,
+      "kind": "data"
+    },
+    "CopyEncodedTextToBuffer": {
+      "address": 134319141,
+      "kind": "thumb"
+    }
+  }
+}

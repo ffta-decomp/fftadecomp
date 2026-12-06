@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "UnitPredicate_0012C960": {
+      "address": 135448929,
+      "kind": "thumb"
+    },
+    "EffectDirect_0012D2F0": {
+      "address": 135451377,
+      "kind": "thumb"
+    }
+  }
+}

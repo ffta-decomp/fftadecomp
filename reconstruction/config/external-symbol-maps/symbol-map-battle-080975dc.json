@@ -1,0 +1,41 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ReadResourceVariant": {
+      "address": 134352981,
+      "kind": "thumb"
+    },
+    "UnitStateEDBit5": {
+      "address": 135060693,
+      "kind": "thumb"
+    },
+    "InstallActorVisual": {
+      "address": 134354457,
+      "kind": "thumb"
+    },
+    "SetActorVisualFlags": {
+      "address": 134849905,
+      "kind": "thumb"
+    },
+    "SelectContainerVisual": {
+      "address": 134356377,
+      "kind": "thumb"
+    },
+    "AllocateAuxiliaryVisual": {
+      "address": 134355869,
+      "kind": "thumb"
+    },
+    "SetVisualResource": {
+      "address": 134356101,
+      "kind": "thumb"
+    },
+    "SetVisualMode": {
+      "address": 134356025,
+      "kind": "thumb"
+    },
+    "SetVisualEnabled": {
+      "address": 134355977,
+      "kind": "thumb"
+    }
+  }
+}

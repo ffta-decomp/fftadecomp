@@ -1,0 +1,21 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "PanelTransition": {
+      "address": 134675997,
+      "kind": "thumb"
+    },
+    "LoadSelection": {
+      "address": 134675133,
+      "kind": "thumb"
+    },
+    "DrawSelection": {
+      "address": 134675281,
+      "kind": "thumb"
+    },
+    "UpdateSelection": {
+      "address": 134674837,
+      "kind": "thumb"
+    }
+  }
+}

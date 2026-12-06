@@ -1,0 +1,45 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "GameSettings": {
+      "address": 33554432,
+      "kind": "data"
+    },
+    "CurrentCopyRoutine": {
+      "address": 137811132,
+      "kind": "data"
+    },
+    "CallCopy": {
+      "address": 135537233,
+      "kind": "thumb"
+    },
+    "LoadResource": {
+      "address": 134239293,
+      "kind": "thumb"
+    },
+    "InitializeCopy": {
+      "address": 134220509,
+      "kind": "thumb"
+    },
+    "InitializeAnimation": {
+      "address": 134394793,
+      "kind": "thumb"
+    },
+    "AdvanceAnimation": {
+      "address": 134394837,
+      "kind": "thumb"
+    },
+    "ComputePoint": {
+      "address": 134334745,
+      "kind": "thumb"
+    },
+    "ProjectPoint": {
+      "address": 134334817,
+      "kind": "thumb"
+    },
+    "DrawFrame": {
+      "address": 134226001,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "InputState": {
+      "address": 50331648,
+      "kind": "data"
+    },
+    "ContextCell": {
+      "address": 33616952,
+      "kind": "data"
+    },
+    "ChoiceTables": {
+      "address": 139573892,
+      "kind": "data"
+    },
+    "Call_08017B68": {
+      "address": 134314857,
+      "kind": "thumb"
+    },
+    "Call_08028824": {
+      "address": 134383653,
+      "kind": "thumb"
+    },
+    "Call_080287F0": {
+      "address": 134383601,
+      "kind": "thumb"
+    },
+    "Call_080287C4": {
+      "address": 134383557,
+      "kind": "thumb"
+    },
+    "Call_08016D64": {
+      "address": 134311269,
+      "kind": "thumb"
+    },
+    "Call_08017D18": {
+      "address": 134315289,
+      "kind": "thumb"
+    },
+    "Call_08028708": {
+      "address": 134383369,
+      "kind": "thumb"
+    },
+    "Call_08028584": {
+      "address": 134382981,
+      "kind": "thumb"
+    },
+    "Call_08141540": {
+      "address": 135533889,
+      "kind": "thumb"
+    },
+    "Call_08141570": {
+      "address": 135533937,
+      "kind": "thumb"
+    }
+  }
+}

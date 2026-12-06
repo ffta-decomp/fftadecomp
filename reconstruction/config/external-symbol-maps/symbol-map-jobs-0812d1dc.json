@@ -1,0 +1,37 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "InitializeBattleRuleValue": {
+      "address": 135448957,
+      "kind": "thumb"
+    },
+    "CheckBattleRuleStatus": {
+      "address": 135477849,
+      "kind": "thumb"
+    },
+    "CheckEquippedItemRule": {
+      "address": 135450749,
+      "kind": "thumb"
+    },
+    "IsRuleSelectedForAbilitySlotBValue11": {
+      "address": 135450813,
+      "kind": "thumb"
+    },
+    "IsUnitEligibleForRuleValue": {
+      "address": 135447917,
+      "kind": "thumb"
+    },
+    "ReadAbilitySlotBBattleAdjustment": {
+      "address": 135451065,
+      "kind": "thumb"
+    },
+    "ClassifyRelativePosition": {
+      "address": 135448321,
+      "kind": "thumb"
+    },
+    "gRelativePositionAdjustments": {
+      "address": 138052680,
+      "kind": "data"
+    }
+  }
+}

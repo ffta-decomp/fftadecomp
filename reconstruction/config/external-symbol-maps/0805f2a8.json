@@ -1,0 +1,29 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gResultContext": {
+      "address": 33616968,
+      "kind": "data"
+    },
+    "HasMissionResult": {
+      "address": 134599029,
+      "kind": "thumb"
+    },
+    "ResetDialogStatus": {
+      "address": 134296421,
+      "kind": "thumb"
+    },
+    "StartResultMessage": {
+      "address": 134615289,
+      "kind": "thumb"
+    },
+    "PollDialogCompletion": {
+      "address": 134289505,
+      "kind": "thumb"
+    },
+    "CloseDisplay": {
+      "address": 134390465,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "InitializePolicyPanel": {
+      "address": 134308369,
+      "kind": "thumb"
+    },
+    "SetPolicyCallback": {
+      "address": 134314693,
+      "kind": "thumb"
+    },
+    "QueryPolicyRows": {
+      "address": 134314833,
+      "kind": "thumb"
+    },
+    "PopulatePolicyRow": {
+      "address": 134546877,
+      "kind": "thumb"
+    },
+    "RefreshPolicyList": {
+      "address": 134314713,
+      "kind": "thumb"
+    },
+    "MarkPolicyRow": {
+      "address": 134314741,
+      "kind": "thumb"
+    },
+    "AdjustPolicyRow": {
+      "address": 134548381,
+      "kind": "thumb"
+    },
+    "SetPolicyContinuation": {
+      "address": 134307161,
+      "kind": "thumb"
+    },
+    "SetPolicyCursor": {
+      "address": 134315953,
+      "kind": "thumb"
+    },
+    "TickPolicyPanel": {
+      "address": 134308405,
+      "kind": "thumb"
+    },
+    "ShowPolicyCursor": {
+      "address": 134315289,
+      "kind": "thumb"
+    },
+    "InitializePolicyAlternate": {
+      "address": 134544305,
+      "kind": "thumb"
+    },
+    "InitializePolicyModeEight": {
+      "address": 134546405,
+      "kind": "thumb"
+    }
+  }
+}

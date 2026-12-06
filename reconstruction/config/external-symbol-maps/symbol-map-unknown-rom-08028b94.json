@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "Call_0802A2C0": {
+      "address": 134390465,
+      "kind": "thumb"
+    }
+  }
+}

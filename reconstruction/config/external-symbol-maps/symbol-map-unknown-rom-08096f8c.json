@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "CommitActorPosition": {
+      "address": 134848105,
+      "kind": "thumb"
+    }
+  }
+}

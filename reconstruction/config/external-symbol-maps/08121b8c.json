@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gSceneOwner": {
+      "address": 33642956,
+      "kind": "data"
+    },
+    "CreateTaskNode_08005954": {
+      "address": 134240597,
+      "kind": "thumb"
+    }
+  }
+}

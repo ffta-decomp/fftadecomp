@@ -1,0 +1,29 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ComputeBattleRecordPoolBytes": {
+      "address": 134357121,
+      "kind": "thumb"
+    },
+    "BattleObjectIndexOffset": {
+      "address": 135565629,
+      "kind": "thumb"
+    },
+    "AllocateBattleBacking": {
+      "address": 134359105,
+      "kind": "thumb"
+    },
+    "InitializePublishedBattleHeap": {
+      "address": 134246601,
+      "kind": "thumb"
+    },
+    "CreatePublishedBattleContext": {
+      "address": 134836225,
+      "kind": "thumb"
+    },
+    "_call_via_r2": {
+      "address": 135537229,
+      "kind": "thumb"
+    }
+  }
+}

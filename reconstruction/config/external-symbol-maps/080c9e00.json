@@ -1,0 +1,21 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gPrimaryUnits": {
+      "address": 33554560,
+      "kind": "data"
+    },
+    "NextRandom": {
+      "address": 134227973,
+      "kind": "thumb"
+    },
+    "SignedModulo": {
+      "address": 135539025,
+      "kind": "thumb"
+    },
+    "gCandidateWords_085680DC": {
+      "address": 139886812,
+      "kind": "data"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ActionPairAssetA": {
+      "address": 137958724,
+      "kind": "data"
+    },
+    "ActionPairAssetB": {
+      "address": 137958704,
+      "kind": "data"
+    },
+    "DrawActionPair_08001F34": {
+      "address": 134225717,
+      "kind": "thumb"
+    }
+  }
+}

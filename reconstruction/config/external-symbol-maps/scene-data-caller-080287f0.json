@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "GetGameFlag": {
+      "address": 135042369,
+      "kind": "thumb"
+    },
+    "gStatePointer_0200F438": {
+      "address": 33616952,
+      "kind": "data"
+    }
+  }
+}

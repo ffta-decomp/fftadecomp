@@ -1,0 +1,29 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gUnitTaskContext": {
+      "address": 33616960,
+      "kind": "data"
+    },
+    "gMemoryCopy": {
+      "address": 137811132,
+      "kind": "data"
+    },
+    "__divsi3": {
+      "address": 135538361,
+      "kind": "thumb"
+    },
+    "__modsi3": {
+      "address": 135539025,
+      "kind": "thumb"
+    },
+    "_call_via_r3": {
+      "address": 135537233,
+      "kind": "thumb"
+    },
+    "_call_via_r2": {
+      "address": 135537229,
+      "kind": "thumb"
+    }
+  }
+}

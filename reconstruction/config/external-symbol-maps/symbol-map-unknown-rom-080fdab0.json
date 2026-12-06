@@ -1,0 +1,41 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "CreateInitialSequence": {
+      "address": 135136249,
+      "kind": "thumb"
+    },
+    "AdvanceCurrentSequenceState": {
+      "address": 135084213,
+      "kind": "thumb"
+    },
+    "PollInitialSequence": {
+      "address": 135136733,
+      "kind": "thumb"
+    },
+    "CreateRecordEffectContinuation": {
+      "address": 135257689,
+      "kind": "thumb"
+    },
+    "CreateOppositePhaseTask": {
+      "address": 134241133,
+      "kind": "thumb"
+    },
+    "PollContinuation": {
+      "address": 135257789,
+      "kind": "thumb"
+    },
+    "PollFollowup": {
+      "address": 135136541,
+      "kind": "thumb"
+    },
+    "FollowupCallback": {
+      "address": 135159633,
+      "kind": "thumb"
+    },
+    "InitialSequenceData": {
+      "address": 138008472,
+      "kind": "data"
+    }
+  }
+}

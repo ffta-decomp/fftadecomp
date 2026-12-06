@@ -1,0 +1,77 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gDefinitionChoiceContext": {
+      "address": 33616968,
+      "kind": "data"
+    },
+    "gDefinitionChoiceSave": {
+      "address": 33554432,
+      "kind": "data"
+    },
+    "gDefinitionDisplay": {
+      "address": 50333872,
+      "kind": "data"
+    },
+    "gDefinitionSecondaryDisplay": {
+      "address": 50334096,
+      "kind": "data"
+    },
+    "ResetDefinitionWindow": {
+      "address": 134390465,
+      "kind": "thumb"
+    },
+    "ConfigureDefinitionWindow": {
+      "address": 134389321,
+      "kind": "thumb"
+    },
+    "ResolveCurrentSceneSelector": {
+      "address": 134439761,
+      "kind": "thumb"
+    },
+    "CollectEligibleContentRules": {
+      "address": 135076737,
+      "kind": "thumb"
+    },
+    "ResetDefinitionChooser": {
+      "address": 134614509,
+      "kind": "thumb"
+    },
+    "InitializeDefinitionChooser": {
+      "address": 134607949,
+      "kind": "thumb"
+    },
+    "CopyDefinitionChoices": {
+      "address": 134608193,
+      "kind": "thumb"
+    },
+    "PollDefinitionChooser": {
+      "address": 134608045,
+      "kind": "thumb"
+    },
+    "ReadDefinitionChoiceResult": {
+      "address": 134614485,
+      "kind": "thumb"
+    },
+    "ReadDefinitionSelectedIndex": {
+      "address": 134614469,
+      "kind": "thumb"
+    },
+    "CancelDefinitionChoice": {
+      "address": 134599917,
+      "kind": "thumb"
+    },
+    "OpenDefinitionDialog": {
+      "address": 134289229,
+      "kind": "thumb"
+    },
+    "PollDefinitionDialog": {
+      "address": 134289505,
+      "kind": "thumb"
+    },
+    "UnlockDefinitionProgressFlag": {
+      "address": 134615821,
+      "kind": "thumb"
+    }
+  }
+}

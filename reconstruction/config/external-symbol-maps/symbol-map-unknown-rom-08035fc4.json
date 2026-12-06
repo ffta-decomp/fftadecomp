@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gProgressContext": {
+      "address": 50341904,
+      "kind": "data"
+    },
+    "gSavedProgress": {
+      "address": 33554432,
+      "kind": "data"
+    }
+  }
+}

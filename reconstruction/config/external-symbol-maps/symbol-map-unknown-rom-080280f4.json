@@ -1,0 +1,81 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ActionRootCell": {
+      "address": 33616952,
+      "kind": "data"
+    },
+    "ActionScratch": {
+      "address": 33569968,
+      "kind": "data"
+    },
+    "ActionSecondConverted": {
+      "address": 33572144,
+      "kind": "data"
+    },
+    "ActionPalette": {
+      "address": 50346944,
+      "kind": "data"
+    },
+    "ActionWordBank": {
+      "address": 139814896,
+      "kind": "data"
+    },
+    "ActionCoordinateBank": {
+      "address": 137958484,
+      "kind": "data"
+    },
+    "ActionCopyCell": {
+      "address": 137811132,
+      "kind": "data"
+    },
+    "ActionClearCell": {
+      "address": 137811128,
+      "kind": "data"
+    },
+    "GetActionPalette_080CBABC": {
+      "address": 135051965,
+      "kind": "thumb"
+    },
+    "QueueActionDma_08000ADC": {
+      "address": 134220509,
+      "kind": "thumb"
+    },
+    "WriteActionPrefix_08018CB8": {
+      "address": 134319289,
+      "kind": "thumb"
+    },
+    "CopyActionText_08018C24": {
+      "address": 134319141,
+      "kind": "thumb"
+    },
+    "RenderActionText_08015110": {
+      "address": 134304017,
+      "kind": "thumb"
+    },
+    "ReorderActionText_0802807C": {
+      "address": 134381693,
+      "kind": "thumb"
+    },
+    "GetActionSelection_08027D10": {
+      "address": 134380817,
+      "kind": "thumb"
+    },
+    "InitializeActionWidget_08017C28": {
+      "address": 134315049,
+      "kind": "thumb"
+    },
+    "DrawActionWidget_08017E80": {
+      "address": 134315649,
+      "kind": "thumb"
+    },
+    "_call_via_r2": {
+      "address": 135537229,
+      "kind": "thumb"
+    },
+    "_call_via_r3": {
+      "address": 135537233,
+      "kind": "thumb"
+    }
+  }
+}

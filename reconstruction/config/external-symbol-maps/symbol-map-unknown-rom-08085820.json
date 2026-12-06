@@ -1,0 +1,37 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "JobMenuOwner": {
+      "address": 50341912,
+      "kind": "data"
+    },
+    "JobMenuResources": {
+      "address": 50335280,
+      "kind": "data"
+    },
+    "JobRowFrames": {
+      "address": 143977184,
+      "kind": "data"
+    },
+    "JobRowGraphics": {
+      "address": 143977324,
+      "kind": "data"
+    },
+    "PrepareJobRow": {
+      "address": 134530977,
+      "kind": "thumb"
+    },
+    "SignedRemainder": {
+      "address": 135539025,
+      "kind": "thumb"
+    },
+    "SortJobRowKeys": {
+      "address": 134783321,
+      "kind": "thumb"
+    },
+    "ConfigureJobRow": {
+      "address": 134530341,
+      "kind": "thumb"
+    }
+  }
+}

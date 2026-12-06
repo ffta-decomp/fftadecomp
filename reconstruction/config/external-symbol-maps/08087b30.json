@@ -1,0 +1,33 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "UnitPool": {
+      "address": 33554432,
+      "kind": "data"
+    },
+    "JobMenuOwner": {
+      "address": 50341912,
+      "kind": "data"
+    },
+    "PortraitVariantRows": {
+      "address": 137969420,
+      "kind": "data"
+    },
+    "PortraitResource": {
+      "address": 138107484,
+      "kind": "data"
+    },
+    "ReadUnitRecordPropertyAndSlot": {
+      "address": 134357561,
+      "kind": "thumb"
+    },
+    "DecodePortraitResource": {
+      "address": 134239001,
+      "kind": "thumb"
+    },
+    "CopyPortraitCpuSet": {
+      "address": 135534701,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ActorPosition": {
+      "address": 135124809,
+      "kind": "thumb"
+    },
+    "ActorFlag": {
+      "address": 135124797,
+      "kind": "thumb"
+    },
+    "Coordinates": {
+      "address": 135094425,
+      "kind": "thumb"
+    },
+    "Request": {
+      "address": 135122917,
+      "kind": "thumb"
+    },
+    "Extra": {
+      "address": 135134605,
+      "kind": "thumb"
+    },
+    "LoadBackground": {
+      "address": 135087569,
+      "kind": "thumb"
+    },
+    "PlaceBackground": {
+      "address": 135088637,
+      "kind": "thumb"
+    },
+    "CreateRaster": {
+      "address": 135088997,
+      "kind": "thumb"
+    },
+    "LayerMask": {
+      "address": 134231465,
+      "kind": "thumb"
+    },
+    "Sequence": {
+      "address": 135087877,
+      "kind": "thumb"
+    },
+    "Background": {
+      "address": 135085725,
+      "kind": "thumb"
+    },
+    "PollRaster": {
+      "address": 135089453,
+      "kind": "thumb"
+    },
+    "StopSequence": {
+      "address": 135087977,
+      "kind": "thumb"
+    },
+    "PollCoord": {
+      "address": 135094581,
+      "kind": "thumb"
+    },
+    "PollBackground": {
+      "address": 135085833,
+      "kind": "thumb"
+    },
+    "Poll": {
+      "address": 135117405,
+      "kind": "thumb"
+    }
+  }
+}

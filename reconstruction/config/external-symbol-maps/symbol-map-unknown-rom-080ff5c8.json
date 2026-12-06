@@ -1,0 +1,77 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "CreateDelayedInitial": {
+      "address": 135136249,
+      "kind": "thumb"
+    },
+    "CleanupDelayedInputs": {
+      "address": 135084213,
+      "kind": "thumb"
+    },
+    "PollDelayedInitial": {
+      "address": 135136733,
+      "kind": "thumb"
+    },
+    "ShouldSkipDelayedSequence": {
+      "address": 135084885,
+      "kind": "thumb"
+    },
+    "CreateDelayedActorSequence": {
+      "address": 135126889,
+      "kind": "thumb"
+    },
+    "ConfigureDelayedRecord": {
+      "address": 135119149,
+      "kind": "thumb"
+    },
+    "IsDelayedQueueBusy": {
+      "address": 135105357,
+      "kind": "thumb"
+    },
+    "CountDelayedTargets": {
+      "address": 135104601,
+      "kind": "thumb"
+    },
+    "GetDelayedTarget": {
+      "address": 135124133,
+      "kind": "thumb"
+    },
+    "DelayedVariantChild": {
+      "address": 135262917,
+      "kind": "thumb"
+    },
+    "CreateDelayedChild": {
+      "address": 134241133,
+      "kind": "thumb"
+    },
+    "CreateDelayedSecondary": {
+      "address": 135122917,
+      "kind": "thumb"
+    },
+    "PollDelayedChild": {
+      "address": 135136541,
+      "kind": "thumb"
+    },
+    "IsDelayedActorFinished": {
+      "address": 135127621,
+      "kind": "thumb"
+    },
+    "PollDelayedSecondary": {
+      "address": 135117405,
+      "kind": "thumb"
+    },
+    "DelayedInitialResource": {
+      "address": 138011324,
+      "kind": "data"
+    },
+    "DelayedSetupResource": {
+      "address": 138011476,
+      "kind": "data"
+    },
+    "DelayedSecondaryResource": {
+      "address": 138011456,
+      "kind": "data"
+    }
+  }
+}

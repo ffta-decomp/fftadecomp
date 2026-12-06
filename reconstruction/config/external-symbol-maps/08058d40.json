@@ -1,0 +1,181 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "C2B590": {
+      "address": 134395281,
+      "kind": "thumb"
+    },
+    "C17D18": {
+      "address": 134315289,
+      "kind": "thumb"
+    },
+    "C5C520": {
+      "address": 134595873,
+      "kind": "thumb"
+    },
+    "C2A4B4": {
+      "address": 134390965,
+      "kind": "thumb"
+    },
+    "C2B59C": {
+      "address": 134395293,
+      "kind": "thumb"
+    },
+    "C2B548": {
+      "address": 134395209,
+      "kind": "thumb"
+    },
+    "C2B048": {
+      "address": 134393929,
+      "kind": "thumb"
+    },
+    "C2B53C": {
+      "address": 134395197,
+      "kind": "thumb"
+    },
+    "CCCBC4": {
+      "address": 135056325,
+      "kind": "thumb"
+    },
+    "CC9540": {
+      "address": 135042369,
+      "kind": "thumb"
+    },
+    "CC9574": {
+      "address": 135042421,
+      "kind": "thumb"
+    },
+    "C2B554": {
+      "address": 134395221,
+      "kind": "thumb"
+    },
+    "CCCB94": {
+      "address": 135056277,
+      "kind": "thumb"
+    },
+    "C2B56C": {
+      "address": 134395245,
+      "kind": "thumb"
+    },
+    "C2A1FC": {
+      "address": 134390269,
+      "kind": "thumb"
+    },
+    "C2B368": {
+      "address": 134394729,
+      "kind": "thumb"
+    },
+    "C17180": {
+      "address": 134312321,
+      "kind": "thumb"
+    },
+    "C16210": {
+      "address": 134308369,
+      "kind": "thumb"
+    },
+    "C5C3D4": {
+      "address": 134595541,
+      "kind": "thumb"
+    },
+    "C17B50": {
+      "address": 134314833,
+      "kind": "thumb"
+    },
+    "C17AD8": {
+      "address": 134314713,
+      "kind": "thumb"
+    },
+    "C15D58": {
+      "address": 134307161,
+      "kind": "thumb"
+    },
+    "C17AF4": {
+      "address": 134314741,
+      "kind": "thumb"
+    },
+    "C19AE4": {
+      "address": 134322917,
+      "kind": "thumb"
+    },
+    "C13390": {
+      "address": 134296465,
+      "kind": "thumb"
+    },
+    "C13434": {
+      "address": 134296629,
+      "kind": "thumb"
+    },
+    "C29F7C": {
+      "address": 134389629,
+      "kind": "thumb"
+    },
+    "C16234": {
+      "address": 134308405,
+      "kind": "thumb"
+    },
+    "C2A290": {
+      "address": 134390417,
+      "kind": "thumb"
+    },
+    "C11860": {
+      "address": 134289505,
+      "kind": "thumb"
+    },
+    "C6ADC": {
+      "address": 134245085,
+      "kind": "thumb"
+    },
+    "C2A534": {
+      "address": 134391093,
+      "kind": "thumb"
+    },
+    "C6B8C": {
+      "address": 134245261,
+      "kind": "thumb"
+    },
+    "gFontWorkspace": {
+      "address": 50333872,
+      "kind": "data"
+    },
+    "gKeyRecord": {
+      "address": 50331648,
+      "kind": "data"
+    },
+    "gSceneNames": {
+      "address": 139814896,
+      "kind": "data"
+    },
+    "gChoiceCommands": {
+      "address": 139632958,
+      "kind": "data"
+    },
+    "gChoiceOrder": {
+      "address": 137967656,
+      "kind": "data"
+    },
+    "DrawManagedSelectionPhase": {
+      "address": 134315649,
+      "kind": "thumb"
+    },
+    "CoreClosure31_000592D0": {
+      "address": 134582993,
+      "kind": "thumb"
+    },
+    "SelectCollectionContinuation": {
+      "address": 134583033,
+      "kind": "thumb"
+    },
+    "func_08059454": {
+      "address": 134583381,
+      "kind": "thumb"
+    },
+    "gSceneRootSlot_0200F428": {
+      "address": 33616936,
+      "kind": "data"
+    },
+    "gSceneGraphicBytes_03000990": {
+      "address": 50334096,
+      "kind": "data"
+    }
+  }
+}

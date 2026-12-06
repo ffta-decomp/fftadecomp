@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "WriteTaskState": {
+      "address": 134241193,
+      "kind": "thumb"
+    }
+  }
+}

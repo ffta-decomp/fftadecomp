@@ -1,0 +1,10 @@
+.global ReadSaveByte
+.thumb_set ReadSaveByte,0x080C95A9
+.global GetBattleContext
+.thumb_set GetBattleContext,0x08096D7D
+.global GetContextUnit
+.thumb_set GetContextUnit,0x0809A9C1
+.global gPrimaryUnits
+.set gPrimaryUnits,0x02000080
+.global gSecondaryUnits
+.set gSecondaryUnits,0x02002FC4

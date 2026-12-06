@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "Import_080A433C_ActionWords": {
+      "address": 33618056,
+      "kind": "data"
+    },
+    "Import_080A433C_Byte0200F890": {
+      "address": 33618064,
+      "kind": "data"
+    }
+  }
+}

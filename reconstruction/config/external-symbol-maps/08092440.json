@@ -1,0 +1,45 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "FindExistingActor": {
+      "address": 134845793,
+      "kind": "thumb"
+    },
+    "UnitField27HasBit12": {
+      "address": 135037593,
+      "kind": "thumb"
+    },
+    "CreateSpecialActor": {
+      "address": 134836589,
+      "kind": "thumb"
+    },
+    "CreateSideActor": {
+      "address": 134846229,
+      "kind": "thumb"
+    },
+    "CreateDefaultActor": {
+      "address": 134846157,
+      "kind": "thumb"
+    },
+    "InitializeActorState": {
+      "address": 134848757,
+      "kind": "thumb"
+    },
+    "ResolveActorResource": {
+      "address": 134357561,
+      "kind": "thumb"
+    },
+    "SetActorPosition": {
+      "address": 134848105,
+      "kind": "thumb"
+    },
+    "SetActorState": {
+      "address": 134841197,
+      "kind": "thumb"
+    },
+    "ConfigureActorVisual": {
+      "address": 134356473,
+      "kind": "thumb"
+    }
+  }
+}

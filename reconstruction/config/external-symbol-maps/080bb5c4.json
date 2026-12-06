@@ -1,0 +1,41 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gGame": {
+      "address": 33554432,
+      "kind": "data"
+    },
+    "GetFrame": {
+      "address": 134908141,
+      "kind": "thumb"
+    },
+    "GetFrameHeader": {
+      "address": 134907917,
+      "kind": "thumb"
+    },
+    "GetFrameRelation": {
+      "address": 134907921,
+      "kind": "thumb"
+    },
+    "GetRelationCount": {
+      "address": 134907953,
+      "kind": "thumb"
+    },
+    "GetRelationFlag": {
+      "address": 134907993,
+      "kind": "thumb"
+    },
+    "GetFrameCount": {
+      "address": 134908129,
+      "kind": "thumb"
+    },
+    "HasEligibleFrame": {
+      "address": 135484109,
+      "kind": "thumb"
+    },
+    "UnitHasExclusionFlag": {
+      "address": 135037569,
+      "kind": "thumb"
+    }
+  }
+}

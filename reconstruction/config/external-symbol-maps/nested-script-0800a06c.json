@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "BeginNestedGroupPolicy": {
+      "address": 134258869,
+      "kind": "thumb"
+    },
+    "RunNestedGroup": {
+      "address": 134258873,
+      "kind": "thumb"
+    },
+    "ResolveGroupOutcome": {
+      "address": 134258333,
+      "kind": "thumb"
+    }
+  }
+}

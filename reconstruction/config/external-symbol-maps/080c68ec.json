@@ -1,0 +1,21 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ClearFollowupMemory": {
+      "address": 137811128,
+      "kind": "data"
+    },
+    "CollectFollowupRecords": {
+      "address": 134847709,
+      "kind": "thumb"
+    },
+    "IsFollowupUnitInRoster": {
+      "address": 135478213,
+      "kind": "thumb"
+    },
+    "_call_via_r2": {
+      "address": 135537229,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gUnits": {
+      "address": 33554560,
+      "kind": "data"
+    },
+    "Check8348": {
+      "address": 135037769,
+      "kind": "thumb"
+    },
+    "Check82D8": {
+      "address": 135037657,
+      "kind": "thumb"
+    },
+    "Check832C": {
+      "address": 135037741,
+      "kind": "thumb"
+    },
+    "PrepareUnit": {
+      "address": 135050433,
+      "kind": "thumb"
+    },
+    "ReadProperty": {
+      "address": 135036581,
+      "kind": "thumb"
+    },
+    "SetGameFlag": {
+      "address": 135042421,
+      "kind": "thumb"
+    }
+  }
+}

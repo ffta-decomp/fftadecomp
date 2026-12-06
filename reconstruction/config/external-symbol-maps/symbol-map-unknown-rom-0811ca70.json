@@ -1,0 +1,141 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "RetailCall_08000B68": {
+      "address": 134220649,
+      "kind": "thumb"
+    },
+    "RetailCall_080032F8": {
+      "address": 134230777,
+      "kind": "thumb"
+    },
+    "RetailCall_080035A8": {
+      "address": 134231465,
+      "kind": "thumb"
+    },
+    "RetailCall_08003620": {
+      "address": 134231585,
+      "kind": "thumb"
+    },
+    "RetailCall_0800BC90": {
+      "address": 134266001,
+      "kind": "thumb"
+    },
+    "RetailCall_080D35D8": {
+      "address": 135083481,
+      "kind": "thumb"
+    },
+    "RetailCall_080D3AF8": {
+      "address": 135084793,
+      "kind": "thumb"
+    },
+    "RetailCall_080D3E9C": {
+      "address": 135085725,
+      "kind": "thumb"
+    },
+    "RetailCall_080D3F08": {
+      "address": 135085833,
+      "kind": "thumb"
+    },
+    "RetailCall_080D4704": {
+      "address": 135087877,
+      "kind": "thumb"
+    },
+    "RetailCall_080D4774": {
+      "address": 135087989,
+      "kind": "thumb"
+    },
+    "RetailCall_080D49FC": {
+      "address": 135088637,
+      "kind": "thumb"
+    },
+    "RetailCall_080D4B64": {
+      "address": 135088997,
+      "kind": "thumb"
+    },
+    "RetailCall_080D4D2C": {
+      "address": 135089453,
+      "kind": "thumb"
+    },
+    "RetailCall_080D7A70": {
+      "address": 135101041,
+      "kind": "thumb"
+    },
+    "RetailCall_080D7ABC": {
+      "address": 135101117,
+      "kind": "thumb"
+    },
+    "RetailCall_080DBC88": {
+      "address": 135117961,
+      "kind": "thumb"
+    },
+    "RetailCall_080DBDC8": {
+      "address": 135118281,
+      "kind": "thumb"
+    },
+    "RetailCall_080DE10C": {
+      "address": 135127309,
+      "kind": "thumb"
+    },
+    "RetailCall_080DFD8C": {
+      "address": 135134605,
+      "kind": "thumb"
+    },
+    "RetailCall_080E0608": {
+      "address": 135136777,
+      "kind": "thumb"
+    },
+    "RetailCall_080E064C": {
+      "address": 135136845,
+      "kind": "thumb"
+    },
+    "RetailCall_080E0690": {
+      "address": 135136913,
+      "kind": "thumb"
+    },
+    "RetailCall_08141864": {
+      "address": 135534693,
+      "kind": "thumb"
+    },
+    "RetailCall_081443FC": {
+      "address": 135545853,
+      "kind": "thumb"
+    },
+    "gSceneDisplay": {
+      "address": 50334016,
+      "kind": "data"
+    },
+    "gSceneInitialXOffsets": {
+      "address": 135569316,
+      "kind": "data"
+    },
+    "gSceneAffineScales": {
+      "address": 138046748,
+      "kind": "data"
+    },
+    "gScenePrelude": {
+      "address": 138046724,
+      "kind": "data"
+    },
+    "gScenePreludeOverlay": {
+      "address": 138046812,
+      "kind": "data"
+    },
+    "gSceneCoordinateResource": {
+      "address": 143593548,
+      "kind": "data"
+    },
+    "gSceneScript": {
+      "address": 143973192,
+      "kind": "data"
+    },
+    "gSceneResource": {
+      "address": 143957784,
+      "kind": "data"
+    },
+    "gSceneMotionOverlay": {
+      "address": 138046804,
+      "kind": "data"
+    }
+  }
+}

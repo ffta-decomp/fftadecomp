@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "AllocateBattleResult": {
+      "address": 134359105,
+      "kind": "thumb"
+    },
+    "InitializeDisplacementResult": {
+      "address": 134859837,
+      "kind": "thumb"
+    },
+    "_call_via_r2": {
+      "address": 135537229,
+      "kind": "thumb"
+    }
+  }
+}

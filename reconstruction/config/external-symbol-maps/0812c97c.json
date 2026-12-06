@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "UnitProperty22HasHighBit": {
+      "address": 135448929,
+      "kind": "thumb"
+    },
+    "UnitField27HasBit14": {
+      "address": 135037625,
+      "kind": "thumb"
+    }
+  }
+}

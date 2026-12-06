@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "AllocateBattleRecordMemory": {
+      "address": 134359105,
+      "kind": "thumb"
+    },
+    "InitializeOwnerCommandSequence": {
+      "address": 134905185,
+      "kind": "thumb"
+    }
+  }
+}

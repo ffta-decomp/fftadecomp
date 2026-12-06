@@ -1,0 +1,37 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gUnitTaskContext": {
+      "address": 33616960,
+      "kind": "data"
+    },
+    "PrepareUnitTaskTransfer": {
+      "address": 134399789,
+      "kind": "thumb"
+    },
+    "ComputeBattleRecordPoolBytes": {
+      "address": 134357121,
+      "kind": "thumb"
+    },
+    "AllocateGlobalPoolBytes": {
+      "address": 134359105,
+      "kind": "thumb"
+    },
+    "InitializePool": {
+      "address": 134246601,
+      "kind": "thumb"
+    },
+    "GetContentConsumerContext": {
+      "address": 134835581,
+      "kind": "thumb"
+    },
+    "GetBattleRegistryContextAt8": {
+      "address": 134847537,
+      "kind": "thumb"
+    },
+    "CreateBattleRecordGroup": {
+      "address": 134355741,
+      "kind": "thumb"
+    }
+  }
+}

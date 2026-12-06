@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gBattlePhase": {
+      "address": 33617064,
+      "kind": "data"
+    }
+  }
+}

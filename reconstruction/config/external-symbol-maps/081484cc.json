@@ -1,0 +1,21 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gRangeRequestPool": {
+      "address": 50347104,
+      "kind": "data"
+    },
+    "IsRangeRequestComplete": {
+      "address": 135562709,
+      "kind": "thumb"
+    },
+    "GetRangeRequestNode": {
+      "address": 135563065,
+      "kind": "thumb"
+    },
+    "FreeRangeRequest": {
+      "address": 134246769,
+      "kind": "thumb"
+    }
+  }
+}

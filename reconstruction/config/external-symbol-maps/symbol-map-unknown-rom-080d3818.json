@@ -1,0 +1,21 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gSceneDefinitions": {
+      "address": 137974560,
+      "kind": "data"
+    },
+    "gSceneDefinitionGroup": {
+      "address": 33616944,
+      "kind": "data"
+    },
+    "gManagedSceneTask": {
+      "address": 33642944,
+      "kind": "data"
+    },
+    "CreateTaskNode_08005954": {
+      "address": 134240597,
+      "kind": "thumb"
+    }
+  }
+}

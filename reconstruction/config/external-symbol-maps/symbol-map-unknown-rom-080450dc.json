@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "progression_link_context": {
+      "address": 50341904,
+      "kind": "data"
+    }
+  }
+}

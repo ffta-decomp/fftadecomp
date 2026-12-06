@@ -1,0 +1,25 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gNativeShopWindowRenderA": {
+      "address": 50333872,
+      "kind": "data"
+    },
+    "gNativeShopWindowRenderB": {
+      "address": 50334096,
+      "kind": "data"
+    },
+    "InitializeNativeWindowFields": {
+      "address": 134312997,
+      "kind": "thumb"
+    },
+    "ConfigureNativeWindowTransition": {
+      "address": 134311057,
+      "kind": "thumb"
+    },
+    "RestoreNativeWindowRequestFlags": {
+      "address": 134315289,
+      "kind": "thumb"
+    }
+  }
+}

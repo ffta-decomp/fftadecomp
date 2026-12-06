@@ -1,0 +1,61 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gStyle": {
+      "address": 137959104,
+      "kind": "data"
+    },
+    "gFontA": {
+      "address": 50333872,
+      "kind": "data"
+    },
+    "gFontB": {
+      "address": 50334096,
+      "kind": "data"
+    },
+    "ClearRegion": {
+      "address": 134390465,
+      "kind": "thumb"
+    },
+    "CreateMessage": {
+      "address": 134289229,
+      "kind": "thumb"
+    },
+    "SetActor": {
+      "address": 134296249,
+      "kind": "thumb"
+    },
+    "SetPortrait": {
+      "address": 134295817,
+      "kind": "thumb"
+    },
+    "SetMessageFlags": {
+      "address": 134296477,
+      "kind": "thumb"
+    },
+    "StopMessage": {
+      "address": 134296421,
+      "kind": "thumb"
+    },
+    "ReplaceMessage": {
+      "address": 134290225,
+      "kind": "thumb"
+    },
+    "UpdateMessage": {
+      "address": 134290529,
+      "kind": "thumb"
+    },
+    "FindRecord": {
+      "address": 135037901,
+      "kind": "thumb"
+    },
+    "GetJobProperty": {
+      "address": 135038321,
+      "kind": "thumb"
+    },
+    "PollMessage": {
+      "address": 134289505,
+      "kind": "thumb"
+    }
+  }
+}

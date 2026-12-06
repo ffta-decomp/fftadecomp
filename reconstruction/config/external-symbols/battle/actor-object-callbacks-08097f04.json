@@ -1,0 +1,29 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "Import_08097F04_ObjectWordCallback": {
+      "address": 137969728,
+      "kind": "data"
+    },
+    "UpdateObjectCoordinates": {
+      "address": 134803405,
+      "kind": "thumb"
+    },
+    "ReadAdmissibleBattleCell": {
+      "address": 134862749,
+      "kind": "thumb"
+    },
+    "VisitBattleRecords": {
+      "address": 135036097,
+      "kind": "thumb"
+    },
+    "SelectActorAtCoordinates": {
+      "address": 134851505,
+      "kind": "thumb"
+    },
+    "_call_via_r2": {
+      "address": 135537229,
+      "kind": "thumb"
+    }
+  }
+}

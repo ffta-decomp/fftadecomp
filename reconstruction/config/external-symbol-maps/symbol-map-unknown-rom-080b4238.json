@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "RemoveBattleRecordMembership": {
+      "address": 134355925,
+      "kind": "thumb"
+    },
+    "DestroyBattleRecordGroup": {
+      "address": 134355797,
+      "kind": "thumb"
+    },
+    "ReleaseBattleRecordAllocation": {
+      "address": 134359125,
+      "kind": "thumb"
+    }
+  }
+}

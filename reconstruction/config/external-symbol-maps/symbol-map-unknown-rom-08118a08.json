@@ -1,0 +1,33 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "DefinitionShadow": {
+      "address": 50346272,
+      "kind": "data"
+    },
+    "FixedStageDefinition": {
+      "address": 138043664,
+      "kind": "data"
+    },
+    "BiosCpuSet": {
+      "address": 135534701,
+      "kind": "thumb"
+    },
+    "CreateDefinitionEffectTask": {
+      "address": 135136249,
+      "kind": "thumb"
+    },
+    "PollDefinitionEffect": {
+      "address": 135136733,
+      "kind": "thumb"
+    },
+    "CreateIndexedChild": {
+      "address": 135212609,
+      "kind": "thumb"
+    },
+    "PollIndexedChild": {
+      "address": 135205393,
+      "kind": "thumb"
+    }
+  }
+}

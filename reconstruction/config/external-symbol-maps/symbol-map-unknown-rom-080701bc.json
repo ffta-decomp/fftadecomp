@@ -1,0 +1,21 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ReadNativeShopIconPalette": {
+      "address": 135051797,
+      "kind": "thumb"
+    },
+    "LoadNativeShopIconPixels": {
+      "address": 135051745,
+      "kind": "thumb"
+    },
+    "CopyNativeShopIconPixels": {
+      "address": 135534701,
+      "kind": "thumb"
+    },
+    "FillNativeShopIconTiles": {
+      "address": 134392993,
+      "kind": "thumb"
+    }
+  }
+}

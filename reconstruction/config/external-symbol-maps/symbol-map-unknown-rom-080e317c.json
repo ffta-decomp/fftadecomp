@@ -1,0 +1,129 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gFirstGroups": {
+      "address": 135568516,
+      "kind": "data"
+    },
+    "gSecondGroups": {
+      "address": 135568518,
+      "kind": "data"
+    },
+    "gOpeningDescriptor": {
+      "address": 137977844,
+      "kind": "data"
+    },
+    "gBgPalette": {
+      "address": 143570512,
+      "kind": "data"
+    },
+    "gObjPalette": {
+      "address": 143566832,
+      "kind": "data"
+    },
+    "gResource": {
+      "address": 143595632,
+      "kind": "data"
+    },
+    "gAuxiliarySequence": {
+      "address": 143971984,
+      "kind": "data"
+    },
+    "gPaletteSequences": {
+      "address": 137977984,
+      "kind": "data"
+    },
+    "gPositionedSequences": {
+      "address": 137977976,
+      "kind": "data"
+    },
+    "gFinalStage": {
+      "address": 137977992,
+      "kind": "data"
+    },
+    "gDisplayControl": {
+      "address": 50334016,
+      "kind": "data"
+    },
+    "CopyBytes": {
+      "address": 135545853,
+      "kind": "thumb"
+    },
+    "CleanupDefinitionInputs": {
+      "address": 135084213,
+      "kind": "thumb"
+    },
+    "CreateManagedTaskChild": {
+      "address": 135101041,
+      "kind": "thumb"
+    },
+    "PollManagedTaskChild": {
+      "address": 135101117,
+      "kind": "thumb"
+    },
+    "CopyPaletteGroups": {
+      "address": 135087569,
+      "kind": "thumb"
+    },
+    "ApplyRecordValue": {
+      "address": 135127309,
+      "kind": "thumb"
+    },
+    "CreateRecordMotion": {
+      "address": 135128241,
+      "kind": "thumb"
+    },
+    "ProjectRecordPosition": {
+      "address": 135118281,
+      "kind": "thumb"
+    },
+    "ConfigureResourceCoordinates": {
+      "address": 135088637,
+      "kind": "thumb"
+    },
+    "CreateDefinitionResource": {
+      "address": 135088997,
+      "kind": "thumb"
+    },
+    "ReadDisplayMaskWord": {
+      "address": 134231465,
+      "kind": "thumb"
+    },
+    "CreateAuxiliaryTask": {
+      "address": 135085725,
+      "kind": "thumb"
+    },
+    "CreatePaletteTask": {
+      "address": 135087877,
+      "kind": "thumb"
+    },
+    "CreatePositionedTask": {
+      "address": 135094425,
+      "kind": "thumb"
+    },
+    "CreateSequenceStage": {
+      "address": 135134605,
+      "kind": "thumb"
+    },
+    "PollResource": {
+      "address": 135089453,
+      "kind": "thumb"
+    },
+    "PollAuxiliary": {
+      "address": 135085833,
+      "kind": "thumb"
+    },
+    "PollPalette": {
+      "address": 135087989,
+      "kind": "thumb"
+    },
+    "PollPositioned": {
+      "address": 135094581,
+      "kind": "thumb"
+    },
+    "PollRecordMotion": {
+      "address": 135117405,
+      "kind": "thumb"
+    }
+  }
+}

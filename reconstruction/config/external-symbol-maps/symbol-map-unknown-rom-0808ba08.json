@@ -1,0 +1,37 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gSceneResources": {
+      "address": 50341912,
+      "kind": "data"
+    },
+    "gRenderBuffers": {
+      "address": 50341696,
+      "kind": "data"
+    },
+    "gAuthoredChannels": {
+      "address": 50334176,
+      "kind": "data"
+    },
+    "gAuthoredTiles": {
+      "address": 143980892,
+      "kind": "data"
+    },
+    "ConfigureAuthoredChannel": {
+      "address": 134783593,
+      "kind": "thumb"
+    },
+    "CopyAuthoredTileContent": {
+      "address": 134436217,
+      "kind": "thumb"
+    },
+    "GetAuthoredTilePointer": {
+      "address": 134789349,
+      "kind": "thumb"
+    },
+    "FillAuthoredTileRegion": {
+      "address": 134782873,
+      "kind": "thumb"
+    }
+  }
+}

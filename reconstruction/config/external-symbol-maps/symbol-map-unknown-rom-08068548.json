@@ -1,0 +1,21 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gSelectedRecordStatTable": {
+      "address": 139579776,
+      "kind": "data"
+    },
+    "ResolveSelectedRecordOrdinal": {
+      "address": 134314857,
+      "kind": "thumb"
+    },
+    "ResolveSelectedRecordControl": {
+      "address": 134241277,
+      "kind": "thumb"
+    },
+    "DrawSelectedRecordStat": {
+      "address": 134644917,
+      "kind": "thumb"
+    }
+  }
+}

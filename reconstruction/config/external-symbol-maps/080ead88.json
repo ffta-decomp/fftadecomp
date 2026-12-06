@@ -1,0 +1,121 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "CreateDefinitionEffectTask": {
+      "address": 135136249,
+      "kind": "thumb"
+    },
+    "FinishDefinitionSequence": {
+      "address": 135084213,
+      "kind": "thumb"
+    },
+    "PollDefinitionEffectTask": {
+      "address": 135136733,
+      "kind": "thumb"
+    },
+    "CreateDefinitionFadeTask": {
+      "address": 135134569,
+      "kind": "thumb"
+    },
+    "PollDefinitionFadeTask": {
+      "address": 135134937,
+      "kind": "thumb"
+    },
+    "PlaceDefinitionResource": {
+      "address": 135098913,
+      "kind": "thumb"
+    },
+    "CreateDefinitionAuxiliaryTask": {
+      "address": 135085725,
+      "kind": "thumb"
+    },
+    "CreateDefinitionPaletteTask": {
+      "address": 135087877,
+      "kind": "thumb"
+    },
+    "CreateDefinitionControlTask": {
+      "address": 135108821,
+      "kind": "thumb"
+    },
+    "CreateDefinitionTask": {
+      "address": 134241133,
+      "kind": "thumb"
+    },
+    "CreateDefinitionStageTask": {
+      "address": 135134605,
+      "kind": "thumb"
+    },
+    "ClearRelatedRecordFlags": {
+      "address": 135191425,
+      "kind": "thumb"
+    },
+    "PollDefinitionAuxiliary": {
+      "address": 135085833,
+      "kind": "thumb"
+    },
+    "PollDefinitionPalette": {
+      "address": 135087989,
+      "kind": "thumb"
+    },
+    "BeginDefinitionControlRelease": {
+      "address": 135109433,
+      "kind": "thumb"
+    },
+    "ReadDisplayHighMaskWord": {
+      "address": 134231465,
+      "kind": "thumb"
+    },
+    "RemoveCurrentGroupTask": {
+      "address": 134241113,
+      "kind": "thumb"
+    },
+    "RemoveDefinitionControlTask": {
+      "address": 135109465,
+      "kind": "thumb"
+    },
+    "CountDefinitionTargets": {
+      "address": 135104601,
+      "kind": "thumb"
+    },
+    "CreateActionEffectChild": {
+      "address": 135191449,
+      "kind": "thumb"
+    },
+    "PollAndReleaseActionEffectChild": {
+      "address": 135191517,
+      "kind": "thumb"
+    },
+    "gOpeningSequence": {
+      "address": 137989168,
+      "kind": "data"
+    },
+    "gStageSequence": {
+      "address": 137989552,
+      "kind": "data"
+    },
+    "gFirstChildEntry": {
+      "address": 135179061,
+      "kind": "data"
+    },
+    "gSecondChildEntry": {
+      "address": 135179233,
+      "kind": "data"
+    },
+    "gResource": {
+      "address": 143609140,
+      "kind": "data"
+    },
+    "gPaletteSequence": {
+      "address": 143953908,
+      "kind": "data"
+    },
+    "gAuxiliarySequence": {
+      "address": 143971996,
+      "kind": "data"
+    },
+    "gControlSequence": {
+      "address": 137989512,
+      "kind": "data"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "UnitQuery_000CB65C": {
+      "address": 135050845,
+      "kind": "thumb"
+    },
+    "UnitQuery_000CB750": {
+      "address": 135051089,
+      "kind": "thumb"
+    }
+  }
+}

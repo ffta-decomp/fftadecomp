@@ -1,0 +1,25 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "GetSelectedMissionRecord": {
+      "address": 134539729,
+      "kind": "thumb"
+    },
+    "AllocateInventoryScratch": {
+      "address": 134531673,
+      "kind": "thumb"
+    },
+    "CompactSaveRecordsAndDispatch": {
+      "address": 135049805,
+      "kind": "thumb"
+    },
+    "FreeInventoryScratch": {
+      "address": 134531693,
+      "kind": "thumb"
+    },
+    "RefreshInventoryList": {
+      "address": 134538073,
+      "kind": "thumb"
+    }
+  }
+}

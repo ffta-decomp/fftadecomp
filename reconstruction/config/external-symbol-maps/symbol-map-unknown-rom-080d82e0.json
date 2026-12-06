@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "RequestCoordinateCommand": {
+      "address": 134910693,
+      "kind": "thumb"
+    },
+    "DispatchEnabledDefinition": {
+      "address": 135533857,
+      "kind": "thumb"
+    },
+    "RouteDefinitionRequest": {
+      "address": 135533937,
+      "kind": "thumb"
+    }
+  }
+}

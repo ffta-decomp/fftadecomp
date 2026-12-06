@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gEffectContext": {
+      "address": 33616880,
+      "kind": "data"
+    },
+    "gEffectDescriptors": {
+      "address": 138053552,
+      "kind": "data"
+    }
+  }
+}

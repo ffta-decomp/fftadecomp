@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "InitializeSelectionPrimary": {
+      "address": 134315049,
+      "kind": "thumb"
+    },
+    "InitializeSelectionSecondary": {
+      "address": 134315445,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gRosterRuleState": {
+      "address": 33554432,
+      "kind": "data"
+    },
+    "ReadUnitField": {
+      "address": 135036581,
+      "kind": "thumb"
+    },
+    "IsPrimaryRosterUnit": {
+      "address": 135478213,
+      "kind": "thumb"
+    },
+    "HasCompatibleActorTargetChoice": {
+      "address": 135474849,
+      "kind": "thumb"
+    },
+    "HasEquippedItemCategory": {
+      "address": 135451685,
+      "kind": "thumb"
+    },
+    "gActionList49": {
+      "address": 138052722,
+      "kind": "data"
+    },
+    "gActionList65": {
+      "address": 138052684,
+      "kind": "data"
+    },
+    "data_083A8478": {
+      "address": 138052728,
+      "kind": "data"
+    },
+    "data_083A847C": {
+      "address": 138052732,
+      "kind": "data"
+    },
+    "data_083A8482": {
+      "address": 138052738,
+      "kind": "data"
+    }
+  }
+}

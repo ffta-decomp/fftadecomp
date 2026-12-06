@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gCollectionFlowRoot": {
+      "address": 33616936,
+      "kind": "data"
+    },
+    "PlayCollectionCue": {
+      "address": 135533889,
+      "kind": "thumb"
+    },
+    "NormalizeCollectionPosition": {
+      "address": 134314857,
+      "kind": "thumb"
+    }
+  }
+}

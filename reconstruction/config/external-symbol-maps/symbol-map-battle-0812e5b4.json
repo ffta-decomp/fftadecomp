@@ -1,0 +1,25 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ReadUnitField": {
+      "address": 135036581,
+      "kind": "thumb"
+    },
+    "UnitField27HasBit13": {
+      "address": 135037537,
+      "kind": "thumb"
+    },
+    "UnitField27HasBit15": {
+      "address": 135037505,
+      "kind": "thumb"
+    },
+    "GetGameFlag": {
+      "address": 135042369,
+      "kind": "thumb"
+    },
+    "ReadSaveByte": {
+      "address": 135042473,
+      "kind": "thumb"
+    }
+  }
+}

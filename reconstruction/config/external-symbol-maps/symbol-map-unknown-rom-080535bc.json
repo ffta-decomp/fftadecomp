@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gOfferSelectionScene": {
+      "address": 33616936,
+      "kind": "data"
+    }
+  }
+}

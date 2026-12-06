@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gSavedOptionsCloseFields": {
+      "address": 33562832,
+      "kind": "data"
+    },
+    "gSavedOptionsContext": {
+      "address": 33591688,
+      "kind": "data"
+    }
+  }
+}

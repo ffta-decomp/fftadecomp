@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "PrepareEntry": {
+      "address": 134289505,
+      "kind": "thumb"
+    },
+    "ApplyEntrySelector": {
+      "address": 134315289,
+      "kind": "thumb"
+    },
+    "RefreshEntry": {
+      "address": 134315561,
+      "kind": "thumb"
+    }
+  }
+}

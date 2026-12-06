@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gBattleObjectUnaryOperation": {
+      "address": 137969724,
+      "kind": "data"
+    },
+    "_call_via_r1": {
+      "address": 135537225,
+      "kind": "thumb"
+    }
+  }
+}

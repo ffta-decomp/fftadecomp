@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gSelectionContext": {
+      "address": 33562832,
+      "kind": "data"
+    },
+    "DrawPositionedMarker": {
+      "address": 134316009,
+      "kind": "thumb"
+    }
+  }
+}

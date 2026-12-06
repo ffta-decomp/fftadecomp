@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "GetTaskPayload": {
+      "address": 134241277,
+      "kind": "thumb"
+    },
+    "SetDefinitionObjectFlagFour": {
+      "address": 134268457,
+      "kind": "thumb"
+    }
+  }
+}

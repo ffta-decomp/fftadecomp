@@ -1,0 +1,57 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "Delays": {
+      "address": 138016604,
+      "kind": "data"
+    },
+    "Starts": {
+      "address": 138016612,
+      "kind": "data"
+    },
+    "Ends": {
+      "address": 138016652,
+      "kind": "data"
+    },
+    "Values": {
+      "address": 138016692,
+      "kind": "data"
+    },
+    "InitCurve": {
+      "address": 135136777,
+      "kind": "thumb"
+    },
+    "TickCurve": {
+      "address": 135136845,
+      "kind": "thumb"
+    },
+    "CurveDone": {
+      "address": 135136913,
+      "kind": "thumb"
+    },
+    "Create": {
+      "address": 135093441,
+      "kind": "thumb"
+    },
+    "SetFlag": {
+      "address": 134287641,
+      "kind": "thumb"
+    },
+    "SetDepth": {
+      "address": 134287901,
+      "kind": "thumb"
+    },
+    "SetValue": {
+      "address": 134287449,
+      "kind": "thumb"
+    },
+    "SetPosition": {
+      "address": 134285269,
+      "kind": "thumb"
+    },
+    "Release": {
+      "address": 135094133,
+      "kind": "thumb"
+    }
+  }
+}

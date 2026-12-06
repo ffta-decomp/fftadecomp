@@ -1,0 +1,69 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "CreatePairedTargetInitial": {
+      "address": 135136249,
+      "kind": "thumb"
+    },
+    "CleanupPairedTargetInputs": {
+      "address": 135084213,
+      "kind": "thumb"
+    },
+    "PollPairedTargetInitial": {
+      "address": 135136733,
+      "kind": "thumb"
+    },
+    "CountPairedTargetDirect": {
+      "address": 135124117,
+      "kind": "thumb"
+    },
+    "CreatePairedTargetActorSequence": {
+      "address": 135126889,
+      "kind": "thumb"
+    },
+    "AdvancePairedTargetRecord": {
+      "address": 135105749,
+      "kind": "thumb"
+    },
+    "IsPairedTargetQueuePending": {
+      "address": 135105357,
+      "kind": "thumb"
+    },
+    "PairedPrimaryChild": {
+      "address": 135238949,
+      "kind": "thumb"
+    },
+    "PairedSecondaryChild": {
+      "address": 135239737,
+      "kind": "thumb"
+    },
+    "CreatePairedTargetTask": {
+      "address": 134241133,
+      "kind": "thumb"
+    },
+    "CreatePairedTargetStage": {
+      "address": 135134605,
+      "kind": "thumb"
+    },
+    "PollPairedTargetPrimary": {
+      "address": 135136541,
+      "kind": "thumb"
+    },
+    "CountPairedTargetEligible": {
+      "address": 135104601,
+      "kind": "thumb"
+    },
+    "PollPairedTargetChildren": {
+      "address": 135136625,
+      "kind": "thumb"
+    },
+    "GetPairedTarget": {
+      "address": 135124133,
+      "kind": "thumb"
+    },
+    "IsPairedTargetActorFinished": {
+      "address": 135127537,
+      "kind": "thumb"
+    }
+  }
+}

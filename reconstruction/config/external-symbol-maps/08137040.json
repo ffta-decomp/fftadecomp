@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ctx": {
+      "address": 33616816,
+      "kind": "data"
+    },
+    "Interpolate": {
+      "address": 135491989,
+      "kind": "thumb"
+    },
+    "Draw": {
+      "address": 134225717,
+      "kind": "thumb"
+    }
+  }
+}

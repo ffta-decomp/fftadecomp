@@ -1,0 +1,25 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "NativeIconTileScratch": {
+      "address": 33569968,
+      "kind": "data"
+    },
+    "NativeIconTextRoot": {
+      "address": 50341904,
+      "kind": "data"
+    },
+    "RetailCall_080cb9b0": {
+      "address": 135051697,
+      "kind": "thumb"
+    },
+    "RetailCall_0814186c": {
+      "address": 135534701,
+      "kind": "thumb"
+    },
+    "RetailCall_08015110": {
+      "address": 134304017,
+      "kind": "thumb"
+    }
+  }
+}

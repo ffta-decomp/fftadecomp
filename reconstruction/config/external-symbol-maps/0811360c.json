@@ -1,0 +1,101 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "RetailCall_080035a8": {
+      "address": 134231465,
+      "kind": "thumb"
+    },
+    "RetailCall_080035d0": {
+      "address": 134231505,
+      "kind": "thumb"
+    },
+    "RetailCall_08011100": {
+      "address": 134287617,
+      "kind": "thumb"
+    },
+    "RetailCall_08011428": {
+      "address": 134288425,
+      "kind": "thumb"
+    },
+    "RetailCall_080d3e9c": {
+      "address": 135085725,
+      "kind": "thumb"
+    },
+    "RetailCall_080d3f08": {
+      "address": 135085833,
+      "kind": "thumb"
+    },
+    "RetailCall_080d4704": {
+      "address": 135087877,
+      "kind": "thumb"
+    },
+    "RetailCall_080d4774": {
+      "address": 135087989,
+      "kind": "thumb"
+    },
+    "RetailCall_080d5cc0": {
+      "address": 135093441,
+      "kind": "thumb"
+    },
+    "RetailCall_080d7220": {
+      "address": 135098913,
+      "kind": "thumb"
+    },
+    "RetailCall_080d7468": {
+      "address": 135099497,
+      "kind": "thumb"
+    },
+    "RetailCall_080dfd8c": {
+      "address": 135134605,
+      "kind": "thumb"
+    },
+    "RetailCall_080e0608": {
+      "address": 135136777,
+      "kind": "thumb"
+    },
+    "RetailCall_080e064c": {
+      "address": 135136845,
+      "kind": "thumb"
+    },
+    "RetailCall_080e0690": {
+      "address": 135136913,
+      "kind": "thumb"
+    },
+    "RetailCall_0814186c": {
+      "address": 135534701,
+      "kind": "thumb"
+    },
+    "AuthoredRampDisplay": {
+      "address": 50334016,
+      "kind": "data"
+    },
+    "gAuthoredRampObjectDefinition": {
+      "address": 139482576,
+      "kind": "data"
+    },
+    "gAuthoredRampBackgroundDefinition": {
+      "address": 143613704,
+      "kind": "data"
+    },
+    "gAuthoredRampAuxiliarySequence": {
+      "address": 143971996,
+      "kind": "data"
+    },
+    "gAuthoredRampFirstPaletteSequence": {
+      "address": 143965656,
+      "kind": "data"
+    },
+    "gAuthoredRampSecondPaletteSequence": {
+      "address": 143965620,
+      "kind": "data"
+    },
+    "gAuthoredRampStageSequence": {
+      "address": 138033104,
+      "kind": "data"
+    },
+    "gAuthoredRampPaletteFillDestination": {
+      "address": 50346272,
+      "kind": "data"
+    }
+  }
+}

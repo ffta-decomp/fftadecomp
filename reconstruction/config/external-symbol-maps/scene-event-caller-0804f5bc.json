@@ -1,0 +1,69 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "clear_bytes": {
+      "address": 137811128,
+      "kind": "data"
+    },
+    "copy_bytes": {
+      "address": 137811132,
+      "kind": "data"
+    },
+    "fill_bytes": {
+      "address": 137811136,
+      "kind": "data"
+    },
+    "descriptor_template": {
+      "address": 137967512,
+      "kind": "data"
+    },
+    "milestone_ids": {
+      "address": 139632356,
+      "kind": "data"
+    },
+    "display_state": {
+      "address": 50333872,
+      "kind": "data"
+    },
+    "GetSelectedFlagMilestoneCount": {
+      "address": 135064877,
+      "kind": "thumb"
+    },
+    "AllocateBytes": {
+      "address": 134241065,
+      "kind": "thumb"
+    },
+    "GetGameFlag": {
+      "address": 135042369,
+      "kind": "thumb"
+    },
+    "NormalizeMenuDescriptor": {
+      "address": 134298449,
+      "kind": "thumb"
+    },
+    "GetTileOffset": {
+      "address": 134308257,
+      "kind": "thumb"
+    },
+    "InitializeWindow": {
+      "address": 134313105,
+      "kind": "thumb"
+    },
+    "ApplyWindowEdges": {
+      "address": 134298493,
+      "kind": "thumb"
+    },
+    "AnimateWindow": {
+      "address": 134311057,
+      "kind": "thumb"
+    },
+    "RegisterMenuTask": {
+      "address": 134256885,
+      "kind": "thumb"
+    },
+    "MilestoneMenuCallback": {
+      "address": 134543673,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,2 @@
+.global ReadAudioCommandParameter
+.thumb_set ReadAudioCommandParameter, 0x8144961

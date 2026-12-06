@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "BattleWorkspaceActivationCell": {
+      "address": 33616952,
+      "kind": "data"
+    },
+    "BindWorkspaceUnit_080294E4": {
+      "address": 134386917,
+      "kind": "thumb"
+    }
+  }
+}

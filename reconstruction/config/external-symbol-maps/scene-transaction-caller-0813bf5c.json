@@ -1,0 +1,77 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gPhase": {
+      "address": 33616784,
+      "kind": "data"
+    },
+    "gLocalFlag": {
+      "address": 50341900,
+      "kind": "data"
+    },
+    "gTask": {
+      "address": 33616800,
+      "kind": "data"
+    },
+    "gTaskData": {
+      "address": 33616824,
+      "kind": "data"
+    },
+    "gTaskWork": {
+      "address": 33616820,
+      "kind": "data"
+    },
+    "CallbackA": {
+      "address": 135512301,
+      "kind": "thumb"
+    },
+    "CallbackB": {
+      "address": 135519029,
+      "kind": "thumb"
+    },
+    "Setup": {
+      "address": 135512165,
+      "kind": "thumb"
+    },
+    "InitTask": {
+      "address": 134244989,
+      "kind": "thumb"
+    },
+    "SetTaskCallback": {
+      "address": 134245085,
+      "kind": "thumb"
+    },
+    "PollTask": {
+      "address": 134244853,
+      "kind": "thumb"
+    },
+    "GetGameFlag": {
+      "address": 135042369,
+      "kind": "thumb"
+    },
+    "TriggerEvent": {
+      "address": 134257405,
+      "kind": "thumb"
+    },
+    "ContinueEvent": {
+      "address": 134258641,
+      "kind": "thumb"
+    },
+    "Teardown": {
+      "address": 135512233,
+      "kind": "thumb"
+    },
+    "CheckCompletion": {
+      "address": 134232413,
+      "kind": "thumb"
+    },
+    "FinishMode": {
+      "address": 134232345,
+      "kind": "thumb"
+    },
+    "ChangeMode": {
+      "address": 134232265,
+      "kind": "thumb"
+    }
+  }
+}

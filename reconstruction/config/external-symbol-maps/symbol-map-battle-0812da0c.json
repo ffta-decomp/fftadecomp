@@ -1,0 +1,29 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gActionList49": {
+      "address": 138052722,
+      "kind": "data"
+    },
+    "gActionList65": {
+      "address": 138052684,
+      "kind": "data"
+    },
+    "MatchTargetList": {
+      "address": 135451685,
+      "kind": "thumb"
+    },
+    "CheckActionPositions": {
+      "address": 135451101,
+      "kind": "thumb"
+    },
+    "ReadTargetKind": {
+      "address": 135058701,
+      "kind": "thumb"
+    },
+    "CoreContinuation_0012C8DC": {
+      "address": 135448797,
+      "kind": "thumb"
+    }
+  }
+}

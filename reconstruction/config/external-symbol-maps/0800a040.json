@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gRamBase": {
+      "address": 33554432,
+      "kind": "data"
+    },
+    "EvaluateMissionEventByte": {
+      "address": 134439761,
+      "kind": "thumb"
+    },
+    "ForwardMissionRecord": {
+      "address": 134257689,
+      "kind": "thumb"
+    }
+  }
+}

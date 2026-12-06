@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gSceneFrameAddress": {
+      "address": 33616976,
+      "kind": "data"
+    },
+    "gLiveSelection": {
+      "address": 33562832,
+      "kind": "data"
+    },
+    "CommitSceneSelection": {
+      "address": 134635593,
+      "kind": "thumb"
+    }
+  }
+}

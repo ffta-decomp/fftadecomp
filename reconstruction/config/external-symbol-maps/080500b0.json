@@ -1,0 +1,65 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gTextState": {
+      "address": 33562832,
+      "kind": "data"
+    },
+    "gTextChannel": {
+      "address": 50333872,
+      "kind": "data"
+    },
+    "TextIds": {
+      "address": 139632356,
+      "kind": "data"
+    },
+    "TextDefaults": {
+      "address": 139814896,
+      "kind": "data"
+    },
+    "QueryTextSelection": {
+      "address": 134546157,
+      "kind": "thumb"
+    },
+    "ClearTextDestination": {
+      "address": 134298249,
+      "kind": "thumb"
+    },
+    "AllocateText": {
+      "address": 134241065,
+      "kind": "thumb"
+    },
+    "ComposeFixedText": {
+      "address": 134299293,
+      "kind": "thumb"
+    },
+    "CopyTextName": {
+      "address": 134319141,
+      "kind": "thumb"
+    },
+    "RenderText": {
+      "address": 134304017,
+      "kind": "thumb"
+    },
+    "ReleaseText": {
+      "address": 134241089,
+      "kind": "thumb"
+    },
+    "DrawTextNumber": {
+      "address": 134544885,
+      "kind": "thumb"
+    },
+    "DrawPanelNumber": {
+      "address": 134545337,
+      "kind": "thumb"
+    },
+    "QueryTextTransfer": {
+      "address": 134531725,
+      "kind": "thumb"
+    },
+    "ScheduleTextTransfer": {
+      "address": 134220717,
+      "kind": "thumb"
+    }
+  }
+}

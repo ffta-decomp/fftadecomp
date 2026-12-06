@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "QuerySourceHeight": {
+      "address": 134847517,
+      "kind": "thumb"
+    },
+    "QueryTargetHeight": {
+      "address": 134335513,
+      "kind": "thumb"
+    },
+    "SelectContext": {
+      "address": 134874565,
+      "kind": "thumb"
+    }
+  }
+}

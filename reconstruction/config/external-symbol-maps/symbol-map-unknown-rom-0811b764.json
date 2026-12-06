@@ -1,0 +1,85 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gOpeningDescriptor": {
+      "address": 138046132,
+      "kind": "data"
+    },
+    "gPaletteShadow": {
+      "address": 50346272,
+      "kind": "data"
+    },
+    "gPositionRecord": {
+      "address": 143609140,
+      "kind": "data"
+    },
+    "gPaletteSequence": {
+      "address": 143968112,
+      "kind": "data"
+    },
+    "gAuxiliarySequence": {
+      "address": 143971996,
+      "kind": "data"
+    },
+    "gObjectSequence": {
+      "address": 138046156,
+      "kind": "data"
+    },
+    "gDisplayShadow": {
+      "address": 50334016,
+      "kind": "data"
+    },
+    "CreateManagedTaskChild": {
+      "address": 135101041,
+      "kind": "thumb"
+    },
+    "CpuSet": {
+      "address": 135534701,
+      "kind": "thumb"
+    },
+    "RestoreSceneStage": {
+      "address": 135083481,
+      "kind": "thumb"
+    },
+    "PollManagedTaskChild": {
+      "address": 135101117,
+      "kind": "thumb"
+    },
+    "ConfigureBackgroundRecord": {
+      "address": 135098913,
+      "kind": "thumb"
+    },
+    "CreatePaletteTask": {
+      "address": 135087877,
+      "kind": "thumb"
+    },
+    "CreateAuxiliaryTask": {
+      "address": 135085725,
+      "kind": "thumb"
+    },
+    "CreateDefinitionObject": {
+      "address": 135108821,
+      "kind": "thumb"
+    },
+    "PollAuxiliary": {
+      "address": 135085833,
+      "kind": "thumb"
+    },
+    "PollPalette": {
+      "address": 135087989,
+      "kind": "thumb"
+    },
+    "ReadDisplayMaskWord": {
+      "address": 134231465,
+      "kind": "thumb"
+    },
+    "SetSceneMode": {
+      "address": 135084737,
+      "kind": "thumb"
+    },
+    "PollDefinitionObject": {
+      "address": 135109477,
+      "kind": "thumb"
+    }
+  }
+}

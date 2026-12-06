@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "StoreTileSequence": {
+      "address": 134392993,
+      "kind": "thumb"
+    }
+  }
+}

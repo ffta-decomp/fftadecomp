@@ -1,0 +1,105 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "StateRule01": {
+      "address": 135059709,
+      "kind": "thumb"
+    },
+    "StateRule02": {
+      "address": 135060213,
+      "kind": "thumb"
+    },
+    "StateRule03": {
+      "address": 135060237,
+      "kind": "thumb"
+    },
+    "StateRule04": {
+      "address": 135059661,
+      "kind": "thumb"
+    },
+    "StateRule05": {
+      "address": 135059685,
+      "kind": "thumb"
+    },
+    "StateRule06": {
+      "address": 135059733,
+      "kind": "thumb"
+    },
+    "StateRule07": {
+      "address": 135060261,
+      "kind": "thumb"
+    },
+    "StateRule08": {
+      "address": 135059853,
+      "kind": "thumb"
+    },
+    "StateRule09": {
+      "address": 135060285,
+      "kind": "thumb"
+    },
+    "StateRule10": {
+      "address": 135060333,
+      "kind": "thumb"
+    },
+    "StateRule11": {
+      "address": 135060357,
+      "kind": "thumb"
+    },
+    "StateRule12": {
+      "address": 135060381,
+      "kind": "thumb"
+    },
+    "StateRule13": {
+      "address": 135060405,
+      "kind": "thumb"
+    },
+    "StateRuleShared": {
+      "address": 135060117,
+      "kind": "thumb"
+    },
+    "ReadCounterD9": {
+      "address": 135062441,
+      "kind": "thumb"
+    },
+    "FallbackRule": {
+      "address": 135467057,
+      "kind": "thumb"
+    },
+    "ReadCounterD8": {
+      "address": 135062433,
+      "kind": "thumb"
+    },
+    "StateRule17": {
+      "address": 135059925,
+      "kind": "thumb"
+    },
+    "StateRule18": {
+      "address": 135059949,
+      "kind": "thumb"
+    },
+    "StateRule19": {
+      "address": 135059973,
+      "kind": "thumb"
+    },
+    "StateRule20": {
+      "address": 135060429,
+      "kind": "thumb"
+    },
+    "StateRule21": {
+      "address": 135060045,
+      "kind": "thumb"
+    },
+    "StateRule22": {
+      "address": 135060309,
+      "kind": "thumb"
+    },
+    "StateRule23": {
+      "address": 135037569,
+      "kind": "thumb"
+    },
+    "StateRule24": {
+      "address": 135060645,
+      "kind": "thumb"
+    }
+  }
+}

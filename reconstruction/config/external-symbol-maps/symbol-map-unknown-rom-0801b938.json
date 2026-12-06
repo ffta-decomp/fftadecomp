@@ -1,0 +1,25 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gCoordinateMotion": {
+      "address": 33587008,
+      "kind": "data"
+    },
+    "BiosSquareRoot": {
+      "address": 135534745,
+      "kind": "thumb"
+    },
+    "BiosDivide": {
+      "address": 135534705,
+      "kind": "thumb"
+    },
+    "BiosRemainder": {
+      "address": 135534709,
+      "kind": "thumb"
+    },
+    "InitializeCurve": {
+      "address": 134247885,
+      "kind": "thumb"
+    }
+  }
+}

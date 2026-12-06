@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "CoreConsumer_000CA4F0": {
+      "address": 135046385,
+      "kind": "thumb"
+    }
+  }
+}

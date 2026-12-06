@@ -1,0 +1,93 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "Import_0810D728_Angle": {
+      "address": 135534689,
+      "kind": "thumb"
+    },
+    "Import_0810D728_Root": {
+      "address": 135534745,
+      "kind": "thumb"
+    },
+    "Import_0810D728_Copy": {
+      "address": 135545853,
+      "kind": "thumb"
+    },
+    "Import_0810D728_Sprite": {
+      "address": 135093717,
+      "kind": "thumb"
+    },
+    "Import_0810D728_Mode": {
+      "address": 134287901,
+      "kind": "thumb"
+    },
+    "Import_0810D728_Visible": {
+      "address": 134287709,
+      "kind": "thumb"
+    },
+    "Import_0810D728_Motion": {
+      "address": 135095093,
+      "kind": "thumb"
+    },
+    "Import_0810D728_Started": {
+      "address": 135095241,
+      "kind": "thumb"
+    },
+    "Import_0810D728_Complete": {
+      "address": 135095417,
+      "kind": "thumb"
+    },
+    "Import_0810D728_Stop": {
+      "address": 135093281,
+      "kind": "thumb"
+    },
+    "Import_0810D728_Position": {
+      "address": 134287425,
+      "kind": "thumb"
+    },
+    "Import_0810D728_ChildMode": {
+      "address": 134287785,
+      "kind": "thumb"
+    },
+    "Import_0810D728_Activate": {
+      "address": 134287769,
+      "kind": "thumb"
+    },
+    "Import_0810D728_Tick": {
+      "address": 135095601,
+      "kind": "thumb"
+    },
+    "Import_0810D728_PollAll": {
+      "address": 135094053,
+      "kind": "thumb"
+    },
+    "Import_0810D728_Destroy": {
+      "address": 134288425,
+      "kind": "thumb"
+    },
+    "Import_0810D728_SpawnTimes": {
+      "address": 138029344,
+      "kind": "data"
+    },
+    "Import_0810D728_Bytes0850873C": {
+      "address": 139495228,
+      "kind": "data"
+    },
+    "Import_0810D728_Bytes08149F24": {
+      "address": 135569188,
+      "kind": "data"
+    },
+    "Import_0810D728_Bytes08149F27": {
+      "address": 135569191,
+      "kind": "data"
+    },
+    "Import_0810D728_Bytes08149F2A": {
+      "address": 135569194,
+      "kind": "data"
+    },
+    "Import_0810D728_Bytes08149F2D": {
+      "address": 135569197,
+      "kind": "data"
+    }
+  }
+}

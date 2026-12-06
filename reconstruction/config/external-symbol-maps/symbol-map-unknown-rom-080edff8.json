@@ -1,0 +1,73 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gPositionSequence": {
+      "address": 137991608,
+      "kind": "data"
+    },
+    "gResource": {
+      "address": 143609728,
+      "kind": "data"
+    },
+    "gPalette": {
+      "address": 143955904,
+      "kind": "data"
+    },
+    "gAuxiliary": {
+      "address": 143971996,
+      "kind": "data"
+    },
+    "gRecordSequence": {
+      "address": 137991680,
+      "kind": "data"
+    },
+    "gStageSequence": {
+      "address": 137991700,
+      "kind": "data"
+    },
+    "ResolveRecordPosition": {
+      "address": 135124809,
+      "kind": "thumb"
+    },
+    "CreatePositioned": {
+      "address": 135094425,
+      "kind": "thumb"
+    },
+    "LoadPositionedResource": {
+      "address": 135098913,
+      "kind": "thumb"
+    },
+    "CreatePalette": {
+      "address": 135087877,
+      "kind": "thumb"
+    },
+    "CreateAuxiliary": {
+      "address": 135085725,
+      "kind": "thumb"
+    },
+    "CreateRecordEffect": {
+      "address": 135122917,
+      "kind": "thumb"
+    },
+    "CreateStage": {
+      "address": 135134605,
+      "kind": "thumb"
+    },
+    "PollPositioned": {
+      "address": 135094581,
+      "kind": "thumb"
+    },
+    "PollAuxiliary": {
+      "address": 135085833,
+      "kind": "thumb"
+    },
+    "PollPalette": {
+      "address": 135087989,
+      "kind": "thumb"
+    },
+    "PollRecordEffect": {
+      "address": 135117405,
+      "kind": "thumb"
+    }
+  }
+}

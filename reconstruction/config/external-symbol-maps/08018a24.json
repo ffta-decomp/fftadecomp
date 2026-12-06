@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gNativeDialogWindow": {
+      "address": 33591696,
+      "kind": "data"
+    },
+    "RefreshNativeWindowFrame": {
+      "address": 134312321,
+      "kind": "thumb"
+    },
+    "TransferNativeWindowRectangle": {
+      "address": 134305705,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "AppendBattleRecordAddress_0809AC20": {
+      "address": 134851617,
+      "kind": "thumb"
+    },
+    "VisitBattleOwnerWord_0809ABE8": {
+      "address": 134851561,
+      "kind": "thumb"
+    },
+    "TraverseBattleCaptureList_080C7CC0": {
+      "address": 135036097,
+      "kind": "thumb"
+    }
+  }
+}

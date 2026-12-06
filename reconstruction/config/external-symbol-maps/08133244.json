@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ApplyEquipmentSelectionEffect": {
+      "address": 135475805,
+      "kind": "thumb"
+    }
+  }
+}

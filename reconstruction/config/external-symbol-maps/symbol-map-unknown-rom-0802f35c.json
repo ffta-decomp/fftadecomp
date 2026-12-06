@@ -1,0 +1,21 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "PairContext": {
+      "address": 33616964,
+      "kind": "data"
+    },
+    "IndicatorAsset": {
+      "address": 137959290,
+      "kind": "data"
+    },
+    "Call_08017FE8": {
+      "address": 134316009,
+      "kind": "thumb"
+    },
+    "Call_08001CF0": {
+      "address": 134225137,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ResolveDialogRecordLocation_08019A50": {
+      "address": 134322769,
+      "kind": "thumb"
+    },
+    "InitializeDialogRecordObject_0801174C": {
+      "address": 134289229,
+      "kind": "thumb"
+    },
+    "SetDialogOutputFlags_0801339C": {
+      "address": 134296477,
+      "kind": "thumb"
+    }
+  }
+}

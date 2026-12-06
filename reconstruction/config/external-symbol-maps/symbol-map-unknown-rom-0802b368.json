@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "SetNativeShopIndicatorTags": {
+      "address": 134311453,
+      "kind": "thumb"
+    },
+    "BindNativeShopIndicatorResource": {
+      "address": 134311501,
+      "kind": "thumb"
+    }
+  }
+}

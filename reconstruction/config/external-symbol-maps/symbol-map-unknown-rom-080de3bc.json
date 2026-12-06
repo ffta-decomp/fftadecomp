@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ApplyActorFlagMasks": {
+      "address": 134849905,
+      "kind": "thumb"
+    }
+  }
+}

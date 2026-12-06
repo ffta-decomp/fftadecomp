@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "SetPanelTextValue": {
+      "address": 134313225,
+      "kind": "thumb"
+    },
+    "ConfigurePanelChild": {
+      "address": 134315289,
+      "kind": "thumb"
+    },
+    "RegisterPanelCallback": {
+      "address": 134256885,
+      "kind": "thumb"
+    }
+  }
+}

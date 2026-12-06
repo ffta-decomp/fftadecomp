@@ -1,0 +1,33 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gMenuContext": {
+      "address": 50341912,
+      "kind": "data"
+    },
+    "ResetSelectionPlaceholder": {
+      "address": 134315965,
+      "kind": "thumb"
+    },
+    "SetSelection": {
+      "address": 134315953,
+      "kind": "thumb"
+    },
+    "ResolveMenuSelection": {
+      "address": 134314857,
+      "kind": "thumb"
+    },
+    "ApplyPanelDirection": {
+      "address": 134314117,
+      "kind": "thumb"
+    },
+    "SetMenuRowStyle": {
+      "address": 134745961,
+      "kind": "thumb"
+    },
+    "RefreshSlotContent": {
+      "address": 134755749,
+      "kind": "thumb"
+    }
+  }
+}

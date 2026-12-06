@@ -1,0 +1,25 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gNeighborOffsetBanks": {
+      "address": 137975108,
+      "kind": "data"
+    },
+    "gNeighborOffsetCounts": {
+      "address": 137975112,
+      "kind": "data"
+    },
+    "ReadMapCellPrimaryByte": {
+      "address": 134335513,
+      "kind": "thumb"
+    },
+    "IsBattleGridCellPopulated": {
+      "address": 134335613,
+      "kind": "thumb"
+    },
+    "AreBattleGridCoordinatesWithin16": {
+      "address": 134335869,
+      "kind": "thumb"
+    }
+  }
+}

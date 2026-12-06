@@ -1,0 +1,69 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "GetSceneCamera": {
+      "address": 134342385,
+      "kind": "thumb"
+    },
+    "InitSceneRecordIterator": {
+      "address": 134288949,
+      "kind": "thumb"
+    },
+    "NextSceneRecordNode": {
+      "address": 134289041,
+      "kind": "thumb"
+    },
+    "IsDirectSceneRecord": {
+      "address": 134287577,
+      "kind": "thumb"
+    },
+    "GetSceneDrawRecord": {
+      "address": 134287341,
+      "kind": "thumb"
+    },
+    "ProjectSceneRecord": {
+      "address": 134334853,
+      "kind": "thumb"
+    },
+    "SubmitSceneSprite": {
+      "address": 134225717,
+      "kind": "thumb"
+    },
+    "SubmitSceneAffine": {
+      "address": 134224033,
+      "kind": "thumb"
+    },
+    "SetSceneObjectPosition": {
+      "address": 134803405,
+      "kind": "thumb"
+    },
+    "SceneObjectResource": {
+      "address": 137969720,
+      "kind": "data"
+    },
+    "SceneObjectAttributes": {
+      "address": 137969716,
+      "kind": "data"
+    },
+    "SceneObjectDimensions": {
+      "address": 137969740,
+      "kind": "data"
+    },
+    "SceneObjectRotation": {
+      "address": 137969728,
+      "kind": "data"
+    },
+    "_call_via_r2": {
+      "address": 135537229,
+      "kind": "thumb"
+    },
+    "_call_via_r3": {
+      "address": 135537233,
+      "kind": "thumb"
+    },
+    "_call_via_r4": {
+      "address": 135537237,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gNativeTextCopy": {
+      "address": 137811132,
+      "kind": "data"
+    },
+    "gReplacementText": {
+      "address": 33585328,
+      "kind": "data"
+    },
+    "_call_via_r3": {
+      "address": 135537233,
+      "kind": "thumb"
+    },
+    "RetailCall_08013BEC": {
+      "address": 134298605,
+      "kind": "thumb"
+    },
+    "RetailCall_08013C20": {
+      "address": 134298657,
+      "kind": "thumb"
+    }
+  }
+}

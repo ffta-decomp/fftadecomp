@@ -1,0 +1,41 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gSelectionRuntimeWords": {
+      "address": 50333872,
+      "kind": "data"
+    },
+    "gNativeMenuRoot": {
+      "address": 33616972,
+      "kind": "data"
+    },
+    "GetManagedSelectionTileOffset": {
+      "address": 134314909,
+      "kind": "thumb"
+    },
+    "ClearManagedSelectionTextCells": {
+      "address": 134298249,
+      "kind": "thumb"
+    },
+    "GetManagedSelectionIndex": {
+      "address": 134314857,
+      "kind": "thumb"
+    },
+    "GetNativeMenuRowText": {
+      "address": 134610233,
+      "kind": "thumb"
+    },
+    "PrepareNativeMenuRowGraphic": {
+      "address": 134610601,
+      "kind": "thumb"
+    },
+    "ProcessEncodedTextStream": {
+      "address": 134304017,
+      "kind": "thumb"
+    },
+    "FinishNativeMenuRow": {
+      "address": 134610929,
+      "kind": "thumb"
+    }
+  }
+}

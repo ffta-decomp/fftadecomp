@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "AllocateRecordGroup": {
+      "address": 134359105,
+      "kind": "thumb"
+    },
+    "InitializeRecordGroup": {
+      "address": 135029453,
+      "kind": "thumb"
+    }
+  }
+}

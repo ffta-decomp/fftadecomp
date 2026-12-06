@@ -1,0 +1,21 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "CompactRosterSlots": {
+      "address": 134779325,
+      "kind": "thumb"
+    },
+    "RosterDisplay": {
+      "address": 50341912,
+      "kind": "data"
+    },
+    "RosterStorage": {
+      "address": 33554432,
+      "kind": "data"
+    },
+    "SortRosterPairs": {
+      "address": 134774169,
+      "kind": "thumb"
+    }
+  }
+}

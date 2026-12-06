@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ProcessBattleRecordsWithBuffer": {
+      "address": 134845153,
+      "kind": "thumb"
+    },
+    "gPrimaryBattleRecordBuffer": {
+      "address": 33554432,
+      "kind": "data"
+    }
+  }
+}

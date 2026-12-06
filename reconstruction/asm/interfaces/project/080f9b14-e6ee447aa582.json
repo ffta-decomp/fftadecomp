@@ -1,0 +1,221 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "SetDefinitionResourceCoordinates": {
+      "address": 134285269,
+      "kind": "thumb"
+    },
+    "SetDefinitionLinked": {
+      "address": 134285445,
+      "kind": "thumb"
+    },
+    "ReadResourceCoordinates": {
+      "address": 134287425,
+      "kind": "thumb"
+    },
+    "SetDefinitionObjectSortKey": {
+      "address": 134287449,
+      "kind": "thumb"
+    },
+    "SetDefinitionObjectOption": {
+      "address": 134287641,
+      "kind": "thumb"
+    },
+    "SetDefinitionAlternateOption": {
+      "address": 134287649,
+      "kind": "thumb"
+    },
+    "GetDefinitionOption": {
+      "address": 134287657,
+      "kind": "thumb"
+    },
+    "GetDefinitionAlternateOption": {
+      "address": 134287665,
+      "kind": "thumb"
+    },
+    "SetDefinitionHidden": {
+      "address": 134287709,
+      "kind": "thumb"
+    },
+    "SetDefinitionFlag8": {
+      "address": 134287785,
+      "kind": "thumb"
+    },
+    "RemoveDefinitionResource": {
+      "address": 134288425,
+      "kind": "thumb"
+    },
+    "ChooseBattleDisplacementDirection": {
+      "address": 134862525,
+      "kind": "thumb"
+    },
+    "CopyCountedPaletteGroupsToShadow": {
+      "address": 135087569,
+      "kind": "thumb"
+    },
+    "FinishDefinitionTransition": {
+      "address": 135093281,
+      "kind": "thumb"
+    },
+    "CreateDefinitionResource": {
+      "address": 135093889,
+      "kind": "thumb"
+    },
+    "ReleaseDefinitionResourceArray": {
+      "address": 135094133,
+      "kind": "thumb"
+    },
+    "CreateDefinitionTransition": {
+      "address": 135094841,
+      "kind": "thumb"
+    },
+    "CreatePointTransition": {
+      "address": 135094917,
+      "kind": "thumb"
+    },
+    "IsDefinitionTransitionReady": {
+      "address": 135095241,
+      "kind": "thumb"
+    },
+    "IsDefinitionTransitionAtEnd": {
+      "address": 135095417,
+      "kind": "thumb"
+    },
+    "PollAndReleaseDefinitionTransition": {
+      "address": 135095601,
+      "kind": "thumb"
+    },
+    "BindDefinitionTransitionOutput": {
+      "address": 135095709,
+      "kind": "thumb"
+    },
+    "IsDefinitionEffectReady": {
+      "address": 135105357,
+      "kind": "thumb"
+    },
+    "ProjectRecordCoordinates": {
+      "address": 135105405,
+      "kind": "thumb"
+    },
+    "QueryRecordPositionBoundary": {
+      "address": 135105749,
+      "kind": "thumb"
+    },
+    "ReleaseActorMotion": {
+      "address": 135117393,
+      "kind": "thumb"
+    },
+    "ReadActorSignedDirection": {
+      "address": 135117961,
+      "kind": "thumb"
+    },
+    "SetDefinitionActorByte31": {
+      "address": 135117969,
+      "kind": "thumb"
+    },
+    "CopyDefinitionRecordCoordinates": {
+      "address": 135118173,
+      "kind": "thumb"
+    },
+    "SetDefinitionRecordFlag": {
+      "address": 135118517,
+      "kind": "thumb"
+    },
+    "CreateRecordDefinition": {
+      "address": 135119693,
+      "kind": "thumb"
+    },
+    "AttachRecordDefinition": {
+      "address": 135119893,
+      "kind": "thumb"
+    },
+    "GetRecordNestedPointer": {
+      "address": 135124093,
+      "kind": "thumb"
+    },
+    "ReadContinuationRecordField18": {
+      "address": 135124105,
+      "kind": "thumb"
+    },
+    "CreateActorMotion": {
+      "address": 135126889,
+      "kind": "thumb"
+    },
+    "ApplyDefinitionRecordCurrentValue": {
+      "address": 135127309,
+      "kind": "thumb"
+    },
+    "PollDefinitionRecordHandles": {
+      "address": 135127537,
+      "kind": "thumb"
+    },
+    "ApplyMappedActorDefaultAction": {
+      "address": 135127869,
+      "kind": "thumb"
+    },
+    "SelectActorFlag256": {
+      "address": 135127997,
+      "kind": "thumb"
+    },
+    "CreateActorContinuation": {
+      "address": 135128309,
+      "kind": "thumb"
+    },
+    "CreateDefinitionStageTask": {
+      "address": 135134605,
+      "kind": "thumb"
+    },
+    "BiosDivide": {
+      "address": 135534705,
+      "kind": "thumb"
+    },
+    "BiosSquareRoot": {
+      "address": 135534745,
+      "kind": "thumb"
+    },
+    "CopyBytes": {
+      "address": 135545853,
+      "kind": "thumb"
+    },
+    "gAbilityMotionDelays": {
+      "address": 138004470,
+      "kind": "data"
+    },
+    "gAbilityPointDelays": {
+      "address": 138004464,
+      "kind": "data"
+    },
+    "gAbilityLandingDelays": {
+      "address": 138004476,
+      "kind": "data"
+    },
+    "gAbilityDirectionMap": {
+      "address": 135568748,
+      "kind": "data"
+    },
+    "gAbilityStageSequence": {
+      "address": 138004432,
+      "kind": "data"
+    },
+    "gAbilityInitialActorSequence": {
+      "address": 138004424,
+      "kind": "data"
+    },
+    "gAbilityFinalActorSequence": {
+      "address": 138004428,
+      "kind": "data"
+    },
+    "gAbilityDefaultEffectDefinitions": {
+      "address": 139465128,
+      "kind": "data"
+    },
+    "gAbilityAlternateEffectDefinitions": {
+      "address": 139490340,
+      "kind": "data"
+    },
+    "gAbilityAlternateEffectPalette": {
+      "address": 143570352,
+      "kind": "data"
+    }
+  }
+}

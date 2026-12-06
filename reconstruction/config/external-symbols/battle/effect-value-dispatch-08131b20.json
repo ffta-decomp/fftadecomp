@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "Import_08131B20_ValueContext": {
+      "address": 33616880,
+      "kind": "data"
+    },
+    "Import_08131B20_ValueCallbacks": {
+      "address": 138053368,
+      "kind": "data"
+    }
+  }
+}

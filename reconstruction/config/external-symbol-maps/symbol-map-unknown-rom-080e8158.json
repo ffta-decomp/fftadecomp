@@ -1,0 +1,113 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ResolveRecord": {
+      "address": 135124809,
+      "kind": "thumb"
+    },
+    "ActorPredicate": {
+      "address": 135124797,
+      "kind": "thumb"
+    },
+    "PositionGraphic": {
+      "address": 135088637,
+      "kind": "thumb"
+    },
+    "CreateGraphic": {
+      "address": 135088997,
+      "kind": "thumb"
+    },
+    "LayerMask": {
+      "address": 134231465,
+      "kind": "thumb"
+    },
+    "DisplayShadow": {
+      "address": 50334016,
+      "kind": "data"
+    },
+    "CreateEffect": {
+      "address": 135094425,
+      "kind": "thumb"
+    },
+    "CreateScript": {
+      "address": 135085725,
+      "kind": "thumb"
+    },
+    "CreateDelayedScript": {
+      "address": 135087909,
+      "kind": "thumb"
+    },
+    "CreateDefinition": {
+      "address": 135122917,
+      "kind": "thumb"
+    },
+    "CreateContinuation": {
+      "address": 135134605,
+      "kind": "thumb"
+    },
+    "PollGraphic": {
+      "address": 135089453,
+      "kind": "thumb"
+    },
+    "PollEffect": {
+      "address": 135094581,
+      "kind": "thumb"
+    },
+    "PollScript": {
+      "address": 135085833,
+      "kind": "thumb"
+    },
+    "PollDelayedScript": {
+      "address": 135087989,
+      "kind": "thumb"
+    },
+    "PollDefinition": {
+      "address": 135117405,
+      "kind": "thumb"
+    },
+    "GraphicYOffset": {
+      "address": 137985900,
+      "kind": "data"
+    },
+    "GraphicTiles": {
+      "address": 137985864,
+      "kind": "data"
+    },
+    "GraphicAssets": {
+      "address": 137985852,
+      "kind": "data"
+    },
+    "EffectSequences": {
+      "address": 137985836,
+      "kind": "data"
+    },
+    "ScriptSequences": {
+      "address": 137985888,
+      "kind": "data"
+    },
+    "DelayedSequences": {
+      "address": 137985872,
+      "kind": "data"
+    },
+    "ContinuationSequences": {
+      "address": 137985968,
+      "kind": "data"
+    },
+    "EffectModes": {
+      "address": 137985848,
+      "kind": "data"
+    },
+    "DelayedTimes": {
+      "address": 137985884,
+      "kind": "data"
+    },
+    "DefinitionTimes": {
+      "address": 137985932,
+      "kind": "data"
+    },
+    "DefinitionSequence": {
+      "address": 137985912,
+      "kind": "data"
+    }
+  }
+}

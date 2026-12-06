@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "LoadItemIconGraphic": {
+      "address": 135051649,
+      "kind": "thumb"
+    },
+    "NextManagedTaskTransferRequest": {
+      "address": 135084793,
+      "kind": "thumb"
+    },
+    "QueueDmaCopy16": {
+      "address": 134220441,
+      "kind": "thumb"
+    }
+  }
+}

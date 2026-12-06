@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "SelectUnitWithField27Bit12": {
+      "address": 134851389,
+      "kind": "thumb"
+    },
+    "VisitContextUnitRecords": {
+      "address": 134846529,
+      "kind": "thumb"
+    }
+  }
+}

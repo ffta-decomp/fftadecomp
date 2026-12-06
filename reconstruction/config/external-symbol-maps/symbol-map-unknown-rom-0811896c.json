@@ -1,0 +1,25 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gAuthoredCallbacks": {
+      "address": 138043592,
+      "kind": "data"
+    },
+    "gAuthoredPayloadSizes": {
+      "address": 138043612,
+      "kind": "data"
+    },
+    "RetailCall_08005b6c": {
+      "address": 134241133,
+      "kind": "thumb"
+    },
+    "RetailCall_080d38b4": {
+      "address": 135084213,
+      "kind": "thumb"
+    },
+    "RetailCall_080e051c": {
+      "address": 135136541,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gNativeJobMenuOwner": {
+      "address": 50341912,
+      "kind": "data"
+    },
+    "gNativeJobMenuBuffers": {
+      "address": 50341696,
+      "kind": "data"
+    },
+    "gNativeJobMenuDisplays": {
+      "address": 50334176,
+      "kind": "data"
+    },
+    "RetailCall_0808a268": {
+      "address": 134783593,
+      "kind": "thumb"
+    },
+    "RetailCall_0808b8e4": {
+      "address": 134789349,
+      "kind": "thumb"
+    },
+    "RetailCall_0808b858": {
+      "address": 134789209,
+      "kind": "thumb"
+    },
+    "RetailCall_0814186c": {
+      "address": 135534701,
+      "kind": "thumb"
+    },
+    "RetailCall_0808b7c0": {
+      "address": 134789057,
+      "kind": "thumb"
+    }
+  }
+}

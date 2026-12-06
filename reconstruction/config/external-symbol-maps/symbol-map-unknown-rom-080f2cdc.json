@@ -1,0 +1,85 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gPositionSequence": {
+      "address": 137996416,
+      "kind": "data"
+    },
+    "gResource": {
+      "address": 143609500,
+      "kind": "data"
+    },
+    "gAuxiliary": {
+      "address": 143973228,
+      "kind": "data"
+    },
+    "gPalette7": {
+      "address": 143964436,
+      "kind": "data"
+    },
+    "gPalette8First": {
+      "address": 143967528,
+      "kind": "data"
+    },
+    "gPalette8Second": {
+      "address": 143967608,
+      "kind": "data"
+    },
+    "gPaletteDefault": {
+      "address": 143967268,
+      "kind": "data"
+    },
+    "gPaletteCommon": {
+      "address": 143964516,
+      "kind": "data"
+    },
+    "gStage9": {
+      "address": 137996512,
+      "kind": "data"
+    },
+    "gStageDefault": {
+      "address": 137996504,
+      "kind": "data"
+    },
+    "gDisplayControl": {
+      "address": 50334016,
+      "kind": "data"
+    },
+    "CreatePositioned": {
+      "address": 135094425,
+      "kind": "thumb"
+    },
+    "LoadPositionedResource": {
+      "address": 135098913,
+      "kind": "thumb"
+    },
+    "CreateAuxiliary": {
+      "address": 135085725,
+      "kind": "thumb"
+    },
+    "CreatePalette": {
+      "address": 135087877,
+      "kind": "thumb"
+    },
+    "CreateStage": {
+      "address": 135134605,
+      "kind": "thumb"
+    },
+    "PollPositioned": {
+      "address": 135094581,
+      "kind": "thumb"
+    },
+    "PollAuxiliary": {
+      "address": 135085833,
+      "kind": "thumb"
+    },
+    "PollPalettes": {
+      "address": 135088349,
+      "kind": "thumb"
+    },
+    "GetLayerMask": {
+      "address": 134231465,
+      "kind": "thumb"
+    }
+  }
+}

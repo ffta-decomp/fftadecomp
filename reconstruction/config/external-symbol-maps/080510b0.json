@@ -1,0 +1,189 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "RetailCall_08006adc": {
+      "address": 134245085,
+      "kind": "thumb"
+    },
+    "RetailCall_08006b5c": {
+      "address": 134245213,
+      "kind": "thumb"
+    },
+    "RetailCall_08011860": {
+      "address": 134289505,
+      "kind": "thumb"
+    },
+    "RetailCall_08013390": {
+      "address": 134296465,
+      "kind": "thumb"
+    },
+    "RetailCall_08013434": {
+      "address": 134296629,
+      "kind": "thumb"
+    },
+    "RetailCall_08015d58": {
+      "address": 134307161,
+      "kind": "thumb"
+    },
+    "RetailCall_08016210": {
+      "address": 134308369,
+      "kind": "thumb"
+    },
+    "RetailCall_08016234": {
+      "address": 134308405,
+      "kind": "thumb"
+    },
+    "RetailCall_08017180": {
+      "address": 134312321,
+      "kind": "thumb"
+    },
+    "RetailCall_08017ad8": {
+      "address": 134314713,
+      "kind": "thumb"
+    },
+    "RetailCall_08017af4": {
+      "address": 134314741,
+      "kind": "thumb"
+    },
+    "RetailCall_08017b50": {
+      "address": 134314833,
+      "kind": "thumb"
+    },
+    "RetailCall_08017d18": {
+      "address": 134315289,
+      "kind": "thumb"
+    },
+    "RetailCall_08019ae4": {
+      "address": 134322917,
+      "kind": "thumb"
+    },
+    "RetailCall_08029f7c": {
+      "address": 134389629,
+      "kind": "thumb"
+    },
+    "RetailCall_0802a1fc": {
+      "address": 134390269,
+      "kind": "thumb"
+    },
+    "RetailCall_0802a290": {
+      "address": 134390417,
+      "kind": "thumb"
+    },
+    "RetailCall_0802a2c0": {
+      "address": 134390465,
+      "kind": "thumb"
+    },
+    "RetailCall_0802a370": {
+      "address": 134390641,
+      "kind": "thumb"
+    },
+    "RetailCall_0802a4b4": {
+      "address": 134390965,
+      "kind": "thumb"
+    },
+    "RetailCall_0802a534": {
+      "address": 134391093,
+      "kind": "thumb"
+    },
+    "RetailCall_0802b048": {
+      "address": 134393929,
+      "kind": "thumb"
+    },
+    "RetailCall_0802b368": {
+      "address": 134394729,
+      "kind": "thumb"
+    },
+    "RetailCall_0802b53c": {
+      "address": 134395197,
+      "kind": "thumb"
+    },
+    "RetailCall_0802b548": {
+      "address": 134395209,
+      "kind": "thumb"
+    },
+    "RetailCall_0802b554": {
+      "address": 134395221,
+      "kind": "thumb"
+    },
+    "RetailCall_0802b56c": {
+      "address": 134395245,
+      "kind": "thumb"
+    },
+    "RetailCall_0802b590": {
+      "address": 134395281,
+      "kind": "thumb"
+    },
+    "RetailCall_0802b59c": {
+      "address": 134395293,
+      "kind": "thumb"
+    },
+    "RetailCall_080535e8": {
+      "address": 134559209,
+      "kind": "thumb"
+    },
+    "RetailCall_08053648": {
+      "address": 134559305,
+      "kind": "thumb"
+    },
+    "RetailCall_080c9540": {
+      "address": 135042369,
+      "kind": "thumb"
+    },
+    "RetailCall_080c9574": {
+      "address": 135042421,
+      "kind": "thumb"
+    },
+    "RetailCall_080cb27c": {
+      "address": 135049853,
+      "kind": "thumb"
+    },
+    "Child_08051db4": {
+      "address": 134553013,
+      "kind": "thumb"
+    },
+    "Callback_08017e80": {
+      "address": 134315649,
+      "kind": "thumb"
+    },
+    "Callback_08051084": {
+      "address": 134549637,
+      "kind": "thumb"
+    },
+    "Callback_08051d50": {
+      "address": 134552913,
+      "kind": "thumb"
+    },
+    "Scene": {
+      "address": 33616936,
+      "kind": "data"
+    },
+    "Input": {
+      "address": 50331648,
+      "kind": "data"
+    },
+    "Gfx": {
+      "address": 50333872,
+      "kind": "data"
+    },
+    "Game": {
+      "address": 33554432,
+      "kind": "data"
+    },
+    "RenderState": {
+      "address": 50334096,
+      "kind": "data"
+    },
+    "Assets": {
+      "address": 139814896,
+      "kind": "data"
+    },
+    "Messages": {
+      "address": 139632958,
+      "kind": "data"
+    },
+    "Selection": {
+      "address": 137967600,
+      "kind": "data"
+    }
+  }
+}

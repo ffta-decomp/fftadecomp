@@ -1,0 +1,33 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "Unit": {
+      "address": 135419257,
+      "kind": "thumb"
+    },
+    "Registry": {
+      "address": 134835581,
+      "kind": "thumb"
+    },
+    "Actor": {
+      "address": 134845793,
+      "kind": "thumb"
+    },
+    "Prepare": {
+      "address": 135423845,
+      "kind": "thumb"
+    },
+    "Flag": {
+      "address": 135562753,
+      "kind": "thumb"
+    },
+    "Slot": {
+      "address": 135404697,
+      "kind": "thumb"
+    },
+    "Value": {
+      "address": 134357561,
+      "kind": "thumb"
+    }
+  }
+}

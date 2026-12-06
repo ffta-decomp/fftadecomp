@@ -1,0 +1,33 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "IsChoiceCoordinateEligible": {
+      "address": 134848433,
+      "kind": "thumb"
+    },
+    "DivideChoiceSum": {
+      "address": 135538361,
+      "kind": "thumb"
+    },
+    "ChoiceSignedRemainder": {
+      "address": 135539025,
+      "kind": "thumb"
+    },
+    "ReadRandomValue": {
+      "address": 134227973,
+      "kind": "thumb"
+    },
+    "AllocateChoiceMemory": {
+      "address": 134359105,
+      "kind": "thumb"
+    },
+    "ReleaseChoiceMemory": {
+      "address": 134359125,
+      "kind": "thumb"
+    },
+    "__divsi3": {
+      "address": 135538361,
+      "kind": "thumb"
+    }
+  }
+}

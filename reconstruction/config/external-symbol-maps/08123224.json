@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "InstantiateSceneDescriptor": {
+      "address": 135418949,
+      "kind": "thumb"
+    }
+  }
+}

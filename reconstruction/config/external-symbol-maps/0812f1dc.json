@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ReadRandomValue": {
+      "address": 134227973,
+      "kind": "thumb"
+    },
+    "__modsi3": {
+      "address": 135539025,
+      "kind": "thumb"
+    }
+  }
+}

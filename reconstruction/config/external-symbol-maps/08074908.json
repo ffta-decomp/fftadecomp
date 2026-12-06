@@ -1,0 +1,61 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gEquipmentMenuOwner": {
+      "address": 50341912,
+      "kind": "data"
+    },
+    "gEquipmentDisplay": {
+      "address": 50334176,
+      "kind": "data"
+    },
+    "gItemTextRows": {
+      "address": 139579776,
+      "kind": "data"
+    },
+    "gItemNames": {
+      "address": 139617920,
+      "kind": "data"
+    },
+    "ClearPreviewArea": {
+      "address": 134308677,
+      "kind": "thumb"
+    },
+    "FillPreviewArea": {
+      "address": 134309217,
+      "kind": "thumb"
+    },
+    "ResolvePreviewTilemap": {
+      "address": 134789349,
+      "kind": "thumb"
+    },
+    "DecodePreviewResource": {
+      "address": 134317349,
+      "kind": "thumb"
+    },
+    "TransferPreviewResource": {
+      "address": 134436473,
+      "kind": "thumb"
+    },
+    "ReadItemPreviewVariant": {
+      "address": 135051677,
+      "kind": "thumb"
+    },
+    "DecodeItemPreview": {
+      "address": 135051649,
+      "kind": "thumb"
+    },
+    "CopyItemPreview": {
+      "address": 135534701,
+      "kind": "thumb"
+    },
+    "DrawPreviewTiles": {
+      "address": 134779465,
+      "kind": "thumb"
+    },
+    "DrawPreviewName": {
+      "address": 134781613,
+      "kind": "thumb"
+    }
+  }
+}

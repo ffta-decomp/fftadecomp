@@ -1,0 +1,21 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ClearFirstWord": {
+      "address": 134246797,
+      "kind": "thumb"
+    },
+    "FreeGlobalPoolBytes": {
+      "address": 134359125,
+      "kind": "thumb"
+    },
+    "gSceneTaskPool": {
+      "address": 33642948,
+      "kind": "data"
+    },
+    "gSceneTaskPoolBacking": {
+      "address": 33642952,
+      "kind": "data"
+    }
+  }
+}

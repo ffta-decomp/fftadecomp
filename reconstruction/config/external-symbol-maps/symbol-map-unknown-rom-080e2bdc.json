@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ReadRecordField20": {
+      "address": 134241197,
+      "kind": "thumb"
+    }
+  }
+}

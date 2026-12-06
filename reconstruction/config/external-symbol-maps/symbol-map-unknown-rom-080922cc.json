@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ProjectBattlePoint": {
+      "address": 134334745,
+      "kind": "thumb"
+    },
+    "ReadCurrentCoordinates": {
+      "address": 134342385,
+      "kind": "thumb"
+    },
+    "BiosArcTan2": {
+      "address": 135534689,
+      "kind": "thumb"
+    }
+  }
+}

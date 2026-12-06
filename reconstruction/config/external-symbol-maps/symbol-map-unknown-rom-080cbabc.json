@@ -1,0 +1,33 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "PairPaletteGameState": {
+      "address": 33554432,
+      "kind": "data"
+    },
+    "PairVariantTwoPalettesLow": {
+      "address": 138521696,
+      "kind": "data"
+    },
+    "PairVariantTwoPalettesHigh": {
+      "address": 138522208,
+      "kind": "data"
+    },
+    "PairVariantOnePalettesLow": {
+      "address": 138524480,
+      "kind": "data"
+    },
+    "PairVariantOnePalettesHigh": {
+      "address": 138524992,
+      "kind": "data"
+    },
+    "PairDefaultPalettesLow": {
+      "address": 138518880,
+      "kind": "data"
+    },
+    "PairDefaultPalettesHigh": {
+      "address": 138519392,
+      "kind": "data"
+    }
+  }
+}

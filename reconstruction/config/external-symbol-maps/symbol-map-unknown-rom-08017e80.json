@@ -1,0 +1,25 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "SelectionPhaseDrawingState": {
+      "address": 33562832,
+      "kind": "data"
+    },
+    "SelectionPhasePlainSprite": {
+      "address": 139573850,
+      "kind": "data"
+    },
+    "SelectionPhaseTransformedSprite": {
+      "address": 139573842,
+      "kind": "data"
+    },
+    "SubmitSelectionPhasePlain": {
+      "address": 134225325,
+      "kind": "thumb"
+    },
+    "SubmitSelectionPhaseTransformed": {
+      "address": 134225137,
+      "kind": "thumb"
+    }
+  }
+}

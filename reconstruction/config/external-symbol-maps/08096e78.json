@@ -1,0 +1,45 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gBattleFrameContext": {
+      "address": 33617064,
+      "kind": "data"
+    },
+    "gBattleFrameOptionalActor": {
+      "address": 33617072,
+      "kind": "data"
+    },
+    "gBattleFrameInput": {
+      "address": 33616784,
+      "kind": "data"
+    },
+    "gBattleFrameMovement": {
+      "address": 33616812,
+      "kind": "data"
+    },
+    "ResetBattleFrameCounters": {
+      "address": 135563313,
+      "kind": "thumb"
+    },
+    "AdvanceExistingBattlePhase": {
+      "address": 134817669,
+      "kind": "thumb"
+    },
+    "UpdateExistingBattleFrameDisplay": {
+      "address": 134991981,
+      "kind": "thumb"
+    },
+    "UpdateExistingBattleFrameOverlay": {
+      "address": 134911189,
+      "kind": "thumb"
+    },
+    "UpdateExistingOptionalActor": {
+      "address": 134849525,
+      "kind": "thumb"
+    },
+    "UpdateExistingBattleMovement": {
+      "address": 134367253,
+      "kind": "thumb"
+    }
+  }
+}

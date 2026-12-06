@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gSaveRestoreContext": {
+      "address": 50341848,
+      "kind": "data"
+    },
+    "RetailCall_0814186C": {
+      "address": 135534701,
+      "kind": "thumb"
+    },
+    "RetailCall_08015110": {
+      "address": 134304017,
+      "kind": "thumb"
+    }
+  }
+}

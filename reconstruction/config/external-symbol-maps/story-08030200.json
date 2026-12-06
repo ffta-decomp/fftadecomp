@@ -1,0 +1,209 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "RetailCall_080038c8": {
+      "address": 134232265,
+      "kind": "thumb"
+    },
+    "RetailCall_080038e8": {
+      "address": 134232297,
+      "kind": "thumb"
+    },
+    "RetailCall_08003900": {
+      "address": 134232321,
+      "kind": "thumb"
+    },
+    "RetailCall_080069f4": {
+      "address": 134244853,
+      "kind": "thumb"
+    },
+    "RetailCall_08006a7c": {
+      "address": 134244989,
+      "kind": "thumb"
+    },
+    "RetailCall_08006adc": {
+      "address": 134245085,
+      "kind": "thumb"
+    },
+    "RetailCall_08006b5c": {
+      "address": 134245213,
+      "kind": "thumb"
+    },
+    "RetailCall_080070c8": {
+      "address": 134246601,
+      "kind": "thumb"
+    },
+    "RetailCall_08007138": {
+      "address": 134246713,
+      "kind": "thumb"
+    },
+    "RetailCall_0800718c": {
+      "address": 134246797,
+      "kind": "thumb"
+    },
+    "RetailCall_08009afc": {
+      "address": 134257405,
+      "kind": "thumb"
+    },
+    "RetailCall_08030088": {
+      "address": 134414473,
+      "kind": "thumb"
+    },
+    "RetailCall_08030168": {
+      "address": 134414697,
+      "kind": "thumb"
+    },
+    "RetailCall_08030e50": {
+      "address": 134418001,
+      "kind": "thumb"
+    },
+    "RetailCall_08031060": {
+      "address": 134418529,
+      "kind": "thumb"
+    },
+    "RetailCall_08031264": {
+      "address": 134419045,
+      "kind": "thumb"
+    },
+    "RetailCall_080312a8": {
+      "address": 134419113,
+      "kind": "thumb"
+    },
+    "RetailCall_080312cc": {
+      "address": 134419149,
+      "kind": "thumb"
+    },
+    "RetailCall_08031348": {
+      "address": 134419273,
+      "kind": "thumb"
+    },
+    "RetailCall_08031698": {
+      "address": 134420121,
+      "kind": "thumb"
+    },
+    "RetailCall_080316d0": {
+      "address": 134420177,
+      "kind": "thumb"
+    },
+    "RetailCall_08031714": {
+      "address": 134420245,
+      "kind": "thumb"
+    },
+    "RetailCall_08034e34": {
+      "address": 134434357,
+      "kind": "thumb"
+    },
+    "RetailCall_08036034": {
+      "address": 134438965,
+      "kind": "thumb"
+    },
+    "RetailCall_0804bddc": {
+      "address": 134528477,
+      "kind": "thumb"
+    },
+    "RetailCall_0804c834": {
+      "address": 134531125,
+      "kind": "thumb"
+    },
+    "RetailCall_080c9574": {
+      "address": 135042421,
+      "kind": "thumb"
+    },
+    "RetailCall_080c95a8": {
+      "address": 135042473,
+      "kind": "thumb"
+    },
+    "RetailCall_080d1e70": {
+      "address": 135077489,
+      "kind": "thumb"
+    },
+    "RetailCall_080d2de0": {
+      "address": 135081441,
+      "kind": "thumb"
+    },
+    "RetailCall_08137b20": {
+      "address": 135494433,
+      "kind": "thumb"
+    },
+    "RetailCall_08141708": {
+      "address": 135534345,
+      "kind": "thumb"
+    },
+    "RetailCall_08141748": {
+      "address": 135534409,
+      "kind": "thumb"
+    },
+    "Callback_0803155c": {
+      "address": 134419805,
+      "kind": "thumb"
+    },
+    "Callback_0808b288": {
+      "address": 134787721,
+      "kind": "thumb"
+    },
+    "Callback_0803197c": {
+      "address": 134420861,
+      "kind": "thumb"
+    },
+    "Context": {
+      "address": 50341904,
+      "kind": "data"
+    },
+    "Task": {
+      "address": 50341664,
+      "kind": "data"
+    },
+    "TaskGraphics": {
+      "address": 50334128,
+      "kind": "data"
+    },
+    "TaskData": {
+      "address": 50335432,
+      "kind": "data"
+    },
+    "Callbacks": {
+      "address": 50333824,
+      "kind": "data"
+    },
+    "Preview": {
+      "address": 50335280,
+      "kind": "data"
+    },
+    "MissionDefinitions": {
+      "address": 139832908,
+      "kind": "data"
+    },
+    "MessageState": {
+      "address": 33562832,
+      "kind": "data"
+    },
+    "PoolStorage": {
+      "address": 33616784,
+      "kind": "data"
+    },
+    "Pool": {
+      "address": 33616780,
+      "kind": "data"
+    },
+    "StateBuffer": {
+      "address": 50341752,
+      "kind": "data"
+    },
+    "Offered": {
+      "address": 50341876,
+      "kind": "data"
+    },
+    "StateSize": {
+      "address": 50335316,
+      "kind": "data"
+    },
+    "Next": {
+      "address": 33616776,
+      "kind": "data"
+    },
+    "Following": {
+      "address": 33616777,
+      "kind": "data"
+    }
+  }
+}

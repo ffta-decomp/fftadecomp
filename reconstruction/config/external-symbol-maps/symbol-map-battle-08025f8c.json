@@ -1,0 +1,21 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "BattleChoice": {
+      "address": 33616952,
+      "kind": "data"
+    },
+    "UnitStateECBit0": {
+      "address": 135060405,
+      "kind": "thumb"
+    },
+    "UnitStateE9HasBit0": {
+      "address": 135059805,
+      "kind": "thumb"
+    },
+    "IsAbilityAvailable": {
+      "address": 135058785,
+      "kind": "thumb"
+    }
+  }
+}

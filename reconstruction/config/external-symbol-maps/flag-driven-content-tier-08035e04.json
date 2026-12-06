@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "Import_08035E04_ContextPointer": {
+      "address": 50341904,
+      "kind": "data"
+    },
+    "Import_08035E04_RegenerateTierContent": {
+      "address": 135053109,
+      "kind": "thumb"
+    }
+  }
+}

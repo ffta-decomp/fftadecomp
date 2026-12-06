@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gPendingFlow": {
+      "address": 33682756,
+      "kind": "data"
+    },
+    "ReadSelectionTaskCounter": {
+      "address": 134537697,
+      "kind": "thumb"
+    }
+  }
+}

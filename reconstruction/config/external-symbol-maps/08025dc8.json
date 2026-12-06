@@ -1,0 +1,57 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "SetManagedControllerData": {
+      "address": 134308369,
+      "kind": "thumb"
+    },
+    "GetManagedSelectionVisibleCount": {
+      "address": 134314833,
+      "kind": "thumb"
+    },
+    "AdjustManagedSavedSelection": {
+      "address": 134372629,
+      "kind": "thumb"
+    },
+    "SetManagedSelectionListFlags": {
+      "address": 134313441,
+      "kind": "thumb"
+    },
+    "QueryManagedSelectionIndex": {
+      "address": 134314857,
+      "kind": "thumb"
+    },
+    "BindManagedSelectionRowCallback": {
+      "address": 134314693,
+      "kind": "thumb"
+    },
+    "RenderManagedSelectionRow": {
+      "address": 134372181,
+      "kind": "thumb"
+    },
+    "RefreshManagedSelectionList": {
+      "address": 134314713,
+      "kind": "thumb"
+    },
+    "SetManagedSelectionRowAttribute": {
+      "address": 134314741,
+      "kind": "thumb"
+    },
+    "BindManagedControllerCallbacks": {
+      "address": 134307161,
+      "kind": "thumb"
+    },
+    "SetManagedWidgetRow": {
+      "address": 134315953,
+      "kind": "thumb"
+    },
+    "SetManagedWidgetMode": {
+      "address": 134315289,
+      "kind": "thumb"
+    },
+    "FinalizeManagedController": {
+      "address": 134308405,
+      "kind": "thumb"
+    }
+  }
+}

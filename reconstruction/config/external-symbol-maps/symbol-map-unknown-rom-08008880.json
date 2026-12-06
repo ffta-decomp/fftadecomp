@@ -1,0 +1,21 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "SavedOptionsContext": {
+      "address": 33591688,
+      "kind": "data"
+    },
+    "InitializeSavedOptionCells": {
+      "address": 134252761,
+      "kind": "thumb"
+    },
+    "AdvanceSavedOptionMenu": {
+      "address": 134252885,
+      "kind": "thumb"
+    },
+    "ReleaseSavedOptionMenu": {
+      "address": 134252857,
+      "kind": "thumb"
+    }
+  }
+}

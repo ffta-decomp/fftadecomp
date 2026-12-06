@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gSceneRequest": {
+      "address": 33616784,
+      "kind": "data"
+    },
+    "GetSceneTask": {
+      "address": 134403885,
+      "kind": "thumb"
+    },
+    "RequestSceneTaskClose": {
+      "address": 134403845,
+      "kind": "thumb"
+    }
+  }
+}

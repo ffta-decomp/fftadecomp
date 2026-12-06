@@ -1,0 +1,53 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gSceneContext": {
+      "address": 50341904,
+      "kind": "data"
+    },
+    "gTextScratch": {
+      "address": 33569968,
+      "kind": "data"
+    },
+    "gPopupResources": {
+      "address": 50334176,
+      "kind": "data"
+    },
+    "gDisplayControl": {
+      "address": 50341696,
+      "kind": "data"
+    },
+    "ConfigurePopup": {
+      "address": 134783593,
+      "kind": "thumb"
+    },
+    "CopyTiles": {
+      "address": 135534701,
+      "kind": "thumb"
+    },
+    "DrawPopupResource": {
+      "address": 134308677,
+      "kind": "thumb"
+    },
+    "DrawPopupFrame": {
+      "address": 134309217,
+      "kind": "thumb"
+    },
+    "GetPanelBuffer": {
+      "address": 134789349,
+      "kind": "thumb"
+    },
+    "FillPanelBuffer": {
+      "address": 134789057,
+      "kind": "thumb"
+    },
+    "ResolveTextBuffer": {
+      "address": 134317349,
+      "kind": "thumb"
+    },
+    "SubmitPanelText": {
+      "address": 134436473,
+      "kind": "thumb"
+    }
+  }
+}

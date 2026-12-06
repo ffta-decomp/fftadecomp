@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gLinkResultFlow": {
+      "address": 33616976,
+      "kind": "data"
+    },
+    "ClearActiveObjectFlag38": {
+      "address": 134296421,
+      "kind": "thumb"
+    }
+  }
+}

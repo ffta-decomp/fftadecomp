@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ApplyActorMotionState": {
+      "address": 134841197,
+      "kind": "thumb"
+    },
+    "ApplyActorFlagMasks": {
+      "address": 134849905,
+      "kind": "thumb"
+    },
+    "RefreshActorPresentation": {
+      "address": 134849841,
+      "kind": "thumb"
+    }
+  }
+}

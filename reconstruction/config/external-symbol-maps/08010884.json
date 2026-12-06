@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ReconcileDefinitionResource": {
+      "address": 134284741,
+      "kind": "thumb"
+    }
+  }
+}

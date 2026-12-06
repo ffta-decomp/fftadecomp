@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "GetRecordPointer": {
+      "address": 134907917,
+      "kind": "thumb"
+    },
+    "QueryPositionBoundary": {
+      "address": 135103761,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "SceneScriptRecordTable": {
+      "address": 144808304,
+      "kind": "data"
+    }
+  }
+}

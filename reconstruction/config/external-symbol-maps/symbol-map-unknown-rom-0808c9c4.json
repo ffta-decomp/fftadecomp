@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "NativeLayerCell": {
+      "address": 134789349,
+      "kind": "thumb"
+    },
+    "WriteNativeTilePairs": {
+      "address": 134789057,
+      "kind": "thumb"
+    },
+    "WriteNativeTileSequence": {
+      "address": 134789133,
+      "kind": "thumb"
+    }
+  }
+}

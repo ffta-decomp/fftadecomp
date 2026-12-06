@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "CalculateAlternateAmount": {
+      "address": 135464905,
+      "kind": "thumb"
+    }
+  }
+}

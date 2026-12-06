@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ConfigureTransitionFlags": {
+      "address": 135562953,
+      "kind": "thumb"
+    },
+    "QueueTransition": {
+      "address": 135562753,
+      "kind": "thumb"
+    }
+  }
+}

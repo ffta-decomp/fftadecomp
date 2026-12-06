@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "AdvanceBattlePositionRecord": {
+      "address": 134909981,
+      "kind": "thumb"
+    },
+    "AppendTransformedSpritesToOamBank48": {
+      "address": 134225137,
+      "kind": "thumb"
+    }
+  }
+}

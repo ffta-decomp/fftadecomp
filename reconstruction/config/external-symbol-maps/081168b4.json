@@ -1,0 +1,117 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "CreateDefinitionEffectTask": {
+      "address": 135136249,
+      "kind": "thumb"
+    },
+    "ReadDefinitionTargetRowCount": {
+      "address": 135124117,
+      "kind": "thumb"
+    },
+    "GetSelectedDefinitionRecord": {
+      "address": 135124149,
+      "kind": "thumb"
+    },
+    "RefreshActorCurrentDirection": {
+      "address": 135127657,
+      "kind": "thumb"
+    },
+    "FinishDefinitionSequence": {
+      "address": 135084213,
+      "kind": "thumb"
+    },
+    "PollDefinitionEffectTask": {
+      "address": 135136733,
+      "kind": "thumb"
+    },
+    "ConfigureDefinitionRecordResource": {
+      "address": 135098913,
+      "kind": "thumb"
+    },
+    "CreateDefinitionAuxiliaryTask": {
+      "address": 135085725,
+      "kind": "thumb"
+    },
+    "CreateDefinitionPaletteTask": {
+      "address": 135087877,
+      "kind": "thumb"
+    },
+    "CreateDefinitionStageTask": {
+      "address": 135134605,
+      "kind": "thumb"
+    },
+    "CreateTaskInCurrentGroup": {
+      "address": 134241133,
+      "kind": "thumb"
+    },
+    "PollDefinitionAuxiliary": {
+      "address": 135085833,
+      "kind": "thumb"
+    },
+    "ReadDisplayHighMaskWord": {
+      "address": 134231465,
+      "kind": "thumb"
+    },
+    "PollDefinitionPalette": {
+      "address": 135087989,
+      "kind": "thumb"
+    },
+    "PollAndReleaseDefinitionChild": {
+      "address": 135136541,
+      "kind": "thumb"
+    },
+    "GetDefinitionTargetRecord": {
+      "address": 135124133,
+      "kind": "thumb"
+    },
+    "ReadOptionalDefinitionObjectCell": {
+      "address": 135124165,
+      "kind": "thumb"
+    },
+    "ApplyDefinitionCoordinateRectangle": {
+      "address": 135116857,
+      "kind": "thumb"
+    },
+    "ReadDefinitionReadiness": {
+      "address": 135105357,
+      "kind": "thumb"
+    },
+    "PollAndReleaseChildArray": {
+      "address": 135117497,
+      "kind": "thumb"
+    },
+    "CreateDefinitionMotionTask": {
+      "address": 135122917,
+      "kind": "thumb"
+    },
+    "gOpeningSequence": {
+      "address": 138034740,
+      "kind": "data"
+    },
+    "gResourceRecord": {
+      "address": 143614936,
+      "kind": "data"
+    },
+    "gAuxiliarySequence": {
+      "address": 143973604,
+      "kind": "data"
+    },
+    "gPaletteSequence": {
+      "address": 143967348,
+      "kind": "data"
+    },
+    "gStageSequence": {
+      "address": 138038392,
+      "kind": "data"
+    },
+    "gMotionRow": {
+      "address": 138038372,
+      "kind": "data"
+    },
+    "AdvanceUninitializedPartialChild": {
+      "address": 135357717,
+      "kind": "thumb"
+    }
+  }
+}

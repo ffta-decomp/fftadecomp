@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gSceneRoot": {
+      "address": 33642956,
+      "kind": "data"
+    },
+    "RemoveTaskSubtree": {
+      "address": 134240421,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "DivideUnsigned": {
+      "address": 135539377,
+      "kind": "thumb"
+    },
+    "ApplyEffectMode": {
+      "address": 135448797,
+      "kind": "thumb"
+    }
+  }
+}

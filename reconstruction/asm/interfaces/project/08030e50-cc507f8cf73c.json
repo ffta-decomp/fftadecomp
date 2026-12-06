@@ -1,0 +1,57 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "g_state_03002810": {
+      "kind": "data",
+      "address": 50341904
+    },
+    "data_03003860": {
+      "kind": "data",
+      "address": 50346080
+    },
+    "data_03000E60": {
+      "kind": "data",
+      "address": 50335328
+    },
+    "data_03000E80": {
+      "kind": "data",
+      "address": 50335360
+    },
+    "data_030008B0": {
+      "kind": "data",
+      "address": 50333872
+    },
+    "data_03000990": {
+      "kind": "data",
+      "address": 50334096
+    },
+    "g_control_flags_03000940": {
+      "kind": "data",
+      "address": 50334016
+    },
+    "data_06005000": {
+      "kind": "data",
+      "address": 100683776
+    },
+    "data_06006000": {
+      "kind": "data",
+      "address": 100687872
+    },
+    "data_06007000": {
+      "kind": "data",
+      "address": 100691968
+    },
+    "data_06007800": {
+      "kind": "data",
+      "address": 100694016
+    },
+    "data_06008000": {
+      "kind": "data",
+      "address": 100696064
+    },
+    "func_0814186C": {
+      "kind": "thumb",
+      "address": 135534701
+    }
+  }
+}

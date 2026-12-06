@@ -1,0 +1,21 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gLayer2": {
+      "address": 50333872,
+      "kind": "data"
+    },
+    "gLayer3": {
+      "address": 50334096,
+      "kind": "data"
+    },
+    "TakeUnitTaskRingRecord": {
+      "address": 134396425,
+      "kind": "thumb"
+    },
+    "QueueTileRectangle": {
+      "address": 134220717,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "DisplayShadow": {
+      "address": 50334016,
+      "kind": "data"
+    },
+    "SetupScene": {
+      "address": 135098913,
+      "kind": "thumb"
+    },
+    "ChannelMask": {
+      "address": 134231505,
+      "kind": "thumb"
+    },
+    "LayerMask": {
+      "address": 134231465,
+      "kind": "thumb"
+    },
+    "InitCurve": {
+      "address": 135136777,
+      "kind": "thumb"
+    },
+    "TickCurve": {
+      "address": 135136845,
+      "kind": "thumb"
+    },
+    "CurveDone": {
+      "address": 135136913,
+      "kind": "thumb"
+    },
+    "CreateWave": {
+      "address": 135113605,
+      "kind": "thumb"
+    },
+    "SetWaveFlag": {
+      "address": 135109545,
+      "kind": "thumb"
+    },
+    "SetWavePosition": {
+      "address": 135113793,
+      "kind": "thumb"
+    },
+    "PollWave": {
+      "address": 135109477,
+      "kind": "thumb"
+    },
+    "CreateScript": {
+      "address": 135085725,
+      "kind": "thumb"
+    },
+    "PollScript": {
+      "address": 135085833,
+      "kind": "thumb"
+    }
+  }
+}

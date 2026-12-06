@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "RefreshMenuContent": {
+      "address": 134644453,
+      "kind": "thumb"
+    },
+    "PublishAssociatedSelection": {
+      "address": 134638633,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "func_0800DEC0": {
+      "address": 134274753,
+      "kind": "thumb"
+    }
+  }
+}

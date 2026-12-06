@@ -1,0 +1,29 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ReadLayers": {
+      "address": 134342161,
+      "kind": "thumb"
+    },
+    "CreateTimedChild": {
+      "address": 135108509,
+      "kind": "thumb"
+    },
+    "ConfigureTimedChild": {
+      "address": 135108685,
+      "kind": "thumb"
+    },
+    "BeginChildClose": {
+      "address": 135109433,
+      "kind": "thumb"
+    },
+    "CloseChild": {
+      "address": 135109465,
+      "kind": "thumb"
+    },
+    "MarkScrollDirty": {
+      "address": 134330489,
+      "kind": "thumb"
+    }
+  }
+}

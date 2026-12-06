@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gNativePanelState": {
+      "address": 50341912,
+      "kind": "data"
+    },
+    "gNativeRecordControl": {
+      "address": 50335280,
+      "kind": "data"
+    },
+    "SetNativeRecordBytePair": {
+      "address": 134530953,
+      "kind": "thumb"
+    }
+  }
+}

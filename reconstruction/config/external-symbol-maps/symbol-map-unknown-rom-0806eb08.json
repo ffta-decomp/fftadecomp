@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "MenuContext": {
+      "address": 33616936,
+      "kind": "data"
+    },
+    "CueAsset": {
+      "address": 137968384,
+      "kind": "data"
+    },
+    "RetailCall_08001f34": {
+      "address": 134225717,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gSceneFrameAddress": {
+      "address": 33616976,
+      "kind": "data"
+    },
+    "gLiveSelection": {
+      "address": 33562832,
+      "kind": "data"
+    },
+    "gCopyBytesTarget": {
+      "address": 137811132,
+      "kind": "data"
+    },
+    "ResetSelectionState": {
+      "address": 135033441,
+      "kind": "thumb"
+    },
+    "RequestSaveGatedMode": {
+      "address": 135033269,
+      "kind": "thumb"
+    },
+    "_call_via_r3": {
+      "address": 135537233,
+      "kind": "thumb"
+    }
+  }
+}

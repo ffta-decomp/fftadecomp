@@ -1,0 +1,32 @@
+#define ADDRESS_030008B0 0x030008B0
+#define ADDRESS_03000990 0x03000990
+
+#include "ffta/unsigned_types.h"
+typedef signed char s8;
+typedef signed int s32;
+struct NativeShopGridBlock { u8 x,y; u8 unknown02[4]; u16 tiles[80]; };
+struct NativeShopTileSurface { u8 unknown00[20]; u16 *tilemap; };
+extern void CopyNativeShopTileRectangle(void *,s32,s32,const u16 *,u32,u32);
+
+void DrawNativeShopGridBlock(struct NativeShopGridBlock *,u8,u8)
+    __asm__("SceneTaskDependency_0006F050");
+void DrawNativeShopGridBlock(struct NativeShopGridBlock *block,u8 x,u8 y)
+{
+    s32 signed_x;
+    s32 signed_y;
+    u8 row;
+    block->x = x;
+    block->y = y;
+    CopyNativeShopTileRectangle((void *)ADDRESS_030008B0,(s8)block->x,(s8)block->y,block->tiles,10,8);
+    row = 0;
+    signed_y = (s8)y;
+    signed_x = (s8)x;
+    for (; row < 8; row++) {
+        u16 row_offset = (u32)(signed_y + row) << 5;
+        u8 column;
+        for (column = 0; column < 14; column++) {
+            if ((u32)(signed_x + column) <= 31)
+                ((struct NativeShopTileSurface *)ADDRESS_03000990)->tilemap[row_offset + column + signed_x] = 0xC001;
+        }
+    }
+}

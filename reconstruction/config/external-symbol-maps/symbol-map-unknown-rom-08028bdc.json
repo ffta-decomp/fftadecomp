@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "DisplayShadow": {
+      "address": 50334016,
+      "kind": "data"
+    },
+    "Call_0802A2C0": {
+      "address": 134390465,
+      "kind": "thumb"
+    },
+    "Call_0802A370": {
+      "address": 134390641,
+      "kind": "thumb"
+    }
+  }
+}

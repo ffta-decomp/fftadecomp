@@ -1,0 +1,10 @@
+#include "ffta/unsigned_types.h"
+typedef signed int s32;
+typedef struct EffectContext {
+    u8 reserved_0[8];
+    void *unit;
+    u8 reserved_12[26];
+    u16 flags;
+} EffectContext;
+extern void RecordEffectMetadata(EffectContext *context, s32 index);
+extern void SetUnitStateEDBit0(void *unit, u32 value);

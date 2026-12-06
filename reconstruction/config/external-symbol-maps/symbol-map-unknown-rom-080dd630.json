@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "SetRecordControl": {
+      "address": 134863057,
+      "kind": "thumb"
+    }
+  }
+}

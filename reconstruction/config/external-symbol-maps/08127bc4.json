@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "AdvanceUnitCoordinateTransition": {
+      "address": 135428497,
+      "kind": "thumb"
+    },
+    "CreateUnitTransitionTask": {
+      "address": 135404429,
+      "kind": "thumb"
+    }
+  }
+}

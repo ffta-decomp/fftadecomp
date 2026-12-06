@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "AppendCollectedNode": {
+      "address": 135036521,
+      "kind": "thumb"
+    },
+    "TraverseCollectedNodes": {
+      "address": 135036273,
+      "kind": "thumb"
+    }
+  }
+}

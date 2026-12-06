@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "AllocateScratch": {
+      "address": 134359105,
+      "kind": "thumb"
+    },
+    "RetailCall_080b5278": {
+      "address": 134959737,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gRouteEdges": {
+      "address": 137966000,
+      "kind": "data"
+    },
+    "gRouteNodes": {
+      "address": 137961024,
+      "kind": "data"
+    },
+    "gRouteProgress": {
+      "address": 33566296,
+      "kind": "data"
+    }
+  }
+}

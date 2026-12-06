@@ -1,0 +1,189 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "CreateDefinitionEffectTask": {
+      "address": 135136249,
+      "kind": "thumb"
+    },
+    "FinishDefinitionSequence": {
+      "address": 135084213,
+      "kind": "thumb"
+    },
+    "PollDefinitionEffectTask": {
+      "address": 135136733,
+      "kind": "thumb"
+    },
+    "CopyCountedPaletteGroupsToShadow": {
+      "address": 135087569,
+      "kind": "thumb"
+    },
+    "CountDefinitionTargets": {
+      "address": 135104601,
+      "kind": "thumb"
+    },
+    "InitializeCoordinateCurve": {
+      "address": 134247885,
+      "kind": "thumb"
+    },
+    "AdvanceCoordinateCurve": {
+      "address": 134248097,
+      "kind": "thumb"
+    },
+    "ConfigureDefinitionResource": {
+      "address": 135099309,
+      "kind": "thumb"
+    },
+    "ConfigureDefinitionResourceShape": {
+      "address": 135097905,
+      "kind": "thumb"
+    },
+    "CreateDefinitionPaletteTask": {
+      "address": 135087877,
+      "kind": "thumb"
+    },
+    "CreateDefinitionAuxiliaryTask": {
+      "address": 135085725,
+      "kind": "thumb"
+    },
+    "MergeDisplayShadowControlByte": {
+      "address": 134231585,
+      "kind": "thumb"
+    },
+    "CreateDefinitionStageTask": {
+      "address": 135134605,
+      "kind": "thumb"
+    },
+    "PollDefinitionPaletteArray": {
+      "address": 135088349,
+      "kind": "thumb"
+    },
+    "SetDefinitionPaletteHalfword": {
+      "address": 135088073,
+      "kind": "thumb"
+    },
+    "PollDefinitionAuxiliary": {
+      "address": 135085833,
+      "kind": "thumb"
+    },
+    "ReleaseDefinitionPaletteArray": {
+      "address": 135088441,
+      "kind": "thumb"
+    },
+    "ReadDisplayHighMaskWord": {
+      "address": 134231465,
+      "kind": "thumb"
+    },
+    "PlaceDefinitionResource": {
+      "address": 135098913,
+      "kind": "thumb"
+    },
+    "SetDefinitionAuxiliaryBytes": {
+      "address": 135085957,
+      "kind": "thumb"
+    },
+    "CreatePositionedDefinitionTask": {
+      "address": 135094425,
+      "kind": "thumb"
+    },
+    "PollDefinitionPalette": {
+      "address": 135087989,
+      "kind": "thumb"
+    },
+    "PollAndReleasePositionedDefinitionTask": {
+      "address": 135094581,
+      "kind": "thumb"
+    },
+    "PollDefinitionTaskArray": {
+      "address": 135136625,
+      "kind": "thumb"
+    },
+    "GetDefinitionTargetRecord": {
+      "address": 135124133,
+      "kind": "thumb"
+    },
+    "CreateDefinitionTask": {
+      "address": 134241133,
+      "kind": "thumb"
+    },
+    "gOpeningSequence": {
+      "address": 137984044,
+      "kind": "data"
+    },
+    "gSpecialPalette6": {
+      "address": 143565304,
+      "kind": "data"
+    },
+    "gSpecialPalette7": {
+      "address": 143566584,
+      "kind": "data"
+    },
+    "gResource0": {
+      "address": 143609752,
+      "kind": "data"
+    },
+    "gResource1": {
+      "address": 143610844,
+      "kind": "data"
+    },
+    "gPaletteNormal0": {
+      "address": 143954972,
+      "kind": "data"
+    },
+    "gPaletteSpecial0": {
+      "address": 143966344,
+      "kind": "data"
+    },
+    "gAuxiliary0": {
+      "address": 143972572,
+      "kind": "data"
+    },
+    "gStageSequence": {
+      "address": 137984544,
+      "kind": "data"
+    },
+    "gLastPaletteNormal": {
+      "address": 143962016,
+      "kind": "data"
+    },
+    "gLastPaletteSpecial": {
+      "address": 143966396,
+      "kind": "data"
+    },
+    "gFinalPaletteNormal": {
+      "address": 143956016,
+      "kind": "data"
+    },
+    "gFinalPaletteSpecial": {
+      "address": 143966372,
+      "kind": "data"
+    },
+    "gPaletteNormal1": {
+      "address": 143954876,
+      "kind": "data"
+    },
+    "gPaletteSpecial1": {
+      "address": 143966248,
+      "kind": "data"
+    },
+    "gAuxiliary1": {
+      "address": 143971996,
+      "kind": "data"
+    },
+    "gPositionSequence": {
+      "address": 137984128,
+      "kind": "data"
+    },
+    "gChildEntry": {
+      "address": 135165369,
+      "kind": "data"
+    },
+    "gResourceScales": {
+      "address": 137984224,
+      "kind": "data"
+    },
+    "Import_080E76A4_DisplayHalfwords": {
+      "address": 50334016,
+      "kind": "data"
+    }
+  }
+}

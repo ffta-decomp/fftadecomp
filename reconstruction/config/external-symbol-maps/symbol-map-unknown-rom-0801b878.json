@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gSharedUpdateState": {
+      "address": 33587008,
+      "kind": "data"
+    }
+  }
+}

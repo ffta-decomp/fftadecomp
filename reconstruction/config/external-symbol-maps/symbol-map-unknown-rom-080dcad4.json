@@ -1,0 +1,29 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "RequestRecordMode0": {
+      "address": 135123529,
+      "kind": "thumb"
+    },
+    "RequestRecordMode1": {
+      "address": 135123593,
+      "kind": "thumb"
+    },
+    "RequestRecordCommand21": {
+      "address": 135123717,
+      "kind": "thumb"
+    },
+    "RequestRecordCommand": {
+      "address": 135123657,
+      "kind": "thumb"
+    },
+    "DispatchEnabledDefinition": {
+      "address": 135533857,
+      "kind": "thumb"
+    },
+    "RouteDefinitionRequest": {
+      "address": 135533937,
+      "kind": "thumb"
+    }
+  }
+}

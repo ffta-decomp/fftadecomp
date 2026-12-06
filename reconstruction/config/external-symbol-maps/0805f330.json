@@ -1,0 +1,109 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gMissionSelection": {
+      "address": 33616968,
+      "kind": "data"
+    },
+    "gMissionSave": {
+      "address": 33554432,
+      "kind": "data"
+    },
+    "gSceneActive": {
+      "address": 33616784,
+      "kind": "data"
+    },
+    "gRuntimeInterface": {
+      "address": 50333872,
+      "kind": "data"
+    },
+    "gMissionTitle": {
+      "address": 139573874,
+      "kind": "data"
+    },
+    "gMissionSubtitle": {
+      "address": 139573882,
+      "kind": "data"
+    },
+    "gMissionClear": {
+      "address": 137811128,
+      "kind": "data"
+    },
+    "AllocateMissionContext": {
+      "address": 134359105,
+      "kind": "thumb"
+    },
+    "FreeMissionContext": {
+      "address": 134359125,
+      "kind": "thumb"
+    },
+    "ConfigureMissionRuntime": {
+      "address": 134389321,
+      "kind": "thumb"
+    },
+    "InitializeMissionLabel": {
+      "address": 134315945,
+      "kind": "thumb"
+    },
+    "SetupMissionContext": {
+      "address": 134608265,
+      "kind": "thumb"
+    },
+    "StepMissionSelection": {
+      "address": 134599989,
+      "kind": "thumb"
+    },
+    "StepMissionDetails": {
+      "address": 134600581,
+      "kind": "thumb"
+    },
+    "StepMissionTransaction": {
+      "address": 134605481,
+      "kind": "thumb"
+    },
+    "StepMissionConfirmation": {
+      "address": 134606829,
+      "kind": "thumb"
+    },
+    "PollMissionContinuation": {
+      "address": 134607529,
+      "kind": "thumb"
+    },
+    "StepMissionCommit": {
+      "address": 134607665,
+      "kind": "thumb"
+    },
+    "DispatchMissionContinuation": {
+      "address": 134257405,
+      "kind": "thumb"
+    },
+    "CommitMissionContinuation": {
+      "address": 134258641,
+      "kind": "thumb"
+    },
+    "TickMissionInterface": {
+      "address": 134290529,
+      "kind": "thumb"
+    },
+    "_call_via_r2": {
+      "address": 135537229,
+      "kind": "thumb"
+    },
+    "Call_0800A5EC": {
+      "address": 134260205,
+      "kind": "thumb"
+    },
+    "Call_08013364": {
+      "address": 134296421,
+      "kind": "thumb"
+    },
+    "Call_08011860": {
+      "address": 134289505,
+      "kind": "thumb"
+    },
+    "ClearMissionTaskState_0802A2C0": {
+      "address": 134390465,
+      "kind": "thumb"
+    }
+  }
+}

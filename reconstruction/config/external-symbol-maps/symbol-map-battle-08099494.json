@@ -1,0 +1,21 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "CollectContextListPayloadsAt10": {
+      "address": 134847709,
+      "kind": "thumb"
+    },
+    "UnitStateEAHasBit3": {
+      "address": 135060429,
+      "kind": "thumb"
+    },
+    "ReadUnitCounterE6": {
+      "address": 135062545,
+      "kind": "thumb"
+    },
+    "CanBattleUnitTakeTurn": {
+      "address": 135455913,
+      "kind": "thumb"
+    }
+  }
+}

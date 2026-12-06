@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ReadBattleTargetRowCount": {
+      "address": 134907953,
+      "kind": "thumb"
+    }
+  }
+}

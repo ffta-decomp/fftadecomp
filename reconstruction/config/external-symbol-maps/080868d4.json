@@ -1,0 +1,125 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "RetailCall_08002804": {
+      "address": 134227973,
+      "kind": "thumb"
+    },
+    "RetailCall_0801174c": {
+      "address": 134289229,
+      "kind": "thumb"
+    },
+    "RetailCall_08011860": {
+      "address": 134289505,
+      "kind": "thumb"
+    },
+    "RetailCall_08011c60": {
+      "address": 134290529,
+      "kind": "thumb"
+    },
+    "RetailCall_08013210": {
+      "address": 134296081,
+      "kind": "thumb"
+    },
+    "RetailCall_08013364": {
+      "address": 134296421,
+      "kind": "thumb"
+    },
+    "RetailCall_08013380": {
+      "address": 134296449,
+      "kind": "thumb"
+    },
+    "RetailCall_08072130": {
+      "address": 134684977,
+      "kind": "thumb"
+    },
+    "RetailCall_08076420": {
+      "address": 134702113,
+      "kind": "thumb"
+    },
+    "RetailCall_08087b30": {
+      "address": 134773553,
+      "kind": "thumb"
+    },
+    "RetailCall_080c8194": {
+      "address": 135037333,
+      "kind": "thumb"
+    },
+    "RetailCall_080c8c24": {
+      "address": 135040037,
+      "kind": "thumb"
+    },
+    "RetailCall_080c9574": {
+      "address": 135042421,
+      "kind": "thumb"
+    },
+    "RetailCall_08141520": {
+      "address": 135533857,
+      "kind": "thumb"
+    },
+    "RetailCall_08141540": {
+      "address": 135533889,
+      "kind": "thumb"
+    },
+    "RetailCall_0814186c": {
+      "address": 135534701,
+      "kind": "thumb"
+    },
+    "RetailCall_08142950": {
+      "address": 135539025,
+      "kind": "thumb"
+    },
+    "Scene": {
+      "address": 50341912,
+      "kind": "data"
+    },
+    "MessageState": {
+      "address": 33562832,
+      "kind": "data"
+    },
+    "Next": {
+      "address": 33616526,
+      "kind": "data"
+    },
+    "TaskIndex": {
+      "address": 33616527,
+      "kind": "data"
+    },
+    "TaskRecords": {
+      "address": 50334176,
+      "kind": "data"
+    },
+    "Display": {
+      "address": 50334016,
+      "kind": "data"
+    },
+    "DisplayAux": {
+      "address": 50341872,
+      "kind": "data"
+    },
+    "DisplayState": {
+      "address": 50341796,
+      "kind": "data"
+    },
+    "Input": {
+      "address": 50331648,
+      "kind": "data"
+    },
+    "Graphics": {
+      "address": 50334096,
+      "kind": "data"
+    },
+    "Render": {
+      "address": 50333872,
+      "kind": "data"
+    },
+    "PromptGraphics": {
+      "address": 50335360,
+      "kind": "data"
+    },
+    "gUnitDialogScratch_02003CB0": {
+      "address": 33569968,
+      "kind": "data"
+    }
+  }
+}

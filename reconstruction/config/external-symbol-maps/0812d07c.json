@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gItems": {
+      "address": 139579776,
+      "kind": "data"
+    },
+    "CheckActionRule": {
+      "address": 135449445,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gMenuSelection": {
+      "address": 50341904,
+      "kind": "data"
+    },
+    "gMenuKeys": {
+      "address": 50331648,
+      "kind": "data"
+    }
+  }
+}

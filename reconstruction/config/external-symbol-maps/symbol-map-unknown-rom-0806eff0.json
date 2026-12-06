@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "DrawNativeShopStrip": {
+      "address": 134394601,
+      "kind": "thumb"
+    }
+  }
+}

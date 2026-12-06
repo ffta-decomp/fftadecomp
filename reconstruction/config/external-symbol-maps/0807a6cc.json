@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "RetailCall_08141540": {
+      "address": 135533889,
+      "kind": "thumb"
+    },
+    "EquipmentSelectionOwner": {
+      "address": 50341912,
+      "kind": "data"
+    }
+  }
+}

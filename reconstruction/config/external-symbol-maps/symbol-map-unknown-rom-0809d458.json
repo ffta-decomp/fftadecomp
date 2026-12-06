@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "FreeBattleRouteAllocation": {
+      "address": 134359125,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gRequirementItems": {
+      "address": 33554432,
+      "kind": "data"
+    },
+    "gRequirementProgress": {
+      "address": 33554432,
+      "kind": "data"
+    },
+    "ReadMissionRequirementProperty": {
+      "address": 135062749,
+      "kind": "thumb"
+    }
+  }
+}

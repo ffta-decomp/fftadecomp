@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "g_control_flags_03000940": {
+      "address": 50334016,
+      "kind": "data"
+    }
+  }
+}

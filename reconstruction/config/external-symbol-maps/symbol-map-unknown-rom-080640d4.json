@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gExchangeApplication": {
+      "address": 33616976,
+      "kind": "data"
+    },
+    "UpdateExchangeApplication": {
+      "address": 134618965,
+      "kind": "thumb"
+    }
+  }
+}

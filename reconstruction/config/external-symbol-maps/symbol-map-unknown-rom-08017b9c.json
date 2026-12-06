@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "SelectionRowSignedModulo": {
+      "address": 135539025,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "Import_08130FBC_PrefixContext": {
+      "address": 33616880,
+      "kind": "data"
+    },
+    "Import_08130FBC_BattleState": {
+      "address": 33616784,
+      "kind": "data"
+    },
+    "Import_08130FBC_EffectPredicates": {
+      "address": 138053124,
+      "kind": "data"
+    }
+  }
+}

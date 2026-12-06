@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gTargetContext": {
+      "address": 50341904,
+      "kind": "data"
+    },
+    "gTargetFeatures": {
+      "address": 33566296,
+      "kind": "data"
+    }
+  }
+}

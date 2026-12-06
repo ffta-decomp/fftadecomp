@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ApplyBattleListFlagUpdate": {
+      "address": 134357321,
+      "kind": "thumb"
+    },
+    "VisitBattleFlagNodes": {
+      "address": 135036097,
+      "kind": "thumb"
+    }
+  }
+}

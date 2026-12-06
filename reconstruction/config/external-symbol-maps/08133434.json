@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "RecordEffectMetadata": {
+      "address": 135470549,
+      "kind": "thumb"
+    },
+    "SetUnitStateEDBit0": {
+      "address": 135062149,
+      "kind": "thumb"
+    }
+  }
+}

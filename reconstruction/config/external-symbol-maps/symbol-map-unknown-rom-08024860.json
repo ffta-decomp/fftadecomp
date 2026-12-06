@@ -1,0 +1,37 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ReadDefinitionReadiness": {
+      "address": 134331825,
+      "kind": "thumb"
+    },
+    "ReadMapCellPrimaryByte": {
+      "address": 134335513,
+      "kind": "thumb"
+    },
+    "ProjectBattlePoint": {
+      "address": 134334745,
+      "kind": "thumb"
+    },
+    "ReadCurrentCoordinates": {
+      "address": 134342385,
+      "kind": "thumb"
+    },
+    "SetCurrentCoordinates": {
+      "address": 134342113,
+      "kind": "thumb"
+    },
+    "SnapBattleMovementView": {
+      "address": 134367781,
+      "kind": "thumb"
+    },
+    "DrawBattleMovementView": {
+      "address": 134369849,
+      "kind": "thumb"
+    },
+    "DivideSigned": {
+      "address": 135538361,
+      "kind": "thumb"
+    }
+  }
+}

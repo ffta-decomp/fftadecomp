@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "RefreshCoordinateState": {
+      "address": 134323845,
+      "kind": "thumb"
+    },
+    "RefreshChangedVerticalCoordinate": {
+      "address": 134339089,
+      "kind": "thumb"
+    }
+  }
+}

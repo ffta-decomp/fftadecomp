@@ -1,0 +1,85 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gResource": {
+      "address": 143579340,
+      "kind": "data"
+    },
+    "gAuxiliary": {
+      "address": 143972356,
+      "kind": "data"
+    },
+    "gStageSequence": {
+      "address": 137993004,
+      "kind": "data"
+    },
+    "gDisplayControl": {
+      "address": 50334016,
+      "kind": "data"
+    },
+    "ConfigureResource": {
+      "address": 135088637,
+      "kind": "thumb"
+    },
+    "CreateResource": {
+      "address": 135088997,
+      "kind": "thumb"
+    },
+    "GetLayerMask": {
+      "address": 134231465,
+      "kind": "thumb"
+    },
+    "CreateAuxiliary": {
+      "address": 135085725,
+      "kind": "thumb"
+    },
+    "BeginInterpolation": {
+      "address": 135136777,
+      "kind": "thumb"
+    },
+    "CreateStage": {
+      "address": 135134605,
+      "kind": "thumb"
+    },
+    "AdvanceInterpolation": {
+      "address": 135136845,
+      "kind": "thumb"
+    },
+    "SetLayerPosition": {
+      "address": 134265865,
+      "kind": "thumb"
+    },
+    "InterpolationFinished": {
+      "address": 135136913,
+      "kind": "thumb"
+    },
+    "PollAuxiliary": {
+      "address": 135085833,
+      "kind": "thumb"
+    },
+    "CreateScanlineTask": {
+      "address": 135108885,
+      "kind": "thumb"
+    },
+    "ReadResourcePosition": {
+      "address": 135088541,
+      "kind": "thumb"
+    },
+    "GetScanlineBuffer": {
+      "address": 135108973,
+      "kind": "thumb"
+    },
+    "SetScanlineFlagFour": {
+      "address": 135109545,
+      "kind": "thumb"
+    },
+    "PollScanline": {
+      "address": 135109477,
+      "kind": "thumb"
+    },
+    "PollResource": {
+      "address": 135089453,
+      "kind": "thumb"
+    }
+  }
+}

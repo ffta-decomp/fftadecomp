@@ -1,0 +1,25 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "SelectionDrawingState": {
+      "address": 33562832,
+      "kind": "data"
+    },
+    "SelectionBlinkSprite": {
+      "address": 139573858,
+      "kind": "data"
+    },
+    "ReadManagedSelectionShiftedByte": {
+      "address": 134314825,
+      "kind": "thumb"
+    },
+    "SubmitSelectionPlainSprite": {
+      "address": 134225325,
+      "kind": "thumb"
+    },
+    "SubmitSelectionTransformedSprite": {
+      "address": 134225137,
+      "kind": "thumb"
+    }
+  }
+}

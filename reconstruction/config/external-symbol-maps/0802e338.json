@@ -1,0 +1,37 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "Predicate8260": {
+      "address": 135037537,
+      "kind": "thumb"
+    },
+    "CheckContextUnit": {
+      "address": 134836457,
+      "kind": "thumb"
+    },
+    "CheckOption": {
+      "address": 135064925,
+      "kind": "thumb"
+    },
+    "GetContentContextPointerAt4": {
+      "address": 134835593,
+      "kind": "thumb"
+    },
+    "GetContentConsumerContext": {
+      "address": 134835581,
+      "kind": "thumb"
+    },
+    "FindContentEntryWithUnitFlag12": {
+      "address": 134845765,
+      "kind": "thumb"
+    },
+    "gMission": {
+      "address": 33554432,
+      "kind": "data"
+    },
+    "gSelectionSlot_0200F444": {
+      "address": 33616964,
+      "kind": "data"
+    }
+  }
+}

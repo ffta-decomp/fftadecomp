@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gRuleRoster": {
+      "address": 33554432,
+      "kind": "data"
+    },
+    "gRuleDefinitions": {
+      "address": 139628340,
+      "kind": "data"
+    },
+    "EvaluateDefinitionRule": {
+      "address": 135480265,
+      "kind": "thumb"
+    }
+  }
+}

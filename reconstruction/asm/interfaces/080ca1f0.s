@@ -1,0 +1,4 @@
+.global g_table_085516D0
+.set g_table_085516D0, 0x85516d0
+.global g_table_085680DC
+.set g_table_085680DC, 0x85680dc

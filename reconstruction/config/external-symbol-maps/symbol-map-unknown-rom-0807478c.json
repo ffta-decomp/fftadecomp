@@ -1,0 +1,41 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "RosterDisplayRoot": {
+      "address": 50341912,
+      "kind": "data"
+    },
+    "RosterResourceScratch": {
+      "address": 33569968,
+      "kind": "data"
+    },
+    "RosterPaletteSnapshot": {
+      "address": 50346080,
+      "kind": "data"
+    },
+    "QuerySelectedRosterResource": {
+      "address": 135051273,
+      "kind": "thumb"
+    },
+    "CopySelectedRosterResource": {
+      "address": 135051369,
+      "kind": "thumb"
+    },
+    "QuerySelectedRosterVariant": {
+      "address": 135051201,
+      "kind": "thumb"
+    },
+    "PrepareRosterVariant": {
+      "address": 135051477,
+      "kind": "thumb"
+    },
+    "GetSelectedRosterReference": {
+      "address": 135051561,
+      "kind": "thumb"
+    },
+    "CopyRosterWords": {
+      "address": 135534701,
+      "kind": "thumb"
+    }
+  }
+}

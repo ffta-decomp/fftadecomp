@@ -1,0 +1,21 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "GetGameFlag": {
+      "address": 135042369,
+      "kind": "thumb"
+    },
+    "UnitStateEAHasBit3": {
+      "address": 135060429,
+      "kind": "thumb"
+    },
+    "UnitStateEBHasBit7": {
+      "address": 135060381,
+      "kind": "thumb"
+    },
+    "UnitStateEBHasBit6": {
+      "address": 135060357,
+      "kind": "thumb"
+    }
+  }
+}

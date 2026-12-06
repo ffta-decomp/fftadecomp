@@ -1,0 +1,29 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "StandardDefinitions": {
+      "address": 137971672,
+      "kind": "data"
+    },
+    "ExtendedDefinitions": {
+      "address": 137974400,
+      "kind": "data"
+    },
+    "IsDefinitionUnitGateBlocked": {
+      "address": 135084953,
+      "kind": "thumb"
+    },
+    "HasRecordFlagBitThree": {
+      "address": 135084857,
+      "kind": "thumb"
+    },
+    "SpecialDefinitionTask": {
+      "address": 135144345,
+      "kind": "thumb"
+    },
+    "CreateTaskNode_08005954": {
+      "address": 134240597,
+      "kind": "thumb"
+    }
+  }
+}

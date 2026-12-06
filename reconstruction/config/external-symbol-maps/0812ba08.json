@@ -1,0 +1,61 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "content_bank": {
+      "address": 139775316,
+      "kind": "data"
+    },
+    "display_shadow": {
+      "address": 50334016,
+      "kind": "data"
+    },
+    "update_object": {
+      "address": 137969716,
+      "kind": "data"
+    },
+    "ReadUnitStatusBit12": {
+      "address": 135037593,
+      "kind": "thumb"
+    },
+    "FindUnitPoolSlot": {
+      "address": 135037861,
+      "kind": "thumb"
+    },
+    "InitializeUnitFromTemplate": {
+      "address": 135042629,
+      "kind": "thumb"
+    },
+    "FindOrCreateActor": {
+      "address": 134816833,
+      "kind": "thumb"
+    },
+    "SetActorState": {
+      "address": 134841197,
+      "kind": "thumb"
+    },
+    "PlayEnabledSound": {
+      "address": 135533857,
+      "kind": "thumb"
+    },
+    "GetContentConsumerContext": {
+      "address": 134835581,
+      "kind": "thumb"
+    },
+    "CollectContextListPayloadsAt10": {
+      "address": 134847709,
+      "kind": "thumb"
+    },
+    "ReadContentValue0": {
+      "address": 135038197,
+      "kind": "thumb"
+    },
+    "ReadContentValue1": {
+      "address": 135038257,
+      "kind": "thumb"
+    },
+    "__divsi3": {
+      "address": 135538361,
+      "kind": "thumb"
+    }
+  }
+}

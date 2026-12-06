@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "payload": {
+      "address": 134241277,
+      "kind": "thumb"
+    },
+    "update": {
+      "address": 134315561,
+      "kind": "thumb"
+    }
+  }
+}

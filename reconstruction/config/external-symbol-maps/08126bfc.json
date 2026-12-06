@@ -1,0 +1,25 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ResolveSceneUnit": {
+      "address": 135419257,
+      "kind": "thumb"
+    },
+    "GetBattleActionRegistry": {
+      "address": 134835581,
+      "kind": "thumb"
+    },
+    "FindPrimaryActor": {
+      "address": 134845793,
+      "kind": "thumb"
+    },
+    "ApplyBattleActorState": {
+      "address": 134841197,
+      "kind": "thumb"
+    },
+    "ReapplySceneActorDirection": {
+      "address": 135415569,
+      "kind": "thumb"
+    }
+  }
+}

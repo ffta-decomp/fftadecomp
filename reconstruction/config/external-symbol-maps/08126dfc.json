@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "create": {
+      "address": 135404429,
+      "kind": "thumb"
+    },
+    "facing": {
+      "address": 135425021,
+      "kind": "thumb"
+    }
+  }
+}

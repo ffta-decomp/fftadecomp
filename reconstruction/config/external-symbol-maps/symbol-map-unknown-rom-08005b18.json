@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "RemoveTaskSubtree": {
+      "address": 134240421,
+      "kind": "thumb"
+    }
+  }
+}

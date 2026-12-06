@@ -1,0 +1,25 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "RestoreManagedBattleRecordMode": {
+      "address": 134367933,
+      "kind": "thumb"
+    },
+    "BuildManagedSelectionText": {
+      "address": 134322829,
+      "kind": "thumb"
+    },
+    "RegisterManagedSelectionHooks": {
+      "address": 134296581,
+      "kind": "thumb"
+    },
+    "RestoreManagedWidgetMode": {
+      "address": 134315289,
+      "kind": "thumb"
+    },
+    "WriteManagedEffectByte": {
+      "address": 134911097,
+      "kind": "thumb"
+    }
+  }
+}

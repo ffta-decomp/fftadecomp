@@ -1,0 +1,49 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "RecordRootCell": {
+      "address": 33616952,
+      "kind": "data"
+    },
+    "RecordCopyCell": {
+      "address": 137811132,
+      "kind": "data"
+    },
+    "RecordPalette": {
+      "address": 50346440,
+      "kind": "data"
+    },
+    "PackedRecordBank": {
+      "address": 139031576,
+      "kind": "data"
+    },
+    "RecordTextWords": {
+      "address": 139814896,
+      "kind": "data"
+    },
+    "RecordPaletteSource_080CBABC": {
+      "address": 135051965,
+      "kind": "thumb"
+    },
+    "AllocateRecordBuffer_08005B28": {
+      "address": 134241065,
+      "kind": "thumb"
+    },
+    "DecodePackedRecord_08013E9C": {
+      "address": 134299293,
+      "kind": "thumb"
+    },
+    "GetRecordProperty_080CCD50": {
+      "address": 135056721,
+      "kind": "thumb"
+    },
+    "CopyRecordText_08018C24": {
+      "address": 134319141,
+      "kind": "thumb"
+    },
+    "_call_via_r3": {
+      "address": 135537233,
+      "kind": "thumb"
+    }
+  }
+}

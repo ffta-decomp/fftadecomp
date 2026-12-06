@@ -1,0 +1,25 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gBattleActionWorkspace": {
+      "address": 33618408,
+      "kind": "data"
+    },
+    "GetGameAllocationPool": {
+      "address": 134359145,
+      "kind": "thumb"
+    },
+    "GetBattleActionRegistry": {
+      "address": 134835581,
+      "kind": "thumb"
+    },
+    "GetBattleRegistryContextAt8": {
+      "address": 134847537,
+      "kind": "thumb"
+    },
+    "InitializeBattleActionWorkspace": {
+      "address": 134908669,
+      "kind": "thumb"
+    }
+  }
+}

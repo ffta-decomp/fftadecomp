@@ -1,0 +1,117 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "CreateDirectionInitial": {
+      "address": 135136249,
+      "kind": "thumb"
+    },
+    "CleanupDirectionInputs": {
+      "address": 135084213,
+      "kind": "thumb"
+    },
+    "PollDirectionInitial": {
+      "address": 135136733,
+      "kind": "thumb"
+    },
+    "CreateDirectionBridge": {
+      "address": 135277385,
+      "kind": "thumb"
+    },
+    "CopyDirectionTable": {
+      "address": 135545853,
+      "kind": "thumb"
+    },
+    "GetDirectionActor": {
+      "address": 135124093,
+      "kind": "thumb"
+    },
+    "GetDirectionTarget": {
+      "address": 135124133,
+      "kind": "thumb"
+    },
+    "ProjectDirectionTarget": {
+      "address": 135124809,
+      "kind": "thumb"
+    },
+    "CompareProjectedDirection": {
+      "address": 135118037,
+      "kind": "thumb"
+    },
+    "CreateDirectionResource": {
+      "address": 135093441,
+      "kind": "thumb"
+    },
+    "SetDirectionResourceVariant": {
+      "address": 134287641,
+      "kind": "thumb"
+    },
+    "CreateDirectionStage": {
+      "address": 135134605,
+      "kind": "thumb"
+    },
+    "PollDirectionResource": {
+      "address": 134288517,
+      "kind": "thumb"
+    },
+    "TestDirectionTargetBit7": {
+      "address": 135124353,
+      "kind": "thumb"
+    },
+    "CreateDirectionPositioned": {
+      "address": 135094425,
+      "kind": "thumb"
+    },
+    "CreateDirectionFollowup": {
+      "address": 135122917,
+      "kind": "thumb"
+    },
+    "PollDirectionPositioned": {
+      "address": 135094581,
+      "kind": "thumb"
+    },
+    "PollDirectionBridge": {
+      "address": 135277481,
+      "kind": "thumb"
+    },
+    "PollDirectionFollowup": {
+      "address": 135117405,
+      "kind": "thumb"
+    },
+    "DirectionInitialResource": {
+      "address": 138014004,
+      "kind": "data"
+    },
+    "DirectionPrimaryResource": {
+      "address": 139470176,
+      "kind": "data"
+    },
+    "DirectionSecondaryResource": {
+      "address": 139472600,
+      "kind": "data"
+    },
+    "DirectionPositionedResource": {
+      "address": 138014052,
+      "kind": "data"
+    },
+    "DirectionFollowupResource": {
+      "address": 138014076,
+      "kind": "data"
+    },
+    "DirectionInitialStage": {
+      "address": 138014096,
+      "kind": "data"
+    },
+    "DirectionFollowupStage": {
+      "address": 138014104,
+      "kind": "data"
+    },
+    "DirectionImageTable": {
+      "address": 135568856,
+      "kind": "data"
+    },
+    "DirectionVariantTable": {
+      "address": 135568860,
+      "kind": "data"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "Eligible": {
+      "address": 135124353,
+      "kind": "thumb"
+    },
+    "HasChild": {
+      "address": 135124377,
+      "kind": "thumb"
+    },
+    "Create": {
+      "address": 134241133,
+      "kind": "thumb"
+    },
+    "Callback": {
+      "address": 135131265,
+      "kind": "data"
+    }
+  }
+}

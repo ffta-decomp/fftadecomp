@@ -1,0 +1,49 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gUnits": {
+      "address": 33554560,
+      "kind": "data"
+    },
+    "gGame": {
+      "address": 33554432,
+      "kind": "data"
+    },
+    "GetGameFlag": {
+      "address": 135042369,
+      "kind": "thumb"
+    },
+    "SetGameFlag": {
+      "address": 135042421,
+      "kind": "thumb"
+    },
+    "CheckOption": {
+      "address": 135064925,
+      "kind": "thumb"
+    },
+    "Check8280": {
+      "address": 135037569,
+      "kind": "thumb"
+    },
+    "Check8364": {
+      "address": 135037797,
+      "kind": "thumb"
+    },
+    "Check8348": {
+      "address": 135037769,
+      "kind": "thumb"
+    },
+    "CheckD92C": {
+      "address": 135059757,
+      "kind": "thumb"
+    },
+    "FindUnit": {
+      "address": 135037901,
+      "kind": "thumb"
+    },
+    "TriggerEvent": {
+      "address": 134257405,
+      "kind": "thumb"
+    }
+  }
+}

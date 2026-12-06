@@ -1,0 +1,25 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gMissionController": {
+      "address": 33616968,
+      "kind": "data"
+    },
+    "gMissionCurrencyState": {
+      "address": 33554432,
+      "kind": "data"
+    },
+    "gMissionNumericFeedback": {
+      "address": 50333872,
+      "kind": "data"
+    },
+    "BeginCurrencyFeedback": {
+      "address": 134389529,
+      "kind": "thumb"
+    },
+    "CloseCurrencyFeedback": {
+      "address": 134296421,
+      "kind": "thumb"
+    }
+  }
+}

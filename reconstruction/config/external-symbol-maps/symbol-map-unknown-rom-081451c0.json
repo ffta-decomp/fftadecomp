@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gDefinitionDispatchSlots": {
+      "address": 135576356,
+      "kind": "data"
+    },
+    "gIndexedDefinitions": {
+      "address": 135576392,
+      "kind": "data"
+    },
+    "DispatchDefinition": {
+      "address": 135551149,
+      "kind": "thumb"
+    }
+  }
+}

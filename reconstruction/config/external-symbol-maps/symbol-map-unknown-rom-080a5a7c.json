@@ -1,0 +1,41 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "SequenceSpawnEffect": {
+      "address": 134910693,
+      "kind": "thumb"
+    },
+    "SequenceApplyNodeOperation": {
+      "address": 134841197,
+      "kind": "thumb"
+    },
+    "SequencePollNode": {
+      "address": 134847589,
+      "kind": "thumb"
+    },
+    "SequenceLaunchSession": {
+      "address": 135083885,
+      "kind": "thumb"
+    },
+    "SequenceSessionReady": {
+      "address": 135084025,
+      "kind": "thumb"
+    },
+    "SequenceAdvanceSession": {
+      "address": 135084465,
+      "kind": "thumb"
+    },
+    "SequenceCreateTask": {
+      "address": 135083273,
+      "kind": "thumb"
+    },
+    "SequenceTaskReady": {
+      "address": 135084153,
+      "kind": "thumb"
+    },
+    "SequenceEndTask": {
+      "address": 135084133,
+      "kind": "thumb"
+    }
+  }
+}

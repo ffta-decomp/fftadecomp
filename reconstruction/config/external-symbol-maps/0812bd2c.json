@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ProcessSceneAction44": {
+      "address": 135445001,
+      "kind": "thumb"
+    },
+    "CreateSceneCommandTask": {
+      "address": 135404429,
+      "kind": "thumb"
+    }
+  }
+}

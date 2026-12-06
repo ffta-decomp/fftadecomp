@@ -1,0 +1,37 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gUnitTaskContext": {
+      "address": 33616960,
+      "kind": "data"
+    },
+    "gInputState": {
+      "address": 50331648,
+      "kind": "data"
+    },
+    "InitializeSecondaryTaskPosition": {
+      "address": 134403361,
+      "kind": "thumb"
+    },
+    "PrepareSecondaryTaskContents": {
+      "address": 134398313,
+      "kind": "thumb"
+    },
+    "UpdateSecondaryTaskContents": {
+      "address": 134398577,
+      "kind": "thumb"
+    },
+    "DrawSecondaryTaskContents": {
+      "address": 134398873,
+      "kind": "thumb"
+    },
+    "PlayTaskSound": {
+      "address": 135533857,
+      "kind": "thumb"
+    },
+    "InvokeTaskCallback": {
+      "address": 134241285,
+      "kind": "thumb"
+    }
+  }
+}

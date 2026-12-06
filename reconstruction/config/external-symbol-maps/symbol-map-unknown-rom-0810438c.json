@@ -1,0 +1,65 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "CreateTripleInitial": {
+      "address": 135136249,
+      "kind": "thumb"
+    },
+    "CleanupTripleInputs": {
+      "address": 135084213,
+      "kind": "thumb"
+    },
+    "PollTripleInitial": {
+      "address": 135136733,
+      "kind": "thumb"
+    },
+    "TriggerTriplePositionEffect": {
+      "address": 135104805,
+      "kind": "thumb"
+    },
+    "CreateTripleStage": {
+      "address": 135134605,
+      "kind": "thumb"
+    },
+    "ReadTripleRecordPosition": {
+      "address": 135105625,
+      "kind": "thumb"
+    },
+    "CreateTripleObject": {
+      "address": 135093441,
+      "kind": "thumb"
+    },
+    "InitializeTripleRamp": {
+      "address": 135136777,
+      "kind": "thumb"
+    },
+    "UpdateTripleResources": {
+      "address": 135283401,
+      "kind": "thumb"
+    },
+    "TripleFollowupChild": {
+      "address": 135170853,
+      "kind": "thumb"
+    },
+    "CreateTripleChild": {
+      "address": 134241133,
+      "kind": "thumb"
+    },
+    "PollTripleChild": {
+      "address": 135136541,
+      "kind": "thumb"
+    },
+    "TripleInitialResource": {
+      "address": 138015880,
+      "kind": "data"
+    },
+    "TripleStageResource": {
+      "address": 138015928,
+      "kind": "data"
+    },
+    "TripleObjectResource": {
+      "address": 139488168,
+      "kind": "data"
+    }
+  }
+}

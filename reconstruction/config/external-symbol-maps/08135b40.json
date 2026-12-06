@@ -1,0 +1,45 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "MenuDma3": {
+      "address": 67109076,
+      "kind": "data"
+    },
+    "MenuDisplayShadow": {
+      "address": 50334016,
+      "kind": "data"
+    },
+    "MenuLayerA": {
+      "address": 50335328,
+      "kind": "data"
+    },
+    "MenuLayerB": {
+      "address": 50335360,
+      "kind": "data"
+    },
+    "MenuLayerC": {
+      "address": 50333872,
+      "kind": "data"
+    },
+    "MenuExternalLayer": {
+      "address": 50334096,
+      "kind": "data"
+    },
+    "MenuClearCallback": {
+      "address": 137811128,
+      "kind": "data"
+    },
+    "RetailCall_08137b14": {
+      "address": 135494421,
+      "kind": "thumb"
+    },
+    "RetailCall_08141868": {
+      "address": 135534697,
+      "kind": "thumb"
+    },
+    "RetailCall_0814224c": {
+      "address": 135537229,
+      "kind": "thumb"
+    }
+  }
+}

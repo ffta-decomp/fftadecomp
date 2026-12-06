@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "CountMissionTokens": {
+      "address": 134548597,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "SetSequenceRecord": {
+      "address": 134341285,
+      "kind": "thumb"
+    },
+    "ReadSequenceMaskIndices": {
+      "address": 134342161,
+      "kind": "thumb"
+    },
+    "GetDisplayMask": {
+      "address": 134231465,
+      "kind": "thumb"
+    },
+    "SetSequenceCoordinates": {
+      "address": 134342113,
+      "kind": "thumb"
+    },
+    "CommitSequenceCoordinates": {
+      "address": 134330489,
+      "kind": "thumb"
+    },
+    "ReadRecordView": {
+      "address": 135355085,
+      "kind": "thumb"
+    },
+    "GetRecordViewData": {
+      "address": 135084293,
+      "kind": "thumb"
+    },
+    "ApplySequenceRegion": {
+      "address": 134339769,
+      "kind": "thumb"
+    },
+    "CreateSequenceDefinition": {
+      "address": 135085725,
+      "kind": "thumb"
+    },
+    "PollSequenceDefinition": {
+      "address": 135085833,
+      "kind": "thumb"
+    },
+    "CreateSequenceTimer": {
+      "address": 135134569,
+      "kind": "thumb"
+    },
+    "PollSequenceTimer": {
+      "address": 135134937,
+      "kind": "thumb"
+    }
+  }
+}

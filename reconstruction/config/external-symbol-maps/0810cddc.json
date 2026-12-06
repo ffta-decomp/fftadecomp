@@ -1,0 +1,133 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "DisplayShadow": {
+      "address": 50334016,
+      "kind": "data"
+    },
+    "GetActorRecord": {
+      "address": 135124093,
+      "kind": "thumb"
+    },
+    "GetIndexedRecord": {
+      "address": 135124149,
+      "kind": "thumb"
+    },
+    "Open": {
+      "address": 135136249,
+      "kind": "thumb"
+    },
+    "Cleanup": {
+      "address": 135084213,
+      "kind": "thumb"
+    },
+    "PollOpening": {
+      "address": 135136733,
+      "kind": "thumb"
+    },
+    "CountTargets": {
+      "address": 135124117,
+      "kind": "thumb"
+    },
+    "ResetActorRecord": {
+      "address": 135123717,
+      "kind": "thumb"
+    },
+    "PrepareMask": {
+      "address": 135088637,
+      "kind": "thumb"
+    },
+    "CreateMask": {
+      "address": 135088997,
+      "kind": "thumb"
+    },
+    "GetControlMask": {
+      "address": 134231465,
+      "kind": "thumb"
+    },
+    "CreateBlend": {
+      "address": 135085725,
+      "kind": "thumb"
+    },
+    "CreatePalette": {
+      "address": 135087877,
+      "kind": "thumb"
+    },
+    "CreateObject": {
+      "address": 135093441,
+      "kind": "thumb"
+    },
+    "CreateStage": {
+      "address": 135134605,
+      "kind": "thumb"
+    },
+    "PollBlend": {
+      "address": 135085833,
+      "kind": "thumb"
+    },
+    "PollPalette": {
+      "address": 135087989,
+      "kind": "thumb"
+    },
+    "PollMask": {
+      "address": 135089453,
+      "kind": "thumb"
+    },
+    "PollObject": {
+      "address": 134288517,
+      "kind": "thumb"
+    },
+    "SetObjectDepth": {
+      "address": 134287901,
+      "kind": "thumb"
+    },
+    "CollectRecords": {
+      "address": 135123909,
+      "kind": "thumb"
+    },
+    "GetObjectRecord": {
+      "address": 135124089,
+      "kind": "thumb"
+    },
+    "UnitField19IsZero": {
+      "address": 135037569,
+      "kind": "thumb"
+    },
+    "SelectRecord": {
+      "address": 135118869,
+      "kind": "thumb"
+    },
+    "RecordTransitionBusy": {
+      "address": 135105357,
+      "kind": "thumb"
+    },
+    "GetPosition": {
+      "address": 135118241,
+      "kind": "thumb"
+    },
+    "MoveCamera": {
+      "address": 134330913,
+      "kind": "thumb"
+    },
+    "CameraBusy": {
+      "address": 134331825,
+      "kind": "thumb"
+    },
+    "StopObject": {
+      "address": 134288425,
+      "kind": "thumb"
+    },
+    "LoadAsset": {
+      "address": 135087569,
+      "kind": "thumb"
+    },
+    "CreateCallback": {
+      "address": 134241133,
+      "kind": "thumb"
+    },
+    "PollChild": {
+      "address": 135136541,
+      "kind": "thumb"
+    }
+  }
+}

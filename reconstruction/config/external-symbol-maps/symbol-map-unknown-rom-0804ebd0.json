@@ -1,0 +1,53 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "OverlayMenuRoot": {
+      "address": 33682764,
+      "kind": "data"
+    },
+    "OverlayByteCopy": {
+      "address": 137811132,
+      "kind": "data"
+    },
+    "OverlayWindowTemplate": {
+      "address": 137967384,
+      "kind": "data"
+    },
+    "OverlayLayerA": {
+      "address": 50334096,
+      "kind": "data"
+    },
+    "OverlayLayerB": {
+      "address": 50333872,
+      "kind": "data"
+    },
+    "UpdateOverlayDescriptor": {
+      "address": 134298449,
+      "kind": "thumb"
+    },
+    "ConfigureOverlayWindow": {
+      "address": 134312997,
+      "kind": "thumb"
+    },
+    "BindOverlayDescriptor": {
+      "address": 134298493,
+      "kind": "thumb"
+    },
+    "AdvanceOverlayWindow": {
+      "address": 134311057,
+      "kind": "thumb"
+    },
+    "ReadOverlayWindowReadiness": {
+      "address": 134540613,
+      "kind": "thumb"
+    },
+    "RegisterOverlayCallback": {
+      "address": 134256885,
+      "kind": "thumb"
+    },
+    "_call_via_r3": {
+      "address": 135537233,
+      "kind": "thumb"
+    }
+  }
+}

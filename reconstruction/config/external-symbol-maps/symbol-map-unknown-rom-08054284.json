@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "MenuShiftScratch": {
+      "address": 33569968,
+      "kind": "data"
+    },
+    "CopyMenuShift": {
+      "address": 135534701,
+      "kind": "thumb"
+    },
+    "DrawMenuShiftRow": {
+      "address": 134561545,
+      "kind": "thumb"
+    }
+  }
+}

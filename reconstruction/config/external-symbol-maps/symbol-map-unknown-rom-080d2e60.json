@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "PopulateEligibleMissionQueue": {
+      "address": 135068881,
+      "kind": "thumb"
+    }
+  }
+}

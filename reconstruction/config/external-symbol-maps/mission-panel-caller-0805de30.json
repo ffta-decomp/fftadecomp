@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gMissionContext": {
+      "address": 33616968,
+      "kind": "data"
+    },
+    "ClearMissionParticipantSlot": {
+      "address": 134602185,
+      "kind": "thumb"
+    }
+  }
+}

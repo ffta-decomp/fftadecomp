@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gInventoryOperationRoot": {
+      "address": 33616936,
+      "kind": "data"
+    },
+    "ReadInventoryOperationStatus": {
+      "address": 134675989,
+      "kind": "thumb"
+    },
+    "PlayInventoryOperationCue": {
+      "address": 135533889,
+      "kind": "thumb"
+    }
+  }
+}

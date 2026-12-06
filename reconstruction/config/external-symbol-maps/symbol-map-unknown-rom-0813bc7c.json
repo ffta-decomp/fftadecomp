@@ -1,0 +1,25 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gSaveSectorMap": {
+      "address": 50341808,
+      "kind": "data"
+    },
+    "gSaveSectorAction": {
+      "address": 33616764,
+      "kind": "data"
+    },
+    "WaitSaveRetry": {
+      "address": 134230985,
+      "kind": "thumb"
+    },
+    "DiscoverSaveSlotsAndSectorMap": {
+      "address": 135507505,
+      "kind": "thumb"
+    },
+    "_call_via_r1": {
+      "address": 135537225,
+      "kind": "thumb"
+    }
+  }
+}

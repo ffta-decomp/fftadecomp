@@ -1,0 +1,37 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "BuildRecordFields": {
+      "address": 135013141,
+      "kind": "thumb"
+    },
+    "ReadRecordByte16": {
+      "address": 135479613,
+      "kind": "thumb"
+    },
+    "GetCurrentContentContext": {
+      "address": 134835581,
+      "kind": "thumb"
+    },
+    "FindContentRecord": {
+      "address": 134845765,
+      "kind": "thumb"
+    },
+    "TestContentRecord": {
+      "address": 135455913,
+      "kind": "thumb"
+    },
+    "UnitStateE8HasBit7": {
+      "address": 135059781,
+      "kind": "thumb"
+    },
+    "TestUnitState": {
+      "address": 135037625,
+      "kind": "thumb"
+    },
+    "TestInteraction": {
+      "address": 135485085,
+      "kind": "thumb"
+    }
+  }
+}

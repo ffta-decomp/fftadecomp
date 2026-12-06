@@ -1,0 +1,153 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gOpening": {
+      "address": 138044660,
+      "kind": "data"
+    },
+    "gResource": {
+      "address": 143595216,
+      "kind": "data"
+    },
+    "gCoordinateResource": {
+      "address": 143615420,
+      "kind": "data"
+    },
+    "gAuxiliary": {
+      "address": 143973668,
+      "kind": "data"
+    },
+    "gPaletteA": {
+      "address": 143967440,
+      "kind": "data"
+    },
+    "gPaletteB": {
+      "address": 143967460,
+      "kind": "data"
+    },
+    "gStage": {
+      "address": 138044764,
+      "kind": "data"
+    },
+    "gOffsetsA": {
+      "address": 143975864,
+      "kind": "data"
+    },
+    "gOffsetsB": {
+      "address": 143975996,
+      "kind": "data"
+    },
+    "gDisplayShadow": {
+      "address": 50334016,
+      "kind": "data"
+    },
+    "CreateDefinitionEffectTask": {
+      "address": 135136249,
+      "kind": "thumb"
+    },
+    "CleanupDefinitionInputs": {
+      "address": 135084213,
+      "kind": "thumb"
+    },
+    "PollDefinitionEffect": {
+      "address": 135136733,
+      "kind": "thumb"
+    },
+    "QueryDefinitionTargets": {
+      "address": 135104805,
+      "kind": "thumb"
+    },
+    "ConfigureResourceCoordinates": {
+      "address": 135088637,
+      "kind": "thumb"
+    },
+    "CreateResource": {
+      "address": 135088997,
+      "kind": "thumb"
+    },
+    "ReadDisplayMask": {
+      "address": 134231465,
+      "kind": "thumb"
+    },
+    "LoadCoordinateResource": {
+      "address": 135098913,
+      "kind": "thumb"
+    },
+    "CreateAuxiliary": {
+      "address": 135085725,
+      "kind": "thumb"
+    },
+    "CreatePaletteSequence": {
+      "address": 135087877,
+      "kind": "thumb"
+    },
+    "CreateDefinitionObject": {
+      "address": 135113605,
+      "kind": "thumb"
+    },
+    "ReadLowDisplayMask": {
+      "address": 134231505,
+      "kind": "thumb"
+    },
+    "GetDefinitionObjectData": {
+      "address": 135113653,
+      "kind": "thumb"
+    },
+    "UpdateDefinitionObject": {
+      "address": 135109529,
+      "kind": "thumb"
+    },
+    "CreateSequenceStage": {
+      "address": 135134605,
+      "kind": "thumb"
+    },
+    "InitializeRamp": {
+      "address": 135136777,
+      "kind": "thumb"
+    },
+    "AdvanceRamp": {
+      "address": 135136845,
+      "kind": "thumb"
+    },
+    "UpdateCoordinateResource": {
+      "address": 135099497,
+      "kind": "thumb"
+    },
+    "QueryDefinitionTargetAvailability": {
+      "address": 135104601,
+      "kind": "thumb"
+    },
+    "PollDefinitionTaskArray": {
+      "address": 135136625,
+      "kind": "thumb"
+    },
+    "GetDefinitionTarget": {
+      "address": 135124133,
+      "kind": "thumb"
+    },
+    "CreateOppositePhaseChild": {
+      "address": 134241133,
+      "kind": "thumb"
+    },
+    "RunAuthoredTargetOffsetChild": {
+      "address": 135371913,
+      "kind": "thumb"
+    },
+    "PollAuxiliary": {
+      "address": 135085833,
+      "kind": "thumb"
+    },
+    "PollResource": {
+      "address": 135089453,
+      "kind": "thumb"
+    },
+    "PollPaletteArray": {
+      "address": 135088349,
+      "kind": "thumb"
+    },
+    "PollDefinitionObject": {
+      "address": 135109477,
+      "kind": "thumb"
+    }
+  }
+}

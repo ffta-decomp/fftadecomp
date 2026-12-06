@@ -1,0 +1,49 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gRoot": {
+      "address": 33616980,
+      "kind": "data"
+    },
+    "gView": {
+      "address": 33562832,
+      "kind": "data"
+    },
+    "AllocateTaskBytes": {
+      "address": 134241065,
+      "kind": "thumb"
+    },
+    "FreeTaskBytes": {
+      "address": 134241089,
+      "kind": "thumb"
+    },
+    "PollDialog": {
+      "address": 134289505,
+      "kind": "thumb"
+    },
+    "ReadDialogResult": {
+      "address": 134296449,
+      "kind": "thumb"
+    },
+    "SetDialogFrame": {
+      "address": 134296465,
+      "kind": "thumb"
+    },
+    "OpenDialog": {
+      "address": 134616421,
+      "kind": "thumb"
+    },
+    "ProcessInput": {
+      "address": 134638289,
+      "kind": "thumb"
+    },
+    "AdvanceContinuation": {
+      "address": 134638533,
+      "kind": "thumb"
+    },
+    "PrepareState": {
+      "address": 134645969,
+      "kind": "thumb"
+    }
+  }
+}

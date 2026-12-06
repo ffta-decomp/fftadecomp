@@ -1,0 +1,29 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "owner": {
+      "address": 33682760,
+      "kind": "data"
+    },
+    "create": {
+      "address": 134240597,
+      "kind": "thumb"
+    },
+    "mode10": {
+      "address": 134538989,
+      "kind": "thumb"
+    },
+    "mode11": {
+      "address": 134538701,
+      "kind": "thumb"
+    },
+    "mode8": {
+      "address": 134539353,
+      "kind": "thumb"
+    },
+    "other": {
+      "address": 134538249,
+      "kind": "thumb"
+    }
+  }
+}

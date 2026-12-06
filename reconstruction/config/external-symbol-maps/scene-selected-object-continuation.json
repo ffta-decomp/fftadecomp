@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "transaction": {
+      "address": 33562832,
+      "kind": "data"
+    },
+    "controller": {
+      "address": 33616976,
+      "kind": "data"
+    }
+  }
+}

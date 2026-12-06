@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "BattleContinuationStart": {
+      "address": 135567968,
+      "kind": "data"
+    },
+    "BattleContinuationEnd": {
+      "address": 135567976,
+      "kind": "data"
+    },
+    "QueryBattleContinuation": {
+      "address": 134232861,
+      "kind": "thumb"
+    }
+  }
+}

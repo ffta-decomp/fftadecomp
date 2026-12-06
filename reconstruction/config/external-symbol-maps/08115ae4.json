@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "CountAuthoredRecordRows": {
+      "address": 135124117,
+      "kind": "thumb"
+    },
+    "CreateAuthoredRecordTask": {
+      "address": 134241133,
+      "kind": "thumb"
+    }
+  }
+}

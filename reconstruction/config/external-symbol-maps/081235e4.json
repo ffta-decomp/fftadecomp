@@ -1,0 +1,65 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gSceneRestoreChild": {
+      "address": 33616812,
+      "kind": "data"
+    },
+    "gSceneRestoreBuffer": {
+      "address": 33569968,
+      "kind": "data"
+    },
+    "gSceneRestoreVram": {
+      "address": 100738304,
+      "kind": "data"
+    },
+    "gSceneRestoreResource": {
+      "address": 138132604,
+      "kind": "data"
+    },
+    "gSceneSaveBlock": {
+      "address": 33554432,
+      "kind": "data"
+    },
+    "DestroySceneRestoreChild": {
+      "address": 134367229,
+      "kind": "thumb"
+    },
+    "ReleaseCurrentSceneState": {
+      "address": 134835385,
+      "kind": "thumb"
+    },
+    "RefreshSceneRestoreResources": {
+      "address": 134360529,
+      "kind": "thumb"
+    },
+    "DecodeSceneRestoreResource": {
+      "address": 134239293,
+      "kind": "thumb"
+    },
+    "CpuFastSetSceneRestore": {
+      "address": 135534697,
+      "kind": "thumb"
+    },
+    "ReadSceneRestoreFlag": {
+      "address": 135042369,
+      "kind": "thumb"
+    },
+    "UpdateCurrentContentFlag": {
+      "address": 134835685,
+      "kind": "thumb"
+    },
+    "RefreshSceneRestoreDisplay": {
+      "address": 134359709,
+      "kind": "thumb"
+    },
+    "CompactSavedUnitRoster": {
+      "address": 134779325,
+      "kind": "thumb"
+    },
+    "EnsureSceneRestoreActor": {
+      "address": 135404533,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "CreateDefinitionStartupRawCount": {
+      "address": 135136249,
+      "kind": "thumb"
+    },
+    "ClearDefinitionDisplay": {
+      "address": 135084213,
+      "kind": "thumb"
+    },
+    "PollDefinitionStartup": {
+      "address": 135136733,
+      "kind": "thumb"
+    },
+    "GetDefinitionTargetCount": {
+      "address": 135104601,
+      "kind": "thumb"
+    },
+    "CreateDefinitionAuxiliary": {
+      "address": 135085725,
+      "kind": "thumb"
+    },
+    "GetDefinitionDisplayMask": {
+      "address": 134231465,
+      "kind": "thumb"
+    },
+    "PollDefinitionTaskArray": {
+      "address": 135136625,
+      "kind": "thumb"
+    },
+    "GetDefinitionTargetRecord": {
+      "address": 135124133,
+      "kind": "thumb"
+    },
+    "CreateDefinitionChild": {
+      "address": 134241133,
+      "kind": "thumb"
+    },
+    "AdvanceDefinitionEffect": {
+      "address": 135151237,
+      "kind": "thumb"
+    },
+    "PollDefinitionAuxiliary": {
+      "address": 135085833,
+      "kind": "thumb"
+    },
+    "gDefinitionStartupSequence": {
+      "address": 137980036,
+      "kind": "data"
+    },
+    "gDefinitionAuxiliarySequence": {
+      "address": 143971984,
+      "kind": "data"
+    },
+    "gDefinitionDisplayShadow": {
+      "address": 50334016,
+      "kind": "data"
+    }
+  }
+}

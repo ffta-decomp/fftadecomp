@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "GetGameFlag": {
+      "address": 135042369,
+      "kind": "thumb"
+    },
+    "ReadProperty": {
+      "address": 135036581,
+      "kind": "thumb"
+    },
+    "Check8240": {
+      "address": 135037505,
+      "kind": "thumb"
+    }
+  }
+}

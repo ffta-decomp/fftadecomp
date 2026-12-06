@@ -1,0 +1,21 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gDialogOutput": {
+      "address": 50333872,
+      "kind": "data"
+    },
+    "gDialogState": {
+      "address": 50334096,
+      "kind": "data"
+    },
+    "SetWindowRectangle": {
+      "address": 134390465,
+      "kind": "thumb"
+    },
+    "InitializeDialogRecord": {
+      "address": 134289229,
+      "kind": "thumb"
+    }
+  }
+}

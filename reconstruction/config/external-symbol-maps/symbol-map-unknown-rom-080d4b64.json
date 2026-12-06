@@ -1,0 +1,25 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "CreateDefinitionResourceVariantOne": {
+      "address": 134263461,
+      "kind": "thumb"
+    },
+    "CreateDefinitionResourceVariantZero": {
+      "address": 134263701,
+      "kind": "thumb"
+    },
+    "SetDefinitionResourceOption": {
+      "address": 134266589,
+      "kind": "thumb"
+    },
+    "SetDefinitionResourceValue": {
+      "address": 134266585,
+      "kind": "thumb"
+    },
+    "SetDefinitionResourceFlagBits": {
+      "address": 134266629,
+      "kind": "thumb"
+    }
+  }
+}

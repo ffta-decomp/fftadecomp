@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "root": {
+      "address": 33591688,
+      "kind": "data"
+    },
+    "done": {
+      "address": 134312321,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "UnitStateE8HasBit7": {
+      "address": 135059781,
+      "kind": "thumb"
+    },
+    "UnitStateE9HasBit0": {
+      "address": 135059805,
+      "kind": "thumb"
+    },
+    "UnitStateE9HasBit6": {
+      "address": 135059949,
+      "kind": "thumb"
+    },
+    "UnitStateECBit3": {
+      "address": 135060453,
+      "kind": "thumb"
+    },
+    "UnitStateECBit4": {
+      "address": 135060477,
+      "kind": "thumb"
+    },
+    "UnitStateECBit5": {
+      "address": 135060501,
+      "kind": "thumb"
+    },
+    "UnitStateECBit6": {
+      "address": 135060525,
+      "kind": "thumb"
+    }
+  }
+}

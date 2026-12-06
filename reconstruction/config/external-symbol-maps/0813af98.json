@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gSaveSectorMap": {
+      "address": 50341808,
+      "kind": "data"
+    },
+    "gSaveSectorScanStartValue": {
+      "address": 50335412,
+      "kind": "data"
+    }
+  }
+}

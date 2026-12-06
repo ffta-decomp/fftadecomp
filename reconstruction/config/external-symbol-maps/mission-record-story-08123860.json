@@ -1,0 +1,25 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gStoryCleanup": {
+      "address": 33562832,
+      "kind": "data"
+    },
+    "ClearStoryUnitFlags": {
+      "address": 134404405,
+      "kind": "thumb"
+    },
+    "CommitStoryUnitPropertyFlags": {
+      "address": 134404133,
+      "kind": "thumb"
+    },
+    "CommitOccupiedUnitCountFlag": {
+      "address": 135081773,
+      "kind": "thumb"
+    },
+    "RefreshStoryUnitValues": {
+      "address": 134850897,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "IsAbilityAvailable": {
+      "address": 135058785,
+      "kind": "thumb"
+    },
+    "GetAbilityProperty": {
+      "address": 135056721,
+      "kind": "thumb"
+    },
+    "ReadEncodedTextTileWidth": {
+      "address": 134308285,
+      "kind": "thumb"
+    },
+    "gActiveAbilitySelection": {
+      "address": 33616952,
+      "kind": "data"
+    },
+    "gAbilityDefinitions": {
+      "address": 139794556,
+      "kind": "data"
+    },
+    "gAbilityNames": {
+      "address": 139814896,
+      "kind": "data"
+    },
+    "UnitStateEBHasBit3": {
+      "address": 135060285,
+      "kind": "thumb"
+    }
+  }
+}

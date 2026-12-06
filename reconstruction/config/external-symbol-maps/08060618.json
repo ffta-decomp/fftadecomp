@@ -1,0 +1,169 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gRoot": {
+      "address": 33616972,
+      "kind": "data"
+    },
+    "gSurface": {
+      "address": 50334096,
+      "kind": "data"
+    },
+    "gPending": {
+      "address": 50341876,
+      "kind": "data"
+    },
+    "gOwner": {
+      "address": 50341844,
+      "kind": "data"
+    },
+    "gSceneState": {
+      "address": 33616784,
+      "kind": "data"
+    },
+    "gDisplay": {
+      "address": 50334016,
+      "kind": "data"
+    },
+    "C_Callback": {
+      "address": 134611957,
+      "kind": "thumb"
+    },
+    "C_Initialize": {
+      "address": 134609821,
+      "kind": "thumb"
+    },
+    "C_Prepare": {
+      "address": 134610181,
+      "kind": "thumb"
+    },
+    "C_Consume": {
+      "address": 134613033,
+      "kind": "thumb"
+    },
+    "C_BeginScript": {
+      "address": 134608621,
+      "kind": "thumb"
+    },
+    "C_InitText": {
+      "address": 134313225,
+      "kind": "thumb"
+    },
+    "C_Effect": {
+      "address": 134315289,
+      "kind": "thumb"
+    },
+    "C_CloseMessage": {
+      "address": 134315561,
+      "kind": "thumb"
+    },
+    "C_StopScript": {
+      "address": 134241113,
+      "kind": "thumb"
+    },
+    "C_SetValue": {
+      "address": 134611409,
+      "kind": "thumb"
+    },
+    "C_SetSelector": {
+      "address": 134314149,
+      "kind": "thumb"
+    },
+    "C_Transition": {
+      "address": 134360721,
+      "kind": "thumb"
+    },
+    "C_CpuSet": {
+      "address": 135534701,
+      "kind": "thumb"
+    },
+    "C_Free": {
+      "address": 134359125,
+      "kind": "thumb"
+    },
+    "C_UpdateText": {
+      "address": 134308405,
+      "kind": "thumb"
+    },
+    "C_Ready": {
+      "address": 134611973,
+      "kind": "thumb"
+    },
+    "C_Poll": {
+      "address": 134612049,
+      "kind": "thumb"
+    },
+    "C_Choose": {
+      "address": 134612505,
+      "kind": "thumb"
+    },
+    "C_PollMessage": {
+      "address": 134613217,
+      "kind": "thumb"
+    },
+    "C_Random": {
+      "address": 135064821,
+      "kind": "thumb"
+    },
+    "C_Spawn": {
+      "address": 134256885,
+      "kind": "thumb"
+    },
+    "C_ScriptContext": {
+      "address": 134241277,
+      "kind": "thumb"
+    },
+    "C_Allocate": {
+      "address": 134359105,
+      "kind": "thumb"
+    },
+    "C_Copy": {
+      "address": 135545853,
+      "kind": "thumb"
+    },
+    "C_ScriptReady": {
+      "address": 134241201,
+      "kind": "thumb"
+    },
+    "C_Index": {
+      "address": 134314857,
+      "kind": "thumb"
+    },
+    "gKeys": {
+      "address": 50331648,
+      "kind": "data"
+    },
+    "P_Detail": {
+      "address": 134612353,
+      "kind": "thumb"
+    },
+    "P_Accept": {
+      "address": 134612073,
+      "kind": "thumb"
+    },
+    "P_Toggle": {
+      "address": 134612293,
+      "kind": "thumb"
+    },
+    "P_ChannelSound": {
+      "address": 135533937,
+      "kind": "thumb"
+    },
+    "P_Sound": {
+      "address": 135533889,
+      "kind": "thumb"
+    },
+    "P_Stop": {
+      "address": 134608541,
+      "kind": "thumb"
+    },
+    "P_Preview": {
+      "address": 134608933,
+      "kind": "thumb"
+    },
+    "P_Navigate": {
+      "address": 134609485,
+      "kind": "thumb"
+    }
+  }
+}

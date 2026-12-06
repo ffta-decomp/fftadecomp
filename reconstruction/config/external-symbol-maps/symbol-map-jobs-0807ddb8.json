@@ -1,0 +1,113 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "CopyCategoryTypes": {
+      "address": 135545853,
+      "kind": "thumb"
+    },
+    "DrawAbilityList": {
+      "address": 134732837,
+      "kind": "thumb"
+    },
+    "BuildAbilityList": {
+      "address": 134732141,
+      "kind": "thumb"
+    },
+    "GetWindowText": {
+      "address": 134789349,
+      "kind": "thumb"
+    },
+    "FillWindowText": {
+      "address": 134789209,
+      "kind": "thumb"
+    },
+    "InitializeAbilitySelection": {
+      "address": 134746989,
+      "kind": "thumb"
+    },
+    "RefreshAbilityPreview": {
+      "address": 134723673,
+      "kind": "thumb"
+    },
+    "ActivatePane": {
+      "address": 134782181,
+      "kind": "thumb"
+    },
+    "HidePane": {
+      "address": 134778717,
+      "kind": "thumb"
+    },
+    "SetWindowState": {
+      "address": 134784517,
+      "kind": "thumb"
+    },
+    "PollAbilitySelection": {
+      "address": 134761889,
+      "kind": "thumb"
+    },
+    "RecalculateUnitByte8": {
+      "address": 135041145,
+      "kind": "thumb"
+    },
+    "PlaySound": {
+      "address": 135533889,
+      "kind": "thumb"
+    },
+    "SetChildTask": {
+      "address": 134245113,
+      "kind": "thumb"
+    },
+    "AbilityChildPrimary": {
+      "address": 134727657,
+      "kind": "thumb"
+    },
+    "AbilityChildOther": {
+      "address": 134730305,
+      "kind": "thumb"
+    },
+    "ResetUnitPreview": {
+      "address": 134696169,
+      "kind": "thumb"
+    },
+    "LoadUnitPreview": {
+      "address": 134695509,
+      "kind": "thumb"
+    },
+    "RefreshPane": {
+      "address": 134706357,
+      "kind": "thumb"
+    },
+    "gAbilityContext": {
+      "address": 50341912,
+      "kind": "data"
+    },
+    "gWindows": {
+      "address": 50334176,
+      "kind": "data"
+    },
+    "gTaskSystem": {
+      "address": 50341680,
+      "kind": "data"
+    },
+    "gKeys": {
+      "address": 50331648,
+      "kind": "data"
+    },
+    "gResumeState": {
+      "address": 33616439,
+      "kind": "data"
+    },
+    "gWaitWindow": {
+      "address": 33616440,
+      "kind": "data"
+    },
+    "gEntryCount": {
+      "address": 33616441,
+      "kind": "data"
+    },
+    "gCategoryTypes": {
+      "address": 135567808,
+      "kind": "data"
+    }
+  }
+}

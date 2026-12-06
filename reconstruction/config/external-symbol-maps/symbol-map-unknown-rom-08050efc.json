@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "InitializeEntryText": {
+      "address": 134545585,
+      "kind": "thumb"
+    },
+    "InitializeEntryRows": {
+      "address": 134545869,
+      "kind": "thumb"
+    }
+  }
+}

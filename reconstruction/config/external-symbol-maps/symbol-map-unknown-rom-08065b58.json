@@ -1,0 +1,61 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "choice_owner": {
+      "address": 33616980,
+      "kind": "data"
+    },
+    "message_state": {
+      "address": 33562832,
+      "kind": "data"
+    },
+    "choice_text_bank": {
+      "address": 139214432,
+      "kind": "data"
+    },
+    "dialog_resource": {
+      "address": 50333872,
+      "kind": "data"
+    },
+    "dialog_auxiliary": {
+      "address": 50334096,
+      "kind": "data"
+    },
+    "AllocateChoiceWork": {
+      "address": 134241065,
+      "kind": "thumb"
+    },
+    "FreeChoiceWork": {
+      "address": 134241089,
+      "kind": "thumb"
+    },
+    "InitializeDialogContext": {
+      "address": 134317513,
+      "kind": "thumb"
+    },
+    "OpenChoiceDialog": {
+      "address": 134317605,
+      "kind": "thumb"
+    },
+    "PollChoiceDialog": {
+      "address": 134317969,
+      "kind": "thumb"
+    },
+    "SetDialogFlag1": {
+      "address": 134318761,
+      "kind": "thumb"
+    },
+    "ClearChoiceViewport": {
+      "address": 134390465,
+      "kind": "thumb"
+    },
+    "RequestFixedDefinition": {
+      "address": 135533889,
+      "kind": "thumb"
+    },
+    "RequestDefinitionRoute": {
+      "address": 135533937,
+      "kind": "thumb"
+    }
+  }
+}

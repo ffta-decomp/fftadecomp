@@ -1,0 +1,77 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gAbilitySelection": {
+      "address": 33616952,
+      "kind": "data"
+    },
+    "gClearSelectionBytes": {
+      "address": 137811128,
+      "kind": "data"
+    },
+    "UnitStateEAHasBit2": {
+      "address": 135060093,
+      "kind": "thumb"
+    },
+    "ReadUnitCounterE6": {
+      "address": 135062545,
+      "kind": "thumb"
+    },
+    "ResolveClassJobCodes": {
+      "address": 135041545,
+      "kind": "thumb"
+    },
+    "ReadMappedClassValue": {
+      "address": 135042145,
+      "kind": "thumb"
+    },
+    "GetJobProperty": {
+      "address": 135038321,
+      "kind": "thumb"
+    },
+    "GetJobAbilityList": {
+      "address": 135058473,
+      "kind": "thumb"
+    },
+    "SelectUnitAbilityList": {
+      "address": 135056993,
+      "kind": "thumb"
+    },
+    "BuildMappedAbilityRows": {
+      "address": 134377677,
+      "kind": "thumb"
+    },
+    "BuildInventoryAbilityRows": {
+      "address": 134376337,
+      "kind": "thumb"
+    },
+    "BuildRelatedUnitAbilityRows": {
+      "address": 134377373,
+      "kind": "thumb"
+    },
+    "BuildUnitAbilityRows": {
+      "address": 134376773,
+      "kind": "thumb"
+    },
+    "ReadUnitField": {
+      "address": 135036581,
+      "kind": "thumb"
+    },
+    "GetContentConsumerContext": {
+      "address": 134835581,
+      "kind": "thumb"
+    },
+    "FindLowestEligibleUnitRecord": {
+      "address": 134836457,
+      "kind": "thumb"
+    },
+    "AdjustAbilityListWidth": {
+      "address": 134298285,
+      "kind": "thumb"
+    },
+    "_call_via_r2": {
+      "address": 135537229,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "AllocateWorkspace": {
+      "address": 134260309,
+      "kind": "thumb"
+    },
+    "FreeWorkspace": {
+      "address": 134260329,
+      "kind": "thumb"
+    },
+    "CollectRecords": {
+      "address": 135122185,
+      "kind": "thumb"
+    }
+  }
+}

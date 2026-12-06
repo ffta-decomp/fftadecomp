@@ -1,0 +1,29 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gRosterPanelOwner": {
+      "address": 50341912,
+      "kind": "data"
+    },
+    "gRosterPanelMode": {
+      "address": 33562832,
+      "kind": "data"
+    },
+    "gRosterPhysicalRecordPool": {
+      "address": 33554432,
+      "kind": "data"
+    },
+    "ResolveRosterTilemap": {
+      "address": 134789349,
+      "kind": "thumb"
+    },
+    "DrawRosterTileRun": {
+      "address": 134436473,
+      "kind": "thumb"
+    },
+    "DrawRosterDecimal": {
+      "address": 134437481,
+      "kind": "thumb"
+    }
+  }
+}

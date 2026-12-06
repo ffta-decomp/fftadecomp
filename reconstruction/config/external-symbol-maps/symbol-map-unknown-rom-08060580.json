@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gContentContext": {
+      "address": 33616972,
+      "kind": "data"
+    },
+    "gMenuContentIds": {
+      "address": 139632958,
+      "kind": "data"
+    },
+    "MapMenuEntryId": {
+      "address": 135050557,
+      "kind": "thumb"
+    }
+  }
+}

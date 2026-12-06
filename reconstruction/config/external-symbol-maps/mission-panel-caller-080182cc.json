@@ -1,0 +1,29 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gMenuText": {
+      "address": 137811576,
+      "kind": "data"
+    },
+    "gMissionMenu": {
+      "address": 33562832,
+      "kind": "data"
+    },
+    "gSceneFlags": {
+      "address": 33554432,
+      "kind": "data"
+    },
+    "GetMissionProperty": {
+      "address": 135062749,
+      "kind": "thumb"
+    },
+    "ReadSaveByte": {
+      "address": 135042473,
+      "kind": "thumb"
+    },
+    "CanUseCurrentContent": {
+      "address": 135064925,
+      "kind": "thumb"
+    }
+  }
+}

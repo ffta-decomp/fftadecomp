@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "AllocateMemory": {
+      "address": 134246713,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+#include "engine/tasks/task_tree.h"
+
+typedef signed char s8;
+typedef signed short s16;
+
+extern u32 ApplyRecordTransition(void *,u16,int,u16);
+void ApplyDefinitionRecordTransition(void *record, u16 first, u16 second)
+{
+    ApplyRecordTransition(record, first, ((const s8 *)record)[31], second);
+}

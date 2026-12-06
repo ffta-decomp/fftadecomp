@@ -1,0 +1,149 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "PollMessage": {
+      "address": 134289505,
+      "kind": "thumb"
+    },
+    "CloseMessage": {
+      "address": 134296421,
+      "kind": "thumb"
+    },
+    "GetConfirmation": {
+      "address": 134296449,
+      "kind": "thumb"
+    },
+    "SetMessageRoot": {
+      "address": 134296465,
+      "kind": "thumb"
+    },
+    "DrawMissionPane": {
+      "address": 134389321,
+      "kind": "thumb"
+    },
+    "ResetPane": {
+      "address": 134390465,
+      "kind": "thumb"
+    },
+    "RememberMission": {
+      "address": 134598921,
+      "kind": "thumb"
+    },
+    "ForgetMission": {
+      "address": 134598973,
+      "kind": "thumb"
+    },
+    "AdvanceSelection": {
+      "address": 134599917,
+      "kind": "thumb"
+    },
+    "UpdateSelection": {
+      "address": 134601033,
+      "kind": "thumb"
+    },
+    "PollSelection": {
+      "address": 134601233,
+      "kind": "thumb"
+    },
+    "HandleSelection": {
+      "address": 134601385,
+      "kind": "thumb"
+    },
+    "SelectContinuation": {
+      "address": 134602645,
+      "kind": "thumb"
+    },
+    "AdvanceMode5": {
+      "address": 134603605,
+      "kind": "thumb"
+    },
+    "AdvanceMode6": {
+      "address": 134604225,
+      "kind": "thumb"
+    },
+    "InitializeMissionChoice": {
+      "address": 134604697,
+      "kind": "thumb"
+    },
+    "AdvanceMissionChoice": {
+      "address": 134604901,
+      "kind": "thumb"
+    },
+    "AdvanceMissionDetail": {
+      "address": 134605093,
+      "kind": "thumb"
+    },
+    "AdvanceMissionCommit": {
+      "address": 134605325,
+      "kind": "thumb"
+    },
+    "SetPanelMode": {
+      "address": 134607949,
+      "kind": "thumb"
+    },
+    "PollPanel": {
+      "address": 134608045,
+      "kind": "thumb"
+    },
+    "PopulatePanel": {
+      "address": 134608193,
+      "kind": "thumb"
+    },
+    "GetPanelMode": {
+      "address": 134614497,
+      "kind": "thumb"
+    },
+    "SetPanelRequest": {
+      "address": 134614509,
+      "kind": "thumb"
+    },
+    "ShowRootMessage": {
+      "address": 134615081,
+      "kind": "thumb"
+    },
+    "ShowMessage": {
+      "address": 134615289,
+      "kind": "thumb"
+    },
+    "ShowContextMessage": {
+      "address": 134616345,
+      "kind": "thumb"
+    },
+    "SetGameFlag": {
+      "address": 135042421,
+      "kind": "thumb"
+    },
+    "AssignMission": {
+      "address": 135072585,
+      "kind": "thumb"
+    },
+    "RemoveMission": {
+      "address": 135073493,
+      "kind": "thumb"
+    },
+    "NextSpecialMission": {
+      "address": 135081301,
+      "kind": "thumb"
+    },
+    "mission_root": {
+      "address": 33616968,
+      "kind": "data"
+    },
+    "mission_context": {
+      "address": 33562832,
+      "kind": "data"
+    },
+    "mission_save": {
+      "address": 33554432,
+      "kind": "data"
+    },
+    "keys": {
+      "address": 50331648,
+      "kind": "data"
+    },
+    "mission_display": {
+      "address": 50333872,
+      "kind": "data"
+    }
+  }
+}

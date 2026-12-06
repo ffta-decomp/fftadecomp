@@ -1,0 +1,53 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ReleaseBattleRouteRecord": {
+      "address": 134861913,
+      "kind": "thumb"
+    },
+    "GetContentConsumerContext": {
+      "address": 134835581,
+      "kind": "thumb"
+    },
+    "CollectBattleUnitRecordAddresses": {
+      "address": 134847709,
+      "kind": "thumb"
+    },
+    "DisposeBattleContentActor": {
+      "address": 134845889,
+      "kind": "thumb"
+    },
+    "ReleaseBattleActionRegistry": {
+      "address": 134845429,
+      "kind": "thumb"
+    },
+    "ClearFirstWord": {
+      "address": 134246797,
+      "kind": "thumb"
+    },
+    "GetManagedWorkAllocator": {
+      "address": 134805373,
+      "kind": "thumb"
+    },
+    "ReleaseGlobalPoolAllocation": {
+      "address": 134359125,
+      "kind": "thumb"
+    },
+    "ComputeBattleRecordPoolBytes": {
+      "address": 134357121,
+      "kind": "thumb"
+    },
+    "BattleObjectIndexOffset": {
+      "address": 135565629,
+      "kind": "thumb"
+    },
+    "ReleasePublishedBattleIndicator": {
+      "address": 134991957,
+      "kind": "thumb"
+    },
+    "_call_via_r2": {
+      "address": 135537229,
+      "kind": "thumb"
+    }
+  }
+}

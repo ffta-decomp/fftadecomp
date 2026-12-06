@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "EffectNextRandom": {
+      "address": 134227973,
+      "kind": "thumb"
+    },
+    "EffectSignedRemainder": {
+      "address": 135539025,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "CanTargetEvade": {
+      "address": 135447917,
+      "kind": "thumb"
+    },
+    "CheckTargetFacing": {
+      "address": 135459045,
+      "kind": "thumb"
+    },
+    "CheckAbilityAvoidance": {
+      "address": 135448013,
+      "kind": "thumb"
+    },
+    "ReadTargetAvoidance": {
+      "address": 135448505,
+      "kind": "thumb"
+    },
+    "ClassifyRelativeFacing": {
+      "address": 135448321,
+      "kind": "thumb"
+    },
+    "ReadPairAvoidanceAdjustment": {
+      "address": 135448117,
+      "kind": "thumb"
+    },
+    "ReadSourceAbilityAdjustment": {
+      "address": 135448081,
+      "kind": "thumb"
+    },
+    "ClampAvoidance": {
+      "address": 135448177,
+      "kind": "thumb"
+    },
+    "gFacingDivisors": {
+      "address": 138052676,
+      "kind": "data"
+    },
+    "__divsi3": {
+      "address": 135538361,
+      "kind": "thumb"
+    }
+  }
+}

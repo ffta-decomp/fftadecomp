@@ -1,0 +1,53 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "TransitionShadow": {
+      "address": 50334016,
+      "kind": "data"
+    },
+    "TransitionObjectFields": {
+      "address": 137969716,
+      "kind": "data"
+    },
+    "StartTransitionCoordinates": {
+      "address": 134836029,
+      "kind": "thumb"
+    },
+    "PollTransitionCoordinates": {
+      "address": 134836093,
+      "kind": "thumb"
+    },
+    "ApplyTransitionNodeOperation": {
+      "address": 134841197,
+      "kind": "thumb"
+    },
+    "PlayTransitionSound": {
+      "address": 135533857,
+      "kind": "thumb"
+    },
+    "SetTransitionNodeDuration": {
+      "address": 134849177,
+      "kind": "thumb"
+    },
+    "CreateTransitionEffect": {
+      "address": 134814409,
+      "kind": "thumb"
+    },
+    "PollTransitionEffect": {
+      "address": 134814641,
+      "kind": "thumb"
+    },
+    "DestroyTransitionEffect": {
+      "address": 134816305,
+      "kind": "thumb"
+    },
+    "DivideTransitionSigned": {
+      "address": 135538361,
+      "kind": "thumb"
+    },
+    "_call_via_r4": {
+      "address": 135537237,
+      "kind": "thumb"
+    }
+  }
+}

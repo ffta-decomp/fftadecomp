@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gBattleQueryContext": {
+      "address": 33620464,
+      "kind": "data"
+    },
+    "QueryContextSelector": {
+      "address": 134991569,
+      "kind": "thumb"
+    }
+  }
+}

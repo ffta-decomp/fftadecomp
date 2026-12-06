@@ -1,0 +1,25 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "CoordinateState": {
+      "address": 33587008,
+      "kind": "data"
+    },
+    "AdvanceCoordinateCurve": {
+      "address": 134248097,
+      "kind": "thumb"
+    },
+    "IsCoordinateCurveComplete": {
+      "address": 134248577,
+      "kind": "thumb"
+    },
+    "AdvanceAdaptiveCoordinateRequest": {
+      "address": 134330521,
+      "kind": "thumb"
+    },
+    "SetCurrentCoordinates": {
+      "address": 134342113,
+      "kind": "thumb"
+    }
+  }
+}

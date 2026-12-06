@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gInventoryContext": {
+      "address": 50341912,
+      "kind": "data"
+    },
+    "PlayInventoryNavigationSound": {
+      "address": 135533889,
+      "kind": "thumb"
+    }
+  }
+}

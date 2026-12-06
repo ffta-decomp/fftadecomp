@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "AdvanceSaveNameEditor": {
+      "address": 135438469,
+      "kind": "thumb"
+    },
+    "CreateSceneCommandTask": {
+      "address": 135404429,
+      "kind": "thumb"
+    }
+  }
+}

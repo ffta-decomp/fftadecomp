@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gActionHandlers": {
+      "address": 139804272,
+      "kind": "data"
+    },
+    "ReadActionData": {
+      "address": 135056721,
+      "kind": "thumb"
+    }
+  }
+}

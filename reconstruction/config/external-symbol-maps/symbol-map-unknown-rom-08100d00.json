@@ -1,0 +1,89 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "CreateRestoreInitial": {
+      "address": 135136249,
+      "kind": "thumb"
+    },
+    "CleanupRestoreInputs": {
+      "address": 135084213,
+      "kind": "thumb"
+    },
+    "PollRestoreInitial": {
+      "address": 135136733,
+      "kind": "thumb"
+    },
+    "CountRestoreTargets": {
+      "address": 135104601,
+      "kind": "thumb"
+    },
+    "GetRestoreTarget": {
+      "address": 135124133,
+      "kind": "thumb"
+    },
+    "ProjectRestoreTarget": {
+      "address": 135124809,
+      "kind": "thumb"
+    },
+    "CreateRestorePositioned": {
+      "address": 135094425,
+      "kind": "thumb"
+    },
+    "CreateRestoreSecondary": {
+      "address": 135122917,
+      "kind": "thumb"
+    },
+    "CreateRestoreStage": {
+      "address": 135134605,
+      "kind": "thumb"
+    },
+    "ReadProjectedOption": {
+      "address": 135117913,
+      "kind": "thumb"
+    },
+    "TestRestoreTargetBit7": {
+      "address": 135124353,
+      "kind": "thumb"
+    },
+    "CreateRestoreAuxiliary": {
+      "address": 135087877,
+      "kind": "thumb"
+    },
+    "SetRestoreActorMode": {
+      "address": 135127309,
+      "kind": "thumb"
+    },
+    "PollRestorePositioned": {
+      "address": 135094581,
+      "kind": "thumb"
+    },
+    "PollRestoreAuxiliary": {
+      "address": 135087989,
+      "kind": "thumb"
+    },
+    "PollRestoreSecondary": {
+      "address": 135117405,
+      "kind": "thumb"
+    },
+    "WriteProjectedOption": {
+      "address": 135117849,
+      "kind": "thumb"
+    },
+    "RestoreInitialResource": {
+      "address": 138013220,
+      "kind": "data"
+    },
+    "RestorePositionedResource": {
+      "address": 138013244,
+      "kind": "data"
+    },
+    "RestoreStageResource": {
+      "address": 138013340,
+      "kind": "data"
+    },
+    "RestoreAuxiliaryResource": {
+      "address": 143965688,
+      "kind": "data"
+    }
+  }
+}

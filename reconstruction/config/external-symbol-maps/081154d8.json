@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "CreateScript": {
+      "address": 135085725,
+      "kind": "thumb"
+    },
+    "PollScript": {
+      "address": 135085833,
+      "kind": "thumb"
+    },
+    "LayerMask": {
+      "address": 134231465,
+      "kind": "thumb"
+    }
+  }
+}

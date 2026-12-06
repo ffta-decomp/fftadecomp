@@ -1,0 +1,21 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gExchangeState": {
+      "address": 33616976,
+      "kind": "data"
+    },
+    "gLinkStatus": {
+      "address": 50342048,
+      "kind": "data"
+    },
+    "gLinkReceive": {
+      "address": 50342032,
+      "kind": "data"
+    },
+    "gLinkTransmit": {
+      "address": 50342736,
+      "kind": "data"
+    }
+  }
+}

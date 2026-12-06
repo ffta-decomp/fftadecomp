@@ -1,0 +1,25 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gStateSlots": {
+      "address": 33566328,
+      "kind": "data"
+    },
+    "UnitField27HasBit14": {
+      "address": 135037625,
+      "kind": "thumb"
+    },
+    "UnitPredicate_000C8260": {
+      "address": 135037537,
+      "kind": "thumb"
+    },
+    "UnitPredicate_0012C960": {
+      "address": 135448929,
+      "kind": "thumb"
+    },
+    "DivideSigned": {
+      "address": 135538361,
+      "kind": "thumb"
+    }
+  }
+}

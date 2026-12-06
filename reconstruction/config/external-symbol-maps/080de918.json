@@ -1,0 +1,25 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "Predicate": {
+      "address": 135124785,
+      "kind": "thumb"
+    },
+    "Create": {
+      "address": 135127265,
+      "kind": "thumb"
+    },
+    "IndexedCue": {
+      "address": 135533937,
+      "kind": "thumb"
+    },
+    "DefaultCue": {
+      "address": 135533857,
+      "kind": "thumb"
+    },
+    "Poll": {
+      "address": 135117405,
+      "kind": "thumb"
+    }
+  }
+}

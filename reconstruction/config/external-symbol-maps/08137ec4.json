@@ -1,0 +1,97 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gSaveLayerA": {
+      "address": 50335328,
+      "kind": "data"
+    },
+    "gSaveLayerB": {
+      "address": 50335360,
+      "kind": "data"
+    },
+    "gSaveLayerC": {
+      "address": 50333872,
+      "kind": "data"
+    },
+    "gSaveLayerD": {
+      "address": 50334096,
+      "kind": "data"
+    },
+    "gSaveWindowScratch": {
+      "address": 33569968,
+      "kind": "data"
+    },
+    "gSaveWindowBankA": {
+      "address": 138056908,
+      "kind": "data"
+    },
+    "gSaveWindowBankB": {
+      "address": 138058916,
+      "kind": "data"
+    },
+    "gSaveWindowBankC": {
+      "address": 138056620,
+      "kind": "data"
+    },
+    "gSaveWindowPackedA": {
+      "address": 138101268,
+      "kind": "data"
+    },
+    "gSaveWindowPackedB": {
+      "address": 138132024,
+      "kind": "data"
+    },
+    "gSaveWindowPackedC": {
+      "address": 138132604,
+      "kind": "data"
+    },
+    "gSaveWindowPackedD": {
+      "address": 138105764,
+      "kind": "data"
+    },
+    "gSaveWindowVramA": {
+      "address": 100696064,
+      "kind": "data"
+    },
+    "gSaveWindowVramB": {
+      "address": 100698688,
+      "kind": "data"
+    },
+    "gSaveWindowVramC": {
+      "address": 100700800,
+      "kind": "data"
+    },
+    "gSaveWindowVramD": {
+      "address": 100708064,
+      "kind": "data"
+    },
+    "gSaveWindowVramE": {
+      "address": 100738048,
+      "kind": "data"
+    },
+    "gSaveWindowVramF": {
+      "address": 100738304,
+      "kind": "data"
+    },
+    "gSaveWindowVramG": {
+      "address": 100742656,
+      "kind": "data"
+    },
+    "RetailCall_0814186C": {
+      "address": 135534701,
+      "kind": "thumb"
+    },
+    "RetailCall_08005318": {
+      "address": 134239001,
+      "kind": "thumb"
+    },
+    "RetailCall_0800543C": {
+      "address": 134239293,
+      "kind": "thumb"
+    },
+    "RetailCall_08137C4C": {
+      "address": 135494733,
+      "kind": "thumb"
+    }
+  }
+}

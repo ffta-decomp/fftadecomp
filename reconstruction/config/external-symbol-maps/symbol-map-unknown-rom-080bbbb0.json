@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gClearBytesRoutine": {
+      "address": 137811128,
+      "kind": "data"
+    },
+    "CallMemoryRoutine": {
+      "address": 135537229,
+      "kind": "thumb"
+    }
+  }
+}

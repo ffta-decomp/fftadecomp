@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "CancelDmaChannel": {
+      "address": 134221201,
+      "kind": "thumb"
+    }
+  }
+}

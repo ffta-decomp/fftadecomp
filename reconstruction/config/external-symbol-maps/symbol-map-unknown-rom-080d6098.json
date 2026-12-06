@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ReadCurrentDefinitionCoordinates": {
+      "address": 134342385,
+      "kind": "thumb"
+    },
+    "CreateTaskInCurrentGroup": {
+      "address": 134241133,
+      "kind": "thumb"
+    },
+    "PositionedDefinitionCallback": {
+      "address": 135089645,
+      "kind": "thumb"
+    }
+  }
+}

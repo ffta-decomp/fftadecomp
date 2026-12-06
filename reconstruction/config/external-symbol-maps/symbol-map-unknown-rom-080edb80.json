@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "GetRecordNestedPointer": {
+      "address": 135124093,
+      "kind": "thumb"
+    },
+    "SetCollectedRecordFlag": {
+      "address": 135118549,
+      "kind": "thumb"
+    }
+  }
+}

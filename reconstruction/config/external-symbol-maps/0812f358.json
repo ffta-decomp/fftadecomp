@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gBattleActionContext": {
+      "address": 33616880,
+      "kind": "data"
+    },
+    "ReadDefaultActionKind": {
+      "address": 135477617,
+      "kind": "thumb"
+    }
+  }
+}

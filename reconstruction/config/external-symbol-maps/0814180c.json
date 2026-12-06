@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gContextGate": {
+      "address": 33588440,
+      "kind": "data"
+    },
+    "gFixedContext": {
+      "address": 33616544,
+      "kind": "data"
+    }
+  }
+}

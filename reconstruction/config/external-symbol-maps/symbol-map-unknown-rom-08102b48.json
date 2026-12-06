@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "blocked": {
+      "address": 135084885,
+      "kind": "thumb"
+    },
+    "effect": {
+      "address": 135275497,
+      "kind": "thumb"
+    },
+    "create": {
+      "address": 134241133,
+      "kind": "thumb"
+    }
+  }
+}

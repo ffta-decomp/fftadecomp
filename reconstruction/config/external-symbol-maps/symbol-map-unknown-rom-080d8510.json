@@ -1,0 +1,21 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ReadMapCellKind": {
+      "address": 134335513,
+      "kind": "thumb"
+    },
+    "ReadMapCellPosition": {
+      "address": 134335097,
+      "kind": "thumb"
+    },
+    "ProjectBattlePoint": {
+      "address": 134334745,
+      "kind": "thumb"
+    },
+    "ConfigurePositionTransition": {
+      "address": 134331285,
+      "kind": "thumb"
+    }
+  }
+}

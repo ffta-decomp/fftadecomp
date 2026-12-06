@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "QueryCellPayload": {
+      "address": 134335613,
+      "kind": "thumb"
+    },
+    "ReadCellFlags": {
+      "address": 134335753,
+      "kind": "thumb"
+    }
+  }
+}

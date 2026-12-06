@@ -1,0 +1,33 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "clear_text": {
+      "address": 134296465,
+      "kind": "thumb"
+    },
+    "text_setup": {
+      "address": 134322829,
+      "kind": "thumb"
+    },
+    "refresh_default": {
+      "address": 134296629,
+      "kind": "thumb"
+    },
+    "refresh_a": {
+      "address": 134616497,
+      "kind": "thumb"
+    },
+    "refresh_b": {
+      "address": 134616521,
+      "kind": "thumb"
+    },
+    "payload": {
+      "address": 134241277,
+      "kind": "thumb"
+    },
+    "row_visible": {
+      "address": 134315289,
+      "kind": "thumb"
+    }
+  }
+}

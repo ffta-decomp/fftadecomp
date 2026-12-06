@@ -1,0 +1,53 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ResolveRecord": {
+      "address": 135124809,
+      "kind": "thumb"
+    },
+    "CopyBytes": {
+      "address": 135545853,
+      "kind": "thumb"
+    },
+    "ReadCoordinates": {
+      "address": 135105373,
+      "kind": "thumb"
+    },
+    "ProjectActor": {
+      "address": 135118201,
+      "kind": "thumb"
+    },
+    "CreateEffect": {
+      "address": 135093441,
+      "kind": "thumb"
+    },
+    "SetEffectDirection": {
+      "address": 134287641,
+      "kind": "thumb"
+    },
+    "CreatePending": {
+      "address": 135133669,
+      "kind": "thumb"
+    },
+    "PollEffect": {
+      "address": 134288517,
+      "kind": "thumb"
+    },
+    "PollPending": {
+      "address": 135117405,
+      "kind": "thumb"
+    },
+    "DirectionModes": {
+      "address": 135568676,
+      "kind": "data"
+    },
+    "DirectionFrames": {
+      "address": 135568680,
+      "kind": "data"
+    },
+    "EffectAsset": {
+      "address": 139470176,
+      "kind": "data"
+    }
+  }
+}

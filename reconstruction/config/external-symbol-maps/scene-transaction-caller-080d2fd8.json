@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gProgress": {
+      "address": 33565876,
+      "kind": "data"
+    },
+    "SetIndexedFlag": {
+      "address": 135042497,
+      "kind": "thumb"
+    },
+    "SetGameFlag": {
+      "address": 135042421,
+      "kind": "thumb"
+    }
+  }
+}

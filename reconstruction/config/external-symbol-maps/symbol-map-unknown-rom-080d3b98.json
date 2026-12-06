@@ -1,0 +1,21 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "DefinitionEntries": {
+      "address": 137971672,
+      "kind": "data"
+    },
+    "GetRecordNestedPointer": {
+      "address": 135124093,
+      "kind": "thumb"
+    },
+    "GetNestedRecordUnit": {
+      "address": 135124089,
+      "kind": "thumb"
+    },
+    "UnitField03InRange6To18": {
+      "address": 135037829,
+      "kind": "thumb"
+    }
+  }
+}

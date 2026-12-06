@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ReadPolicyProperty": {
+      "address": 135041777,
+      "kind": "thumb"
+    },
+    "TestUnitE90": {
+      "address": 135059805,
+      "kind": "thumb"
+    },
+    "SumEquipmentProperty": {
+      "address": 135046385,
+      "kind": "thumb"
+    }
+  }
+}

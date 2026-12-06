@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gOfferContext": {
+      "address": 33616936,
+      "kind": "data"
+    },
+    "gOfferStock": {
+      "address": 33562428,
+      "kind": "data"
+    }
+  }
+}

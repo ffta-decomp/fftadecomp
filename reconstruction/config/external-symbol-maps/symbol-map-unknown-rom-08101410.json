@@ -1,0 +1,101 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "CreateRequestInitial": {
+      "address": 135136249,
+      "kind": "thumb"
+    },
+    "CleanupRequestInputs": {
+      "address": 135084213,
+      "kind": "thumb"
+    },
+    "PollRequestInitial": {
+      "address": 135136733,
+      "kind": "thumb"
+    },
+    "ShouldSkipRequestSequence": {
+      "address": 135084885,
+      "kind": "thumb"
+    },
+    "GetRequestTarget": {
+      "address": 135124133,
+      "kind": "thumb"
+    },
+    "RequestMotionChild": {
+      "address": 135270129,
+      "kind": "thumb"
+    },
+    "CreateRequestChild": {
+      "address": 134241133,
+      "kind": "thumb"
+    },
+    "GetRequestActor": {
+      "address": 135124093,
+      "kind": "thumb"
+    },
+    "SetRequestActorMode": {
+      "address": 135127309,
+      "kind": "thumb"
+    },
+    "RestoreRequestActorMotion": {
+      "address": 135127953,
+      "kind": "thumb"
+    },
+    "CountRequestTargets": {
+      "address": 135104601,
+      "kind": "thumb"
+    },
+    "ReadRequestActorCoordinates": {
+      "address": 135118201,
+      "kind": "thumb"
+    },
+    "CreateRequestSpecial": {
+      "address": 135133745,
+      "kind": "thumb"
+    },
+    "ProjectRequestTarget": {
+      "address": 135124809,
+      "kind": "thumb"
+    },
+    "CreateRequestPositioned": {
+      "address": 135094425,
+      "kind": "thumb"
+    },
+    "CreateRequestSecondary": {
+      "address": 135122917,
+      "kind": "thumb"
+    },
+    "CreateRequestStage": {
+      "address": 135134605,
+      "kind": "thumb"
+    },
+    "PollRequestChild": {
+      "address": 135136541,
+      "kind": "thumb"
+    },
+    "PollRequestPositioned": {
+      "address": 135094581,
+      "kind": "thumb"
+    },
+    "PollRequestSecondary": {
+      "address": 135117405,
+      "kind": "thumb"
+    },
+    "RequestInitialResource": {
+      "address": 138013396,
+      "kind": "data"
+    },
+    "RequestPositionedResource": {
+      "address": 138013444,
+      "kind": "data"
+    },
+    "RequestSecondaryResource": {
+      "address": 138013492,
+      "kind": "data"
+    },
+    "RequestStageResource": {
+      "address": 138013520,
+      "kind": "data"
+    }
+  }
+}

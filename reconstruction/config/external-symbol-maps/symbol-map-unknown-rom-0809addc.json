@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ApplyEquippedItemStateBits": {
+      "address": 135458137,
+      "kind": "thumb"
+    }
+  }
+}

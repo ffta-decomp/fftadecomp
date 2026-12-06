@@ -1,0 +1,85 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "AlternateCursorLeft": {
+      "address": 139573874,
+      "kind": "data"
+    },
+    "AlternateCursorRight": {
+      "address": 139573882,
+      "kind": "data"
+    },
+    "ModeThreeHandler": {
+      "address": 134640817,
+      "kind": "data"
+    },
+    "ModeFourHandler": {
+      "address": 134640901,
+      "kind": "data"
+    },
+    "ModeFiveHandler": {
+      "address": 134640937,
+      "kind": "data"
+    },
+    "ModeSixHandler": {
+      "address": 134641013,
+      "kind": "data"
+    },
+    "SelectionPrimaryCallback": {
+      "address": 134315649,
+      "kind": "data"
+    },
+    "SelectionMoreCallback": {
+      "address": 134315781,
+      "kind": "data"
+    },
+    "SetCursorDescriptor": {
+      "address": 134315945,
+      "kind": "thumb"
+    },
+    "SetControllerData": {
+      "address": 134308369,
+      "kind": "thumb"
+    },
+    "SetSelectionCallbackContext": {
+      "address": 134314693,
+      "kind": "thumb"
+    },
+    "QueryVisibleRows": {
+      "address": 134314833,
+      "kind": "thumb"
+    },
+    "ApplySelectionFields": {
+      "address": 134314713,
+      "kind": "thumb"
+    },
+    "SetRowAttribute": {
+      "address": 134314741,
+      "kind": "thumb"
+    },
+    "DrawMenuRow": {
+      "address": 134641401,
+      "kind": "thumb"
+    },
+    "MarkMenuRow": {
+      "address": 134643273,
+      "kind": "thumb"
+    },
+    "BindControllerCallbacks": {
+      "address": 134307161,
+      "kind": "thumb"
+    },
+    "SetSelectionRow": {
+      "address": 134315953,
+      "kind": "thumb"
+    },
+    "UpdateControllerWidgets": {
+      "address": 134308405,
+      "kind": "thumb"
+    },
+    "RestoreSelectionFlags": {
+      "address": 134315289,
+      "kind": "thumb"
+    }
+  }
+}

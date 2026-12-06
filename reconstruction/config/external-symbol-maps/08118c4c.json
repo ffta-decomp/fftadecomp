@@ -1,0 +1,29 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "FillHalfwords": {
+      "address": 135534701,
+      "kind": "thumb"
+    },
+    "CreateAuthoredChild": {
+      "address": 135136249,
+      "kind": "thumb"
+    },
+    "AdvanceAuthoredChild": {
+      "address": 135136733,
+      "kind": "thumb"
+    },
+    "CreateTimedChild": {
+      "address": 135157397,
+      "kind": "thumb"
+    },
+    "TriggerCue": {
+      "address": 135118549,
+      "kind": "thumb"
+    },
+    "AdvanceTimedChild": {
+      "address": 135136541,
+      "kind": "thumb"
+    }
+  }
+}

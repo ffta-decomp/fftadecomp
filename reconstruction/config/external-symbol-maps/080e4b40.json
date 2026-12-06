@@ -1,0 +1,93 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ResolveRecord": {
+      "address": 135124809,
+      "kind": "thumb"
+    },
+    "CpuSet": {
+      "address": 135534701,
+      "kind": "thumb"
+    },
+    "LoadVariantAsset": {
+      "address": 135087569,
+      "kind": "thumb"
+    },
+    "PlaceResource": {
+      "address": 135098913,
+      "kind": "thumb"
+    },
+    "CreateScript": {
+      "address": 135087877,
+      "kind": "thumb"
+    },
+    "CreateDefinition": {
+      "address": 135122917,
+      "kind": "thumb"
+    },
+    "CreateContinuation": {
+      "address": 135134605,
+      "kind": "thumb"
+    },
+    "PollScript": {
+      "address": 135087989,
+      "kind": "thumb"
+    },
+    "LayerMask": {
+      "address": 134231465,
+      "kind": "thumb"
+    },
+    "DisplayShadow": {
+      "address": 50334016,
+      "kind": "data"
+    },
+    "CreateEffect": {
+      "address": 135094425,
+      "kind": "thumb"
+    },
+    "PollEffect": {
+      "address": 135094581,
+      "kind": "thumb"
+    },
+    "PollDefinition": {
+      "address": 135117405,
+      "kind": "thumb"
+    },
+    "VariantAsset": {
+      "address": 143565524,
+      "kind": "data"
+    },
+    "BaseResource": {
+      "address": 143611020,
+      "kind": "data"
+    },
+    "Script0": {
+      "address": 143955168,
+      "kind": "data"
+    },
+    "Script1": {
+      "address": 143959056,
+      "kind": "data"
+    },
+    "ScriptA": {
+      "address": 143955240,
+      "kind": "data"
+    },
+    "ScriptB": {
+      "address": 143961232,
+      "kind": "data"
+    },
+    "DefinitionSequence": {
+      "address": 137981320,
+      "kind": "data"
+    },
+    "ContinuationSequence": {
+      "address": 137981340,
+      "kind": "data"
+    },
+    "EffectSequence": {
+      "address": 137981296,
+      "kind": "data"
+    }
+  }
+}

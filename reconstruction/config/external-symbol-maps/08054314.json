@@ -1,0 +1,37 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "MenuTileLayer": {
+      "address": 50333872,
+      "kind": "data"
+    },
+    "MenuContentArchive": {
+      "address": 139617920,
+      "kind": "data"
+    },
+    "LoadItemIconGraphic": {
+      "address": 135051649,
+      "kind": "thumb"
+    },
+    "QuerySelectionIndex": {
+      "address": 134314857,
+      "kind": "thumb"
+    },
+    "SignedModulo": {
+      "address": 135539025,
+      "kind": "thumb"
+    },
+    "ClearTileUnits": {
+      "address": 134298249,
+      "kind": "thumb"
+    },
+    "BiosCpuSet": {
+      "address": 135534701,
+      "kind": "thumb"
+    },
+    "ProcessText": {
+      "address": 134304017,
+      "kind": "thumb"
+    }
+  }
+}

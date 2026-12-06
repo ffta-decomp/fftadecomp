@@ -1,0 +1,57 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "NativeInputWords_03000000": {
+      "address": 50331648,
+      "kind": "data"
+    },
+    "NativeMenuResourceRoot_03000E30": {
+      "address": 50335280,
+      "kind": "data"
+    },
+    "gRegistrationRoot_03002818": {
+      "address": 50341912,
+      "kind": "data"
+    },
+    "gRegistrationResourceBytes_030009E0": {
+      "address": 50334176,
+      "kind": "data"
+    },
+    "gRegistrationNext_0200F28C": {
+      "address": 33616524,
+      "kind": "data"
+    },
+    "gRegistrationSlot_0200F28D": {
+      "address": 33616525,
+      "kind": "data"
+    },
+    "gRegistrationScratch_02003CB0": {
+      "address": 33569968,
+      "kind": "data"
+    },
+    "gRegistrationGraphics_03000990": {
+      "address": 50334096,
+      "kind": "data"
+    },
+    "gRegistrationPrompt_03000E80": {
+      "address": 50335360,
+      "kind": "data"
+    },
+    "gRegistrationCopyBytes_03003860": {
+      "address": 50346080,
+      "kind": "data"
+    },
+    "gRegistrationHalfwords_0894FF54": {
+      "address": 143982420,
+      "kind": "data"
+    },
+    "gRegistrationGraphics_0894EAF4": {
+      "address": 143977204,
+      "kind": "data"
+    },
+    "gRegistrationLayout_0894EB80": {
+      "address": 143977344,
+      "kind": "data"
+    }
+  }
+}

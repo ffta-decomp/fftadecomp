@@ -1,0 +1,21 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "InspectEquipmentMode0": {
+      "address": 135050381,
+      "kind": "thumb"
+    },
+    "gActiveSelection": {
+      "address": 33616952,
+      "kind": "data"
+    },
+    "gItemListResource": {
+      "address": 138058916,
+      "kind": "data"
+    },
+    "gSmallListLayouts": {
+      "address": 137958478,
+      "kind": "data"
+    }
+  }
+}

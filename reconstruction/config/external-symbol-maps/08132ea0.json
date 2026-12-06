@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "CollectSourceAbilityRecords": {
+      "address": 135478473,
+      "kind": "thumb"
+    },
+    "FindIncompleteUnitAbility": {
+      "address": 135474733,
+      "kind": "thumb"
+    }
+  }
+}

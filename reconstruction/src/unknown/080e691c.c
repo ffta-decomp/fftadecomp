@@ -1,0 +1,77 @@
+#include "ffta/unsigned_types.h"
+typedef signed int s32;
+typedef struct TaskNode TaskNode;
+struct SequenceEvent {u16 phase,unknown02;void *actor;u8 unknown08[12];short definition;u16 variant;u8 unknown18[4];};
+struct ChildEvent {u16 phase,unknown02;void *record;u8 unknown08[12];u16 ordinal,flags;u8 unknown18[4];};
+struct SequenceWork {u8 count,ordinal,delay,child_flags,variant,unknown05[3];void *actor;TaskNode *children[2],*opening;};
+typedef char EventSize[sizeof(struct SequenceEvent)==28?1:-1];
+typedef char ChildEventSize[sizeof(struct ChildEvent)==28?1:-1];
+typedef char WorkSize[sizeof(struct SequenceWork)==24?1:-1];
+extern TaskNode *CreateDefinitionEffectTask(void *,const void *,u8,u8,const void *,TaskNode *);
+extern void FinishDefinitionSequence(void);
+extern TaskNode *PollDefinitionEffectTask(TaskNode *);
+extern u32 CountDefinitionTargets(void *,u16);
+extern u32 PollDefinitionTaskArray(TaskNode **,u16);
+extern void *GetDefinitionTargetRecord(void *,u8);
+extern TaskNode *CreateDefinitionTask(const void *,u16,const void *,TaskNode *);
+extern const u8 gOpeningSequence[],gChildEntry[];
+
+
+s32 AdvanceAuthoredVariantTargetSequence(TaskNode *,struct SequenceEvent *,struct SequenceWork *) __asm__("OriginalActionCallback_000E691C");
+s32 AdvanceAuthoredVariantTargetSequence(TaskNode *parent,struct SequenceEvent *event,struct SequenceWork *work)
+{
+ struct ChildEvent child;
+ u16 phase=event->phase;
+ switch(phase) {
+ case 0: {
+  u8 count;
+  work->variant=(u8)event->variant;
+  work->actor=event->actor;
+  work->child_flags=phase;
+  if(event->definition==303)work->child_flags=1;
+  count=4;
+  if(work->variant!=0)count=0;
+  work->opening=CreateDefinitionEffectTask(work->actor,gOpeningSequence,count,1,0,parent);
+  break;
+ }
+ case 1:FinishDefinitionSequence();break;
+ case 256: {
+  TaskNode *opening;u32 count;
+  opening=PollDefinitionEffectTask(work->opening);work->opening=opening;
+  if(opening!=0)break;
+  count=CountDefinitionTargets(work->actor,0);work->count=count;
+  if((u8)count==0){event->phase=2;break;}
+  work->delay=1;++event->phase;break;
+ }
+ case 257: {
+  TaskNode **children=work->children;u32 slot,pointer_snapshot,ordinal,raw_ordinal,shifted_ordinal;
+  TaskNode *created;u32 slot_offset,slot_address;
+  PollDefinitionTaskArray(children,2);
+  if(--work->delay!=0)break;
+  /* Snapshot the actual full pointer before the opaque lookup/spawn.
+   * The original derives a 0/1 slot with NEG/OR/unsigned bit31. */
+  pointer_snapshot=(u32)children[0];
+  slot=((0U-pointer_snapshot)|pointer_snapshot)>>31;
+  child.ordinal=work->ordinal;child.flags=work->child_flags;
+  child.record=GetDefinitionTargetRecord(work->actor,work->ordinal);
+  created=CreateDefinitionTask(gChildEntry,56,&child,parent);
+  slot_offset=slot<<2;
+  slot_address=(u32)children+slot_offset;
+  *(TaskNode **)slot_address=created;
+  work->delay=52;
+  raw_ordinal=work->ordinal+1;
+  work->ordinal=raw_ordinal;
+  /* This is the actual full shifted value after the byte store. Its
+   * unsigned projection is consumed next, not a mask kept across calls. */
+  shifted_ordinal=raw_ordinal<<24;
+  __asm__("" : "+r"(shifted_ordinal));
+  ordinal=shifted_ordinal>>24;
+  if(ordinal==work->count)++event->phase;
+  break;
+ }
+ case 258:
+  if((u8)PollDefinitionTaskArray(work->children,2)!=0)event->phase=2;
+  break;
+ }
+ return 0;
+}

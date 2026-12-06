@@ -1,0 +1,73 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gDefinitions": {
+      "address": 137995256,
+      "kind": "data"
+    },
+    "gServiceIds": {
+      "address": 137995232,
+      "kind": "data"
+    },
+    "ReadActionCount": {
+      "address": 135124117,
+      "kind": "thumb"
+    },
+    "ReadActionUnit": {
+      "address": 135124149,
+      "kind": "thumb"
+    },
+    "RequestUnitVisibility": {
+      "address": 135116857,
+      "kind": "thumb"
+    },
+    "ActionBusy": {
+      "address": 135105357,
+      "kind": "thumb"
+    },
+    "PollEffect": {
+      "address": 135117405,
+      "kind": "thumb"
+    },
+    "ReadTargetRecord": {
+      "address": 135124133,
+      "kind": "thumb"
+    },
+    "ResolveRecordPosition": {
+      "address": 135124809,
+      "kind": "thumb"
+    },
+    "RecordSpecialFlag": {
+      "address": 135124461,
+      "kind": "thumb"
+    },
+    "RecordValue": {
+      "address": 135124181,
+      "kind": "thumb"
+    },
+    "RecordProperty": {
+      "address": 134907993,
+      "kind": "thumb"
+    },
+    "RecordOptionalFlag": {
+      "address": 135124613,
+      "kind": "thumb"
+    },
+    "CreateRecordEffect": {
+      "address": 135122917,
+      "kind": "thumb"
+    },
+    "CreateOptionalEffect": {
+      "address": 135133453,
+      "kind": "thumb"
+    },
+    "RecordHasActor": {
+      "address": 135124353,
+      "kind": "thumb"
+    },
+    "DispatchIndexedService": {
+      "address": 135533937,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gSaveSelector": {
+      "address": 33554432,
+      "kind": "data"
+    },
+    "ResolveSceneSelector": {
+      "address": 134439761,
+      "kind": "thumb"
+    }
+  }
+}

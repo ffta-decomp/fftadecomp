@@ -1,0 +1,21 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "NResolveUnit": {
+      "address": 135419257,
+      "kind": "thumb"
+    },
+    "NUnitHasStatusBit8": {
+      "address": 135037797,
+      "kind": "thumb"
+    },
+    "NUnitHasStatusBit5": {
+      "address": 135037769,
+      "kind": "thumb"
+    },
+    "__divsi3": {
+      "address": 135538361,
+      "kind": "thumb"
+    }
+  }
+}

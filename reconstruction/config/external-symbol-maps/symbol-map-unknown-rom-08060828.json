@@ -1,0 +1,37 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gNativeMenuRoot": {
+      "address": 33616972,
+      "kind": "data"
+    },
+    "gNativeSelectionRuntime": {
+      "address": 50333872,
+      "kind": "data"
+    },
+    "gNativeWindowRuntime": {
+      "address": 50334096,
+      "kind": "data"
+    },
+    "SetCurrentNativeTextContext": {
+      "address": 134296465,
+      "kind": "thumb"
+    },
+    "ConfigureNativeTextRecord": {
+      "address": 134322829,
+      "kind": "thumb"
+    },
+    "EnableTextContextFlag512": {
+      "address": 134296629,
+      "kind": "thumb"
+    },
+    "InstallNativeMenuCallbackPair": {
+      "address": 134616497,
+      "kind": "thumb"
+    },
+    "RestoreNativeSelectionRequestFlags": {
+      "address": 134315289,
+      "kind": "thumb"
+    }
+  }
+}

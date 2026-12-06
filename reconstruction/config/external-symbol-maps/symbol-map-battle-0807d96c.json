@@ -1,0 +1,41 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gContext": {
+      "address": 50341912,
+      "kind": "data"
+    },
+    "gTexts": {
+      "address": 139814896,
+      "kind": "data"
+    },
+    "gPacked": {
+      "address": 139620932,
+      "kind": "data"
+    },
+    "gAbilityBanks": {
+      "address": 139573892,
+      "kind": "data"
+    },
+    "CopySnapshot": {
+      "address": 135545853,
+      "kind": "thumb"
+    },
+    "CollectPrimary": {
+      "address": 135040701,
+      "kind": "thumb"
+    },
+    "CollectCategory": {
+      "address": 135057337,
+      "kind": "thumb"
+    },
+    "AbilityStatus": {
+      "address": 134732013,
+      "kind": "thumb"
+    },
+    "gLayout": {
+      "address": 139814896,
+      "kind": "data"
+    }
+  }
+}

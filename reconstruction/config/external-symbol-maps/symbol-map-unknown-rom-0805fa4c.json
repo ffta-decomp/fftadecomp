@@ -1,0 +1,49 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "Input": {
+      "address": 50331648,
+      "kind": "data"
+    },
+    "Owner": {
+      "address": 33616972,
+      "kind": "data"
+    },
+    "RetailCall_080023d0": {
+      "address": 134226897,
+      "kind": "thumb"
+    },
+    "RetailCall_08017b68": {
+      "address": 134314857,
+      "kind": "thumb"
+    },
+    "RetailCall_08017be8": {
+      "address": 134314985,
+      "kind": "thumb"
+    },
+    "RetailCall_08017b50": {
+      "address": 134314833,
+      "kind": "thumb"
+    },
+    "RetailCall_08017af4": {
+      "address": 134314741,
+      "kind": "thumb"
+    },
+    "RetailCall_08017a90": {
+      "address": 134314641,
+      "kind": "thumb"
+    },
+    "RetailCall_0805f774": {
+      "address": 134608757,
+      "kind": "thumb"
+    },
+    "RetailCall_0805f708": {
+      "address": 134608649,
+      "kind": "thumb"
+    },
+    "RetailCall_08141540": {
+      "address": 135533889,
+      "kind": "thumb"
+    }
+  }
+}

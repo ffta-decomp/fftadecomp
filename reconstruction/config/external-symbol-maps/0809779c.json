@@ -1,0 +1,21 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ReadScaledEquipment": {
+      "address": 135046125,
+      "kind": "thumb"
+    },
+    "DivideUnsigned": {
+      "address": 135539377,
+      "kind": "thumb"
+    },
+    "TestStatus12": {
+      "address": 135037593,
+      "kind": "thumb"
+    },
+    "SetGridCell": {
+      "address": 135565761,
+      "kind": "thumb"
+    }
+  }
+}

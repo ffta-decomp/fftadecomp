@@ -1,0 +1,41 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gUnitTaskContext": {
+      "address": 33616960,
+      "kind": "data"
+    },
+    "gMemoryCopy": {
+      "address": 137811132,
+      "kind": "data"
+    },
+    "gUnitTaskPalettes": {
+      "address": 50346592,
+      "kind": "data"
+    },
+    "ReadUnitRecordPropertyAndSlot": {
+      "address": 134357561,
+      "kind": "thumb"
+    },
+    "GetUnitPalette": {
+      "address": 135051837,
+      "kind": "thumb"
+    },
+    "TransformPalette": {
+      "address": 135561477,
+      "kind": "thumb"
+    },
+    "CreateOrRefreshRecord": {
+      "address": 134354457,
+      "kind": "thumb"
+    },
+    "SetRecordGroupCoordinates": {
+      "address": 134356473,
+      "kind": "thumb"
+    },
+    "_call_via_r3": {
+      "address": 135537233,
+      "kind": "thumb"
+    }
+  }
+}

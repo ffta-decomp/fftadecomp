@@ -1,0 +1,57 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "Import_0810A134_SpawnTable": {
+      "address": 138025784,
+      "kind": "data"
+    },
+    "Import_0810A134_Model": {
+      "address": 135098913,
+      "kind": "thumb"
+    },
+    "Import_0810A134_Blend": {
+      "address": 135085725,
+      "kind": "thumb"
+    },
+    "Import_0810A134_Aux": {
+      "address": 135134605,
+      "kind": "thumb"
+    },
+    "Import_0810A134_Sprite": {
+      "address": 135093441,
+      "kind": "thumb"
+    },
+    "Import_0810A134_Position": {
+      "address": 134287425,
+      "kind": "thumb"
+    },
+    "Import_0810A134_Move": {
+      "address": 134285269,
+      "kind": "thumb"
+    },
+    "Import_0810A134_PollAll": {
+      "address": 135094053,
+      "kind": "thumb"
+    },
+    "Import_0810A134_PollBlend": {
+      "address": 135085833,
+      "kind": "thumb"
+    },
+    "Import_0810A134_Bytes088F669C": {
+      "address": 143615644,
+      "kind": "data"
+    },
+    "Import_0810A134_Bytes0894DDDC": {
+      "address": 143973852,
+      "kind": "data"
+    },
+    "Import_0810A134_Bytes083A1B30": {
+      "address": 138025776,
+      "kind": "data"
+    },
+    "Import_0810A134_Bytes085080A8": {
+      "address": 139493544,
+      "kind": "data"
+    }
+  }
+}

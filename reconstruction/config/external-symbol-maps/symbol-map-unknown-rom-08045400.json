@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ProgressionSelectorRecords": {
+      "address": 139868784,
+      "kind": "data"
+    },
+    "GetSceneSelectorValueByIndex": {
+      "address": 134439729,
+      "kind": "thumb"
+    }
+  }
+}

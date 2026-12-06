@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "PairChildCallback": {
+      "address": 135103365,
+      "kind": "thumb"
+    },
+    "CurrentTaskGroup": {
+      "address": 33616944,
+      "kind": "data"
+    },
+    "CreateGroupTask": {
+      "address": 134240597,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "RequestActorValue": {
+      "address": 135127341,
+      "kind": "thumb"
+    },
+    "RequestActorValueWithExtra": {
+      "address": 135127401,
+      "kind": "thumb"
+    },
+    "PollActorHandles": {
+      "address": 135127537,
+      "kind": "thumb"
+    }
+  }
+}

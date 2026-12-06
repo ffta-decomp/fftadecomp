@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "AdvanceOwnerCommandSequence": {
+      "address": 134905313,
+      "kind": "thumb"
+    }
+  }
+}

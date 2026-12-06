@@ -1,0 +1,45 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "GetContentContext": {
+      "address": 134835581,
+      "kind": "thumb"
+    },
+    "CollectRecords": {
+      "address": 134847709,
+      "kind": "thumb"
+    },
+    "Check8240": {
+      "address": 135037505,
+      "kind": "thumb"
+    },
+    "Check8260": {
+      "address": 135037537,
+      "kind": "thumb"
+    },
+    "Check8298": {
+      "address": 135037593,
+      "kind": "thumb"
+    },
+    "ReadUnitValue": {
+      "address": 135036581,
+      "kind": "thumb"
+    },
+    "CheckD92C": {
+      "address": 135059757,
+      "kind": "thumb"
+    },
+    "CheckD95C": {
+      "address": 135059805,
+      "kind": "thumb"
+    },
+    "CheckD9A4": {
+      "address": 135059877,
+      "kind": "thumb"
+    },
+    "CheckD9BC": {
+      "address": 135059901,
+      "kind": "thumb"
+    }
+  }
+}

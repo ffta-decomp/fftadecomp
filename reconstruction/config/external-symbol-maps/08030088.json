@@ -1,0 +1,45 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gSceneProgress": {
+      "address": 50341904,
+      "kind": "data"
+    },
+    "gSceneProgressData": {
+      "address": 33565712,
+      "kind": "data"
+    },
+    "gSceneConfiguration67c": {
+      "address": 137961024,
+      "kind": "data"
+    },
+    "gSceneConfiguration680": {
+      "address": 137966000,
+      "kind": "data"
+    },
+    "InitializeSceneSlot": {
+      "address": 134414405,
+      "kind": "thumb"
+    },
+    "SelectInitialProgressRegion": {
+      "address": 134496101,
+      "kind": "thumb"
+    },
+    "ResetRegionRecords": {
+      "address": 134496145,
+      "kind": "thumb"
+    },
+    "ClearMissionWorkingRecords": {
+      "address": 135081509,
+      "kind": "thumb"
+    },
+    "ResetMissionRecordMode": {
+      "address": 135081569,
+      "kind": "thumb"
+    },
+    "RefreshProgressionState": {
+      "address": 134438405,
+      "kind": "thumb"
+    }
+  }
+}

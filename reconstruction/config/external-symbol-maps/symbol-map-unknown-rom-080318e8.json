@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "NativeMapBufferWorkspace": {
+      "address": 50341696,
+      "kind": "data"
+    },
+    "NativeMapBufferRoot": {
+      "address": 50341904,
+      "kind": "data"
+    },
+    "NativeMapBufferResource": {
+      "address": 33569968,
+      "kind": "data"
+    }
+  }
+}

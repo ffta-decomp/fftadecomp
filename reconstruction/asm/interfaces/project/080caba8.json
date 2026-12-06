@@ -1,0 +1,41 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ClearEquipmentCounters": {
+      "address": 137811128,
+      "kind": "data"
+    },
+    "CopyEquipmentItems": {
+      "address": 137811132,
+      "kind": "data"
+    },
+    "gEquipmentClassMasks": {
+      "address": 139579636,
+      "kind": "data"
+    },
+    "ReadAbilitySlotBValue": {
+      "address": 135058701,
+      "kind": "thumb"
+    },
+    "GetUnitProperty": {
+      "address": 135041777,
+      "kind": "thumb"
+    },
+    "GetItemProperty": {
+      "address": 135047077,
+      "kind": "thumb"
+    },
+    "ReadUnitField": {
+      "address": 135036581,
+      "kind": "thumb"
+    },
+    "_call_via_r2": {
+      "address": 135537229,
+      "kind": "thumb"
+    },
+    "_call_via_r3": {
+      "address": 135537233,
+      "kind": "thumb"
+    }
+  }
+}

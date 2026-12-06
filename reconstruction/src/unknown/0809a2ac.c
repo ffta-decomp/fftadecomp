@@ -1,0 +1,14 @@
+#include "ffta/unsigned_types.h"
+typedef signed char s8;
+typedef signed int s32;
+struct BattleActor;
+/* These call-site declarations retain the original full signed projection;
+ * the existing implementations consume the low byte of direction. */
+extern void ApplyExistingActorVisual(struct BattleActor *, u16, s32, u32);
+extern void RefreshExistingActorValues(struct BattleActor *, u16, s32);
+void UpdateBattleActorAction(struct BattleActor *actor, u16 value,
+                             s8 direction, u8 automatic)
+{
+    ApplyExistingActorVisual(actor, value, direction, automatic);
+    RefreshExistingActorValues(actor, value, direction);
+}

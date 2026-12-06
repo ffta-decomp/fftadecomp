@@ -1,0 +1,29 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "GetGameFlag": {
+      "address": 135042369,
+      "kind": "thumb"
+    },
+    "CountAvailableMissionRecords": {
+      "address": 135072433,
+      "kind": "thumb"
+    },
+    "CountSelectedRecordFlags": {
+      "address": 135063721,
+      "kind": "thumb"
+    },
+    "CountNonzeroFourByteRecords": {
+      "address": 134548597,
+      "kind": "thumb"
+    },
+    "CountNonzeroSavedHalfwords": {
+      "address": 134548645,
+      "kind": "thumb"
+    },
+    "CountActiveContextRecords": {
+      "address": 134548713,
+      "kind": "thumb"
+    }
+  }
+}

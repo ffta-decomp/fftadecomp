@@ -1,0 +1,33 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "GetDefinitionTaskCallback": {
+      "address": 134241281,
+      "kind": "thumb"
+    },
+    "GetDefinitionTaskPayload": {
+      "address": 134241277,
+      "kind": "thumb"
+    },
+    "GetDefinitionTaskState": {
+      "address": 134241197,
+      "kind": "thumb"
+    },
+    "AdvanceDefinitionTransition": {
+      "address": 135090473,
+      "kind": "thumb"
+    },
+    "AdvanceDefinitionPointTransition": {
+      "address": 135091605,
+      "kind": "thumb"
+    },
+    "AdvanceAlternateDefinitionTransition": {
+      "address": 135092833,
+      "kind": "thumb"
+    },
+    "ReleaseDefinitionTask": {
+      "address": 134241113,
+      "kind": "thumb"
+    }
+  }
+}

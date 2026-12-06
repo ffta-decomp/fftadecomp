@@ -1,0 +1,25 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "CheckBattleAmountSuppression": {
+      "address": 135465065,
+      "kind": "thumb"
+    },
+    "ReadUnitEquipmentItems": {
+      "address": 135459033,
+      "kind": "thumb"
+    },
+    "CalculateBattleActionAmount": {
+      "address": 135462457,
+      "kind": "thumb"
+    },
+    "ReadUnitField": {
+      "address": 135036581,
+      "kind": "thumb"
+    },
+    "DivideSignedValues": {
+      "address": 135538361,
+      "kind": "thumb"
+    }
+  }
+}

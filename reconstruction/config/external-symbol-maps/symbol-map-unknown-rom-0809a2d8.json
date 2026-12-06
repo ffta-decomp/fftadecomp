@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ApplyExistingActorVisual": {
+      "address": 134837725,
+      "kind": "thumb"
+    },
+    "RefreshExistingActorValues": {
+      "address": 134838021,
+      "kind": "thumb"
+    }
+  }
+}

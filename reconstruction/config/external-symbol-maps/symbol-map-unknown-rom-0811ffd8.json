@@ -1,0 +1,77 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "CurveStageDisplay": {
+      "address": 50334016,
+      "kind": "data"
+    },
+    "CurveStarts": {
+      "address": 138049832,
+      "kind": "data"
+    },
+    "CurveEnds": {
+      "address": 138049852,
+      "kind": "data"
+    },
+    "StageLayerKinds": {
+      "address": 138049872,
+      "kind": "data"
+    },
+    "StageChildParameters": {
+      "address": 138049877,
+      "kind": "data"
+    },
+    "StageChildTimes": {
+      "address": 138049882,
+      "kind": "data"
+    },
+    "StageChildDisplacements": {
+      "address": 138049888,
+      "kind": "data"
+    },
+    "StageRasterChild_0811FD75": {
+      "address": 135396725,
+      "kind": "thumb"
+    },
+    "RetailCall_08003508": {
+      "address": 134231305,
+      "kind": "thumb"
+    },
+    "RetailCall_08003558": {
+      "address": 134231385,
+      "kind": "thumb"
+    },
+    "RetailCall_080035a8": {
+      "address": 134231465,
+      "kind": "thumb"
+    },
+    "RetailCall_08005b6c": {
+      "address": 134241133,
+      "kind": "thumb"
+    },
+    "RetailCall_080d4020": {
+      "address": 135086113,
+      "kind": "thumb"
+    },
+    "RetailCall_080d74e0": {
+      "address": 135099617,
+      "kind": "thumb"
+    },
+    "RetailCall_080e051c": {
+      "address": 135136541,
+      "kind": "thumb"
+    },
+    "RetailCall_080e0608": {
+      "address": 135136777,
+      "kind": "thumb"
+    },
+    "RetailCall_080e064c": {
+      "address": 135136845,
+      "kind": "thumb"
+    },
+    "RetailCall_080e0690": {
+      "address": 135136913,
+      "kind": "thumb"
+    }
+  }
+}

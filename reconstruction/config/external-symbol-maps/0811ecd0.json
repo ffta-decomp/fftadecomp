@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "CreateSceneTask": {
+      "address": 134241133,
+      "kind": "thumb"
+    }
+  }
+}

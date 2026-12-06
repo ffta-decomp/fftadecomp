@@ -1,0 +1,129 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "CreateDefinitionEffectTask": {
+      "address": 135136249,
+      "kind": "thumb"
+    },
+    "FinishDefinitionSequence": {
+      "address": 135084213,
+      "kind": "thumb"
+    },
+    "PollDefinitionEffectTask": {
+      "address": 135136733,
+      "kind": "thumb"
+    },
+    "CountDefinitionTargets": {
+      "address": 135104601,
+      "kind": "thumb"
+    },
+    "GetDefinitionTargetRecord": {
+      "address": 135124133,
+      "kind": "thumb"
+    },
+    "ProjectDefinitionRecord": {
+      "address": 135124809,
+      "kind": "thumb"
+    },
+    "PlaceDefinitionResource": {
+      "address": 135098913,
+      "kind": "thumb"
+    },
+    "CreateDefinitionPaletteTask": {
+      "address": 135087877,
+      "kind": "thumb"
+    },
+    "ConfigureDefinitionPalette": {
+      "address": 135088033,
+      "kind": "thumb"
+    },
+    "CreateDefinitionAuxiliaryTask": {
+      "address": 135085725,
+      "kind": "thumb"
+    },
+    "CreateDefinitionStage": {
+      "address": 135108509,
+      "kind": "thumb"
+    },
+    "ConfigureDefinitionStage": {
+      "address": 135108685,
+      "kind": "thumb"
+    },
+    "CreateDefinitionMotion": {
+      "address": 135122917,
+      "kind": "thumb"
+    },
+    "CreateDefinitionSequence": {
+      "address": 135134605,
+      "kind": "thumb"
+    },
+    "TestDefinitionRecord": {
+      "address": 135124353,
+      "kind": "thumb"
+    },
+    "CreatePositionedDefinitionTask": {
+      "address": 135094425,
+      "kind": "thumb"
+    },
+    "PollDefinitionAuxiliary": {
+      "address": 135085833,
+      "kind": "thumb"
+    },
+    "ReadDisplayHighMaskWord": {
+      "address": 134231465,
+      "kind": "thumb"
+    },
+    "PollDefinitionStage": {
+      "address": 135109477,
+      "kind": "thumb"
+    },
+    "ReleaseDefinitionPalette": {
+      "address": 135087977,
+      "kind": "thumb"
+    },
+    "PollPositionedDefinitionTask": {
+      "address": 135094581,
+      "kind": "thumb"
+    },
+    "PollDefinitionMotion": {
+      "address": 135117405,
+      "kind": "thumb"
+    },
+    "gOpeningSequence": {
+      "address": 137986820,
+      "kind": "data"
+    },
+    "gModelResource": {
+      "address": 143609620,
+      "kind": "data"
+    },
+    "gPaletteSequence": {
+      "address": 143954356,
+      "kind": "data"
+    },
+    "gAuxiliarySequence": {
+      "address": 143972160,
+      "kind": "data"
+    },
+    "gStageParameters": {
+      "address": 137986928,
+      "kind": "data"
+    },
+    "gMotionSequence": {
+      "address": 137986932,
+      "kind": "data"
+    },
+    "gInitialSequence": {
+      "address": 137986952,
+      "kind": "data"
+    },
+    "gPositionedSequence": {
+      "address": 137986880,
+      "kind": "data"
+    },
+    "gDelayedSequence": {
+      "address": 137986960,
+      "kind": "data"
+    }
+  }
+}

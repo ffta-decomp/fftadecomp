@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "NextRequest": {
+      "address": 134396425,
+      "kind": "thumb"
+    },
+    "QueueCopy32": {
+      "address": 134220509,
+      "kind": "thumb"
+    }
+  }
+}

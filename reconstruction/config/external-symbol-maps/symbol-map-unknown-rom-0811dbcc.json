@@ -1,0 +1,117 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "RetailCall_080DBDC8": {
+      "address": 135118281,
+      "kind": "thumb"
+    },
+    "RetailCall_080D7A70": {
+      "address": 135101041,
+      "kind": "thumb"
+    },
+    "RetailCall_080D35D8": {
+      "address": 135083481,
+      "kind": "thumb"
+    },
+    "RetailCall_080D7ABC": {
+      "address": 135101117,
+      "kind": "thumb"
+    },
+    "RetailCall_080D7220": {
+      "address": 135098913,
+      "kind": "thumb"
+    },
+    "RetailCall_080D3E9C": {
+      "address": 135085725,
+      "kind": "thumb"
+    },
+    "RetailCall_080D6098": {
+      "address": 135094425,
+      "kind": "thumb"
+    },
+    "RetailCall_080DFD8C": {
+      "address": 135134605,
+      "kind": "thumb"
+    },
+    "RetailCall_080E0608": {
+      "address": 135136777,
+      "kind": "thumb"
+    },
+    "RetailCall_080E064C": {
+      "address": 135136845,
+      "kind": "thumb"
+    },
+    "RetailCall_080D7468": {
+      "address": 135099497,
+      "kind": "thumb"
+    },
+    "RetailCall_080D3F08": {
+      "address": 135085833,
+      "kind": "thumb"
+    },
+    "RetailCall_080D6134": {
+      "address": 135094581,
+      "kind": "thumb"
+    },
+    "RetailCall_080E0690": {
+      "address": 135136913,
+      "kind": "thumb"
+    },
+    "RetailCall_080D4704": {
+      "address": 135087877,
+      "kind": "thumb"
+    },
+    "RetailCall_080035A8": {
+      "address": 134231465,
+      "kind": "thumb"
+    },
+    "RetailCall_080DBEB4": {
+      "address": 135118517,
+      "kind": "thumb"
+    },
+    "RetailCall_080D4774": {
+      "address": 135087989,
+      "kind": "thumb"
+    },
+    "gDisplayFlags": {
+      "address": 50334016,
+      "kind": "data"
+    },
+    "gActorPrelude": {
+      "address": 138047772,
+      "kind": "data"
+    },
+    "gFirstProgram": {
+      "address": 143615628,
+      "kind": "data"
+    },
+    "gFirstResource": {
+      "address": 143973840,
+      "kind": "data"
+    },
+    "gFirstPositioned": {
+      "address": 138047856,
+      "kind": "data"
+    },
+    "gSceneOverlay": {
+      "address": 138048024,
+      "kind": "data"
+    },
+    "gSecondProgram": {
+      "address": 143607536,
+      "kind": "data"
+    },
+    "gSecondResourceA": {
+      "address": 143971984,
+      "kind": "data"
+    },
+    "gSecondResourceB": {
+      "address": 143969044,
+      "kind": "data"
+    },
+    "gSecondPositioned": {
+      "address": 138048000,
+      "kind": "data"
+    }
+  }
+}

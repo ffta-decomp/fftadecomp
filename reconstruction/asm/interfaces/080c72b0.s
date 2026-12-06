@@ -1,0 +1,8 @@
+.global gRecordControllerWorkspace
+.set gRecordControllerWorkspace,0x02015738
+.global AdvanceRecordController_080C5908
+.thumb_set AdvanceRecordController_080C5908,0x080c5909
+.global ProcessRecordState_080C586C
+.thumb_set ProcessRecordState_080C586C,0x080c586d
+.global DrawRecordState_080C5448
+.thumb_set DrawRecordState_080C5448,0x080c5449

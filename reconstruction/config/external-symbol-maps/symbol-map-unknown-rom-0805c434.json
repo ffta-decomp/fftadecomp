@@ -1,0 +1,29 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gMenuContext": {
+      "address": 33616936,
+      "kind": "data"
+    },
+    "gRecordData": {
+      "address": 33554432,
+      "kind": "data"
+    },
+    "UpdateRecordCard": {
+      "address": 134388061,
+      "kind": "thumb"
+    },
+    "ReadRecordCardStatus": {
+      "address": 134389037,
+      "kind": "thumb"
+    },
+    "AdvancePreviewAnimation": {
+      "address": 134394837,
+      "kind": "thumb"
+    },
+    "SubmitPreview": {
+      "address": 134225137,
+      "kind": "thumb"
+    }
+  }
+}

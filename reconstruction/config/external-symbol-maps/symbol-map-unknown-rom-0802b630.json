@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gCurrentUnitTasks": {
+      "address": 33616960,
+      "kind": "data"
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "CreateDefinitionEffectTask": {
+      "address": 135136249,
+      "kind": "thumb"
+    },
+    "FinishDefinitionSequence": {
+      "address": 135084213,
+      "kind": "thumb"
+    },
+    "PollDefinitionEffectTask": {
+      "address": 135136733,
+      "kind": "thumb"
+    },
+    "CreateDefinitionFadeTask": {
+      "address": 135134569,
+      "kind": "thumb"
+    },
+    "PollDefinitionFadeTask": {
+      "address": 135134937,
+      "kind": "thumb"
+    },
+    "ConfigureDefinitionRecordResource": {
+      "address": 135098913,
+      "kind": "thumb"
+    },
+    "CreateDefinitionPaletteTask": {
+      "address": 135087877,
+      "kind": "thumb"
+    },
+    "SetDefinitionPaletteEnabled": {
+      "address": 135088033,
+      "kind": "thumb"
+    },
+    "CreateDefinitionAuxiliaryTask": {
+      "address": 135085725,
+      "kind": "thumb"
+    },
+    "CreateTaskInCurrentGroup": {
+      "address": 134241133,
+      "kind": "thumb"
+    },
+    "PollDefinitionAuxiliary": {
+      "address": 135085833,
+      "kind": "thumb"
+    },
+    "IsTaskStateTwo": {
+      "address": 134241201,
+      "kind": "thumb"
+    },
+    "RemoveCurrentGroupTask": {
+      "address": 134241113,
+      "kind": "thumb"
+    },
+    "RemoveDefinitionPaletteTask": {
+      "address": 135087977,
+      "kind": "thumb"
+    },
+    "ClearRelatedRecordFlags": {
+      "address": 135191425,
+      "kind": "thumb"
+    },
+    "CheckDefinitionOwnerReadiness": {
+      "address": 135104601,
+      "kind": "thumb"
+    },
+    "CreateAuthoredFollowup": {
+      "address": 135191449,
+      "kind": "thumb"
+    },
+    "PollAndReleaseActionEffectChild": {
+      "address": 135191517,
+      "kind": "thumb"
+    },
+    "gOpeningSequence": {
+      "address": 137990792,
+      "kind": "data"
+    },
+    "gResourceRecord": {
+      "address": 143609212,
+      "kind": "data"
+    },
+    "gPaletteSequence": {
+      "address": 143953996,
+      "kind": "data"
+    },
+    "gAuxiliarySequence": {
+      "address": 143971996,
+      "kind": "data"
+    },
+    "gEndingSequence": {
+      "address": 143972128,
+      "kind": "data"
+    },
+    "AdvanceFirstAuthoredChild": {
+      "address": 135189737,
+      "kind": "thumb"
+    },
+    "AdvanceSecondAuthoredChild": {
+      "address": 135188549,
+      "kind": "thumb"
+    }
+  }
+}

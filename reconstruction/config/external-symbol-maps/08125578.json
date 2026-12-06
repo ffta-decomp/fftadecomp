@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gUnitRecords": {
+      "address": 33554560,
+      "kind": "data"
+    },
+    "FindUnitPoolRecordById": {
+      "address": 135037901,
+      "kind": "thumb"
+    },
+    "ResolveSceneUnitByEncodedId": {
+      "address": 135404725,
+      "kind": "thumb"
+    }
+  }
+}

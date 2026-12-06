@@ -1,0 +1,53 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gPackedRecordData": {
+      "address": 138163284,
+      "kind": "data"
+    },
+    "gRecordBank": {
+      "address": 138529976,
+      "kind": "data"
+    },
+    "gRecordMetadata": {
+      "address": 138545012,
+      "kind": "data"
+    },
+    "gCurrentRecordBytes": {
+      "address": 50346784,
+      "kind": "data"
+    },
+    "gClearRoutine": {
+      "address": 137811128,
+      "kind": "data"
+    },
+    "gCopyRoutine": {
+      "address": 137811132,
+      "kind": "data"
+    },
+    "AllocateWorkspace": {
+      "address": 134359105,
+      "kind": "thumb"
+    },
+    "CallClear": {
+      "address": 135537229,
+      "kind": "thumb"
+    },
+    "CallCopy": {
+      "address": 135537233,
+      "kind": "thumb"
+    },
+    "DecodeRecordData": {
+      "address": 134239293,
+      "kind": "thumb"
+    },
+    "QueueRecordTransfer": {
+      "address": 134220441,
+      "kind": "thumb"
+    },
+    "GetRecordByteSource": {
+      "address": 135051965,
+      "kind": "thumb"
+    }
+  }
+}

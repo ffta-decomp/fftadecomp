@@ -1,0 +1,53 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gMessageMenuRoot": {
+      "address": 33682760,
+      "kind": "data"
+    },
+    "InitializeMessageMenu": {
+      "address": 134540653,
+      "kind": "thumb"
+    },
+    "WaitMessageMenu": {
+      "address": 134541161,
+      "kind": "thumb"
+    },
+    "QueryMessageExit": {
+      "address": 134549013,
+      "kind": "thumb"
+    },
+    "QueryMessageContinue": {
+      "address": 134541201,
+      "kind": "thumb"
+    },
+    "ResetMessageMenu": {
+      "address": 134541409,
+      "kind": "thumb"
+    },
+    "WaitMessageTransition": {
+      "address": 134541557,
+      "kind": "thumb"
+    },
+    "UpdateMessageInput": {
+      "address": 134541645,
+      "kind": "thumb"
+    },
+    "TickMessageMenu": {
+      "address": 134542193,
+      "kind": "thumb"
+    },
+    "ExitMessagePanel": {
+      "address": 134548969,
+      "kind": "thumb"
+    },
+    "RefreshMessageSelection": {
+      "address": 134549021,
+      "kind": "thumb"
+    },
+    "RestoreMessageMenu": {
+      "address": 134549033,
+      "kind": "thumb"
+    }
+  }
+}

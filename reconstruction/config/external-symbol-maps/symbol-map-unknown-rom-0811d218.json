@@ -1,0 +1,109 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "RetailCall_080dbdc8": {
+      "address": 135118281,
+      "kind": "thumb"
+    },
+    "RetailCall_080de10c": {
+      "address": 135127309,
+      "kind": "thumb"
+    },
+    "RetailCall_080de4b0": {
+      "address": 135128241,
+      "kind": "thumb"
+    },
+    "RetailCall_080d7220": {
+      "address": 135098913,
+      "kind": "thumb"
+    },
+    "RetailCall_080d3e9c": {
+      "address": 135085725,
+      "kind": "thumb"
+    },
+    "RetailCall_080d3f84": {
+      "address": 135085957,
+      "kind": "thumb"
+    },
+    "RetailCall_080d6098": {
+      "address": 135094425,
+      "kind": "thumb"
+    },
+    "RetailCall_080dfd8c": {
+      "address": 135134605,
+      "kind": "thumb"
+    },
+    "RetailCall_080035d0": {
+      "address": 134231505,
+      "kind": "thumb"
+    },
+    "RetailCall_080e0608": {
+      "address": 135136777,
+      "kind": "thumb"
+    },
+    "RetailCall_080dab84": {
+      "address": 135113605,
+      "kind": "thumb"
+    },
+    "RetailCall_080d9ba8": {
+      "address": 135109545,
+      "kind": "thumb"
+    },
+    "RetailCall_080e064c": {
+      "address": 135136845,
+      "kind": "thumb"
+    },
+    "RetailCall_080dadfc": {
+      "address": 135114237,
+      "kind": "thumb"
+    },
+    "RetailCall_080dac40": {
+      "address": 135113793,
+      "kind": "thumb"
+    },
+    "RetailCall_080e0690": {
+      "address": 135136913,
+      "kind": "thumb"
+    },
+    "RetailCall_080035a8": {
+      "address": 134231465,
+      "kind": "thumb"
+    },
+    "RetailCall_080d3f08": {
+      "address": 135085833,
+      "kind": "thumb"
+    },
+    "RetailCall_080d6134": {
+      "address": 135094581,
+      "kind": "thumb"
+    },
+    "RetailCall_080d9b64": {
+      "address": 135109477,
+      "kind": "thumb"
+    },
+    "RetailCall_080d4020": {
+      "address": 135086113,
+      "kind": "thumb"
+    },
+    "gDisplayShadow": {
+      "address": 50334016,
+      "kind": "data"
+    },
+    "gEffectProgram": {
+      "address": 143607500,
+      "kind": "data"
+    },
+    "gEffectResource": {
+      "address": 143971984,
+      "kind": "data"
+    },
+    "gPositionedSequence": {
+      "address": 138047012,
+      "kind": "data"
+    },
+    "gEffectOverlay": {
+      "address": 138047036,
+      "kind": "data"
+    }
+  }
+}

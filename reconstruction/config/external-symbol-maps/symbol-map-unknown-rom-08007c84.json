@@ -1,0 +1,29 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "__adddf3": {
+      "address": 135540865,
+      "kind": "thumb"
+    },
+    "__subdf3": {
+      "address": 135540917,
+      "kind": "thumb"
+    },
+    "__muldf3": {
+      "address": 135540977,
+      "kind": "thumb"
+    },
+    "__divdf3": {
+      "address": 135541661,
+      "kind": "thumb"
+    },
+    "__floatsidf": {
+      "address": 135542845,
+      "kind": "thumb"
+    },
+    "__negdf2": {
+      "address": 135543089,
+      "kind": "thumb"
+    }
+  }
+}

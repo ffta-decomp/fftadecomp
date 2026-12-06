@@ -1,0 +1,61 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "Position": {
+      "address": 135118281,
+      "kind": "thumb"
+    },
+    "Background": {
+      "address": 135098913,
+      "kind": "thumb"
+    },
+    "CreateBackground": {
+      "address": 135085725,
+      "kind": "thumb"
+    },
+    "Coordinates": {
+      "address": 135094425,
+      "kind": "thumb"
+    },
+    "Extra": {
+      "address": 135134605,
+      "kind": "thumb"
+    },
+    "Signal": {
+      "address": 135133905,
+      "kind": "thumb"
+    },
+    "ClearSignal": {
+      "address": 135133933,
+      "kind": "thumb"
+    },
+    "PollCoord": {
+      "address": 135094581,
+      "kind": "thumb"
+    },
+    "Sequence": {
+      "address": 135087877,
+      "kind": "thumb"
+    },
+    "PollBackground": {
+      "address": 135085833,
+      "kind": "thumb"
+    },
+    "LayerMask": {
+      "address": 134231465,
+      "kind": "thumb"
+    },
+    "ClearBackground": {
+      "address": 135086113,
+      "kind": "thumb"
+    },
+    "Poll": {
+      "address": 135117405,
+      "kind": "thumb"
+    },
+    "PollSequence": {
+      "address": 135087989,
+      "kind": "thumb"
+    }
+  }
+}

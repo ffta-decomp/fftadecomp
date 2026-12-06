@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ReadPathSample": {
+      "address": 134528333,
+      "kind": "thumb"
+    },
+    "BiosPathArcTan2": {
+      "address": 135534689,
+      "kind": "thumb"
+    }
+  }
+}

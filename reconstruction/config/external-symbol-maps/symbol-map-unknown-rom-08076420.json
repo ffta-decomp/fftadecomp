@@ -1,0 +1,41 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gEquipmentMenuOwner": {
+      "address": 50341912,
+      "kind": "data"
+    },
+    "gEquipmentSurfaceRoot": {
+      "address": 50335280,
+      "kind": "data"
+    },
+    "gEquipmentSelectionTableA": {
+      "address": 143977236,
+      "kind": "data"
+    },
+    "gEquipmentSelectionTableB": {
+      "address": 143977364,
+      "kind": "data"
+    },
+    "ReadEquipmentDisplayProperty": {
+      "address": 135042473,
+      "kind": "thumb"
+    },
+    "ResolvePreviewTilemap": {
+      "address": 134789349,
+      "kind": "thumb"
+    },
+    "TransferPreviewResource": {
+      "address": 134436473,
+      "kind": "thumb"
+    },
+    "FillPreviewHeader": {
+      "address": 134437481,
+      "kind": "thumb"
+    },
+    "DrawEquipmentSelectionMarker": {
+      "address": 134530261,
+      "kind": "thumb"
+    }
+  }
+}

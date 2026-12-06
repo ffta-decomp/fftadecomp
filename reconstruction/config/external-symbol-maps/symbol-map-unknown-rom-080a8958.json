@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "PollUnitProgressContext": {
+      "address": 134902297,
+      "kind": "thumb"
+    }
+  }
+}

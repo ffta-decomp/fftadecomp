@@ -1,0 +1,29 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ReadItemProperty": {
+      "address": 135047077,
+      "kind": "thumb"
+    },
+    "ReadJobProperty": {
+      "address": 135050557,
+      "kind": "thumb"
+    },
+    "choice_values": {
+      "address": 139632958,
+      "kind": "data"
+    },
+    "first_mapping": {
+      "address": 137968316,
+      "kind": "data"
+    },
+    "second_mapping": {
+      "address": 137968324,
+      "kind": "data"
+    },
+    "alternate_values": {
+      "address": 139633170,
+      "kind": "data"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gTextWorkspace": {
+      "address": 50333872,
+      "kind": "data"
+    },
+    "ClearTextCells": {
+      "address": 134298249,
+      "kind": "thumb"
+    },
+    "ProcessText": {
+      "address": 134304017,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "AppendBattleUnitRecordAddress": {
+      "address": 134851617,
+      "kind": "thumb"
+    }
+  }
+}

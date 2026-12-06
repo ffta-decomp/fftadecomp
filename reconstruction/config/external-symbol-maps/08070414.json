@@ -1,0 +1,133 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gRosterSceneRoot": {
+      "address": 50341912,
+      "kind": "data"
+    },
+    "gRosterWorkingRegion": {
+      "address": 50334016,
+      "kind": "data"
+    },
+    "gRosterInterruptState": {
+      "address": 50341796,
+      "kind": "data"
+    },
+    "gRosterObjectHandles": {
+      "address": 50335280,
+      "kind": "data"
+    },
+    "gRosterPrimaryGroup": {
+      "address": 50341680,
+      "kind": "data"
+    },
+    "gRosterSecondaryGroup": {
+      "address": 50333824,
+      "kind": "data"
+    },
+    "gRosterTaskMemory": {
+      "address": 50333968,
+      "kind": "data"
+    },
+    "gRosterTaskStates": {
+      "address": 50335424,
+      "kind": "data"
+    },
+    "CopyRosterBytes": {
+      "address": 135545853,
+      "kind": "thumb"
+    },
+    "SetupRosterMode": {
+      "address": 134680733,
+      "kind": "thumb"
+    },
+    "TeardownRosterMode": {
+      "address": 134681141,
+      "kind": "thumb"
+    },
+    "ResetRosterInterruptState": {
+      "address": 134782029,
+      "kind": "thumb"
+    },
+    "InitializeRosterDisplay": {
+      "address": 134771041,
+      "kind": "thumb"
+    },
+    "InitializeRosterDisplayLists": {
+      "address": 134771457,
+      "kind": "thumb"
+    },
+    "ResetRosterObjectRange": {
+      "address": 134531125,
+      "kind": "thumb"
+    },
+    "ConfigureRosterLayout": {
+      "address": 134681297,
+      "kind": "thumb"
+    },
+    "WriteRosterSceneSaveByte": {
+      "address": 135042497,
+      "kind": "thumb"
+    },
+    "InitializeRosterTaskGroup": {
+      "address": 134244989,
+      "kind": "thumb"
+    },
+    "AttachRosterContinuation": {
+      "address": 134245085,
+      "kind": "thumb"
+    },
+    "AdvanceRosterTaskGroup": {
+      "address": 134244853,
+      "kind": "thumb"
+    },
+    "ClearRosterTaskGroup": {
+      "address": 134245213,
+      "kind": "thumb"
+    },
+    "RemoveRosterContinuation": {
+      "address": 134245261,
+      "kind": "thumb"
+    },
+    "EnableRosterInterruptState": {
+      "address": 134782085,
+      "kind": "thumb"
+    },
+    "CompactPersistentRoster": {
+      "address": 134779325,
+      "kind": "thumb"
+    },
+    "RequestRosterReturnScene": {
+      "address": 134232373,
+      "kind": "thumb"
+    },
+    "RosterMainContinuation": {
+      "address": 134690565,
+      "kind": "thumb"
+    },
+    "RosterEmptyContinuation": {
+      "address": 134681461,
+      "kind": "thumb"
+    },
+    "RosterDetailContinuation": {
+      "address": 134693149,
+      "kind": "thumb"
+    },
+    "RosterAuxiliaryContinuation": {
+      "address": 134777013,
+      "kind": "thumb"
+    },
+    "RosterInputContinuation": {
+      "address": 134774713,
+      "kind": "thumb"
+    },
+    "RosterSecondaryFirst": {
+      "address": 134774541,
+      "kind": "thumb"
+    },
+    "RosterSecondarySecond": {
+      "address": 134787721,
+      "kind": "thumb"
+    }
+  }
+}

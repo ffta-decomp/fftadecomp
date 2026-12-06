@@ -1,0 +1,29 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gJobSelectionContext": {
+      "address": 50341912,
+      "kind": "data"
+    },
+    "gJobNames": {
+      "address": 139617920,
+      "kind": "data"
+    },
+    "GetJobProperty": {
+      "address": 135038321,
+      "kind": "thumb"
+    },
+    "BiosCpuSet": {
+      "address": 135534701,
+      "kind": "thumb"
+    },
+    "RenderEncodedTextCenteredInWidth": {
+      "address": 134304669,
+      "kind": "thumb"
+    },
+    "HasMasteredJobAbilities": {
+      "address": 135058117,
+      "kind": "thumb"
+    }
+  }
+}

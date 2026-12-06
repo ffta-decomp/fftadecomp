@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "RemoveCurrentGroupTask": {
+      "address": 134241113,
+      "kind": "thumb"
+    }
+  }
+}

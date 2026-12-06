@@ -1,0 +1,49 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gUnits": {
+      "address": 33554560,
+      "kind": "data"
+    },
+    "gClearRoutine": {
+      "address": 137811128,
+      "kind": "data"
+    },
+    "gContext": {
+      "address": 33562832,
+      "kind": "data"
+    },
+    "ClearTrampoline": {
+      "address": 135537229,
+      "kind": "thumb"
+    },
+    "ReadProperty": {
+      "address": 135062749,
+      "kind": "thumb"
+    },
+    "FillUnitIndices": {
+      "address": 134684105,
+      "kind": "thumb"
+    },
+    "CheckUnitMask": {
+      "address": 135037333,
+      "kind": "thumb"
+    },
+    "Check8310": {
+      "address": 135037713,
+      "kind": "thumb"
+    },
+    "Check82D8": {
+      "address": 135037657,
+      "kind": "thumb"
+    },
+    "Check82F4": {
+      "address": 135037685,
+      "kind": "thumb"
+    },
+    "ReadJobGroup": {
+      "address": 135042033,
+      "kind": "thumb"
+    }
+  }
+}

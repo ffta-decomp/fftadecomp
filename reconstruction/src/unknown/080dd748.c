@@ -1,0 +1,9 @@
+#include "engine/tasks/task_tree.h"
+
+typedef signed short s16;
+extern void *ProjectActorAndApplyValue(void *,u16 *,u16 *,u16 *,s16);
+
+void *ProjectActorWithDefaultTransition(void *record,u16 *x,u16 *y,u16 *z)
+{
+    return ProjectActorAndApplyValue(record,x,y,z,-2);
+}

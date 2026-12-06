@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "DispatchIndexedDefinition": {
+      "address": 135549377,
+      "kind": "thumb"
+    }
+  }
+}

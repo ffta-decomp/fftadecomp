@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "SelectEligibleContextListNode": {
+      "address": 134845589,
+      "kind": "thumb"
+    },
+    "SetUnitStateEABit3": {
+      "address": 135061937,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gDisplayCodes": {
+      "address": 137970514,
+      "kind": "data"
+    },
+    "UpdateHandle": {
+      "address": 134354457,
+      "kind": "thumb"
+    },
+    "ApplyHandleStyle": {
+      "address": 134356581,
+      "kind": "thumb"
+    },
+    "ReleaseHandle": {
+      "address": 134355925,
+      "kind": "thumb"
+    }
+  }
+}

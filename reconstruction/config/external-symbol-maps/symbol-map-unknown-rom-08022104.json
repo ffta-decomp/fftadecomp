@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ReadNodeWord": {
+      "address": 135035765,
+      "kind": "thumb"
+    },
+    "FindMatchingNode": {
+      "address": 135035893,
+      "kind": "thumb"
+    },
+    "RemoveMatchingNode": {
+      "address": 135035445,
+      "kind": "thumb"
+    }
+  }
+}

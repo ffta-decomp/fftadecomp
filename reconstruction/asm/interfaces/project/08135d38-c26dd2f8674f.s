@@ -1,0 +1,4 @@
+.global data_03000940
+.set data_03000940, 0x3000940
+.global data_02000000
+.set data_02000000, 0x2000000

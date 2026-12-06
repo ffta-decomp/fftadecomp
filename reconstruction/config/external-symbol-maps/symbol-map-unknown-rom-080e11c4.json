@@ -1,0 +1,81 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ApplyDefinitionRecordCurrentValue": {
+      "address": 135127309,
+      "kind": "thumb"
+    },
+    "CreateDefinitionRecordMotion": {
+      "address": 135128241,
+      "kind": "thumb"
+    },
+    "ProjectDefinitionRecordPosition": {
+      "address": 135118281,
+      "kind": "thumb"
+    },
+    "CreateProjectedDefinitionEffect": {
+      "address": 135094425,
+      "kind": "thumb"
+    },
+    "CreateDefinitionStageTask": {
+      "address": 135134605,
+      "kind": "thumb"
+    },
+    "CreateTaskInCurrentGroup": {
+      "address": 134241133,
+      "kind": "thumb"
+    },
+    "DefinitionStageChild": {
+      "address": 135138501,
+      "kind": "thumb"
+    },
+    "RestoreBattleRecordDirections": {
+      "address": 135127761,
+      "kind": "thumb"
+    },
+    "PollAndReleaseProjectedEffect": {
+      "address": 135094581,
+      "kind": "thumb"
+    },
+    "PollAndReleaseDefinitionMotion": {
+      "address": 135117405,
+      "kind": "thumb"
+    },
+    "PollAndReleaseDefinitionChild": {
+      "address": 135136541,
+      "kind": "thumb"
+    },
+    "CreateDefinitionRecordTask": {
+      "address": 135133613,
+      "kind": "thumb"
+    },
+    "CopyOrFillHalfwords": {
+      "address": 135534701,
+      "kind": "thumb"
+    },
+    "CopyOrFillFastWords": {
+      "address": 135534697,
+      "kind": "thumb"
+    },
+    "gDefinitionEffectCounts": {
+      "address": 137976488,
+      "kind": "data"
+    },
+    "gDefinitionEffectObjects": {
+      "address": 137976396,
+      "kind": "data"
+    },
+    "gDefinitionStageSequences": {
+      "address": 137976540,
+      "kind": "data"
+    },
+    "gFollowingStageSequence": {
+      "address": 137976700,
+      "kind": "data"
+    },
+    "gDefinitionShadows": {
+      "address": 50346272,
+      "kind": "data"
+    }
+  }
+}

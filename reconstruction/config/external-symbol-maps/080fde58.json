@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "TestRecordEffectGate": {
+      "address": 135084885,
+      "kind": "thumb"
+    },
+    "CreateEffectTask": {
+      "address": 134241133,
+      "kind": "thumb"
+    }
+  }
+}

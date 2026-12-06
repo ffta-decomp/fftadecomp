@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gFixedItemChoices": {
+      "address": 33554432,
+      "kind": "data"
+    }
+  }
+}

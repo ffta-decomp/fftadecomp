@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "QueryReleaseReady": {
+      "address": 134257061,
+      "kind": "thumb"
+    },
+    "ReleaseTask": {
+      "address": 134241089,
+      "kind": "thumb"
+    }
+  }
+}

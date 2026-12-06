@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "MissionProgressionRam": {
+      "address": 33565876,
+      "kind": "data"
+    }
+  }
+}

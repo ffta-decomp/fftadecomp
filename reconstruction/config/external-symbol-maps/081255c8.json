@@ -1,0 +1,25 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gUnitRecords": {
+      "address": 33554560,
+      "kind": "data"
+    },
+    "FindUnitPoolRecordById": {
+      "address": 135037901,
+      "kind": "thumb"
+    },
+    "ResolveSceneUnitByEncodedId": {
+      "address": 135404725,
+      "kind": "thumb"
+    },
+    "GetBattleActionRegistry": {
+      "address": 134835581,
+      "kind": "thumb"
+    },
+    "FindPrimaryActor": {
+      "address": 134845793,
+      "kind": "thumb"
+    }
+  }
+}

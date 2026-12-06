@@ -1,0 +1,57 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gScene": {
+      "address": 33616784,
+      "kind": "data"
+    },
+    "gGame": {
+      "address": 33562832,
+      "kind": "data"
+    },
+    "gCopyRoutine": {
+      "address": 137811132,
+      "kind": "data"
+    },
+    "gCopyScratch": {
+      "address": 50346488,
+      "kind": "data"
+    },
+    "AllocateModal": {
+      "address": 134359105,
+      "kind": "thumb"
+    },
+    "ReleaseModal": {
+      "address": 134359125,
+      "kind": "thumb"
+    },
+    "BeginTransition": {
+      "address": 134911305,
+      "kind": "thumb"
+    },
+    "BeginModal": {
+      "address": 134256477,
+      "kind": "thumb"
+    },
+    "RebuildBattleState": {
+      "address": 134361393,
+      "kind": "thumb"
+    },
+    "CallCopyViaR3": {
+      "address": 135537233,
+      "kind": "thumb"
+    },
+    "TransitionReady": {
+      "address": 134911369,
+      "kind": "thumb"
+    },
+    "ModalReady": {
+      "address": 134252673,
+      "kind": "thumb"
+    },
+    "GetModeRecord": {
+      "address": 135051909,
+      "kind": "thumb"
+    }
+  }
+}

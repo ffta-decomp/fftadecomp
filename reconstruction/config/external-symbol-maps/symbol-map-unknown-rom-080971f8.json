@@ -1,0 +1,21 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "FindActorListSlot": {
+      "address": 135035893,
+      "kind": "thumb"
+    },
+    "RemoveActorListSlot": {
+      "address": 135035445,
+      "kind": "thumb"
+    },
+    "FindActorIndexSlot": {
+      "address": 135035925,
+      "kind": "thumb"
+    },
+    "RemoveActorIndexSlot": {
+      "address": 135035485,
+      "kind": "thumb"
+    }
+  }
+}

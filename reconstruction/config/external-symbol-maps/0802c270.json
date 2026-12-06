@@ -1,0 +1,41 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "Decimal": {
+      "address": 134397053,
+      "kind": "thumb"
+    },
+    "Labeled": {
+      "address": 134397329,
+      "kind": "thumb"
+    },
+    "Split": {
+      "address": 134397617,
+      "kind": "thumb"
+    },
+    "QueryCounts": {
+      "address": 134396481,
+      "kind": "thumb"
+    },
+    "Indicators": {
+      "address": 134397505,
+      "kind": "thumb"
+    },
+    "TemplateCopy": {
+      "address": 134397961,
+      "kind": "thumb"
+    },
+    "NextRequest": {
+      "address": 134396425,
+      "kind": "thumb"
+    },
+    "QueueCopy32": {
+      "address": 134220509,
+      "kind": "thumb"
+    },
+    "QueueFill32": {
+      "address": 134220649,
+      "kind": "thumb"
+    }
+  }
+}

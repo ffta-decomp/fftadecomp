@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "CoreRule_0812C8DC": {
+      "address": 135448797,
+      "kind": "thumb"
+    },
+    "CoreRule_0812DBA8": {
+      "address": 135453609,
+      "kind": "thumb"
+    },
+    "UnitCheck_080CDA64": {
+      "address": 135060069,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ReadAbilityProperty": {
+      "address": 135056721,
+      "kind": "thumb"
+    },
+    "FindUnitAbilityIndex": {
+      "address": 135474653,
+      "kind": "thumb"
+    },
+    "ReadAbilityListEntry": {
+      "address": 135058561,
+      "kind": "thumb"
+    }
+  }
+}

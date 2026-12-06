@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "MenuResponseWorkspace": {
+      "address": 33616936,
+      "kind": "data"
+    },
+    "ReadMenuResponseState": {
+      "address": 134675989,
+      "kind": "thumb"
+    },
+    "RequestMenuResponseDefinition": {
+      "address": 135533889,
+      "kind": "thumb"
+    }
+  }
+}

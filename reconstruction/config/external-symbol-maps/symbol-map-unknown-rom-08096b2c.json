@@ -1,0 +1,25 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gBattlePhaseInitialState": {
+      "address": 33617128,
+      "kind": "data"
+    },
+    "gBattlePhaseClear": {
+      "address": 137811128,
+      "kind": "data"
+    },
+    "CreateBattleRouteRecord": {
+      "address": 134861865,
+      "kind": "thumb"
+    },
+    "SetBattleRegistryFlag8": {
+      "address": 134849985,
+      "kind": "thumb"
+    },
+    "ReadGameFlag": {
+      "address": 135042473,
+      "kind": "thumb"
+    }
+  }
+}

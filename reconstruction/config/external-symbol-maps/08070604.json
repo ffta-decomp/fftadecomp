@@ -1,0 +1,185 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gContext": {
+      "address": 50341912,
+      "kind": "data"
+    },
+    "gScene": {
+      "address": 33616784,
+      "kind": "data"
+    },
+    "gPending": {
+      "address": 50341876,
+      "kind": "data"
+    },
+    "gUnitPool": {
+      "address": 33554560,
+      "kind": "data"
+    },
+    "gMenuOwner": {
+      "address": 50341844,
+      "kind": "data"
+    },
+    "gActiveWindow": {
+      "address": 50341796,
+      "kind": "data"
+    },
+    "gScratch": {
+      "address": 50346080,
+      "kind": "data"
+    },
+    "gTaskDescriptors": {
+      "address": 50333968,
+      "kind": "data"
+    },
+    "gTaskStorage": {
+      "address": 50335424,
+      "kind": "data"
+    },
+    "gTasks": {
+      "address": 50341680,
+      "kind": "data"
+    },
+    "gCallbackSystem": {
+      "address": 50333824,
+      "kind": "data"
+    },
+    "gDisplay": {
+      "address": 50334016,
+      "kind": "data"
+    },
+    "gWindowA": {
+      "address": 50333872,
+      "kind": "data"
+    },
+    "gWindowB": {
+      "address": 50334096,
+      "kind": "data"
+    },
+    "gWindowC": {
+      "address": 50335328,
+      "kind": "data"
+    },
+    "gWindowD": {
+      "address": 50335360,
+      "kind": "data"
+    },
+    "gGraphics": {
+      "address": 50335280,
+      "kind": "data"
+    },
+    "CpuSet": {
+      "address": 135534701,
+      "kind": "thumb"
+    },
+    "Synchronize": {
+      "address": 134230937,
+      "kind": "thumb"
+    },
+    "SetWindowMode": {
+      "address": 134680733,
+      "kind": "thumb"
+    },
+    "InitializeWindows": {
+      "address": 134771041,
+      "kind": "thumb"
+    },
+    "InitializeGraphics": {
+      "address": 134771457,
+      "kind": "thumb"
+    },
+    "InitializeUnitMenu": {
+      "address": 134693005,
+      "kind": "thumb"
+    },
+    "InitializeTasks": {
+      "address": 134244989,
+      "kind": "thumb"
+    },
+    "PrepareUnit": {
+      "address": 134682373,
+      "kind": "thumb"
+    },
+    "WriteSave": {
+      "address": 135042497,
+      "kind": "thumb"
+    },
+    "RegisterTask": {
+      "address": 134245085,
+      "kind": "thumb"
+    },
+    "RegisterChild": {
+      "address": 134245113,
+      "kind": "thumb"
+    },
+    "PollTasks": {
+      "address": 134244853,
+      "kind": "thumb"
+    },
+    "ReleaseResource": {
+      "address": 134531125,
+      "kind": "thumb"
+    },
+    "StopTasks": {
+      "address": 134245213,
+      "kind": "thumb"
+    },
+    "StopTask": {
+      "address": 134245261,
+      "kind": "thumb"
+    },
+    "CloseUnitMenu": {
+      "address": 134681141,
+      "kind": "thumb"
+    },
+    "CommonCallback": {
+      "address": 134681461,
+      "kind": "thumb"
+    },
+    "AbilityCallback": {
+      "address": 134734717,
+      "kind": "thumb"
+    },
+    "MenuCallback": {
+      "address": 134738281,
+      "kind": "thumb"
+    },
+    "DetailsCallback": {
+      "address": 134693149,
+      "kind": "thumb"
+    },
+    "WindowCallback": {
+      "address": 134777013,
+      "kind": "thumb"
+    },
+    "AuxiliaryCallback": {
+      "address": 134774713,
+      "kind": "thumb"
+    },
+    "TextCallback": {
+      "address": 134774541,
+      "kind": "thumb"
+    },
+    "GetRecord": {
+      "address": 135051837,
+      "kind": "thumb"
+    },
+    "ReadSave": {
+      "address": 135042473,
+      "kind": "thumb"
+    },
+    "IsUnitRestricted": {
+      "address": 135037505,
+      "kind": "thumb"
+    },
+    "CallbackB289": {
+      "address": 134787721,
+      "kind": "thumb"
+    },
+    "__divsi3": {
+      "address": 135539377,
+      "kind": "thumb"
+    }
+  }
+}

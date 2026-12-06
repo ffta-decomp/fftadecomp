@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ReadConfirmedStoryChoice": {
+      "address": 134296449,
+      "kind": "thumb"
+    }
+  }
+}

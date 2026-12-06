@@ -1,0 +1,24 @@
+.syntax unified
+.thumb
+.global data_03000E30
+.set data_03000E30,0x3000e30
+.global data_08950320
+.set data_08950320,0x8950320
+.global data_08950508
+.set data_08950508,0x8950508
+.global data_089506F0
+.set data_089506F0,0x89506f0
+.global data_08951220
+.set data_08951220,0x8951220
+.global data_089512E0
+.set data_089512E0,0x89512e0
+.global data_089513A0
+.set data_089513A0,0x89513a0
+.global func_0804C4D4
+.thumb_set func_0804C4D4,0x804c4d5
+.global func_0804C524
+.thumb_set func_0804C524,0x804c525
+.global func_0804C788
+.thumb_set func_0804C788,0x804c789
+.global g_state_03002810
+.set g_state_03002810,0x3002810

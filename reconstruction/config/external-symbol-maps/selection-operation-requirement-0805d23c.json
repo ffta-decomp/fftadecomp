@@ -1,0 +1,45 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gMissionContext": {
+      "address": 33616968,
+      "kind": "data"
+    },
+    "gMissionData": {
+      "address": 33554432,
+      "kind": "data"
+    },
+    "gClearRoutine": {
+      "address": 137811128,
+      "kind": "data"
+    },
+    "NResetPair": {
+      "address": 134614509,
+      "kind": "thumb"
+    },
+    "NInitializePolicy": {
+      "address": 135068881,
+      "kind": "thumb"
+    },
+    "NResolveSelector": {
+      "address": 134439761,
+      "kind": "thumb"
+    },
+    "NCollectScene": {
+      "address": 135076737,
+      "kind": "thumb"
+    },
+    "NCollectPending": {
+      "address": 135071121,
+      "kind": "thumb"
+    },
+    "NCollectAvailable": {
+      "address": 135072433,
+      "kind": "thumb"
+    },
+    "NHasAvailable": {
+      "address": 134599077,
+      "kind": "thumb"
+    }
+  }
+}

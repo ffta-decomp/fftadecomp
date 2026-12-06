@@ -1,0 +1,77 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gBattleState": {
+      "address": 50334016,
+      "kind": "data"
+    },
+    "gTransferState": {
+      "address": 50333872,
+      "kind": "data"
+    },
+    "gDefaultPhaseTable": {
+      "address": 137969800,
+      "kind": "data"
+    },
+    "gCategoryFivePhaseTable": {
+      "address": 137969814,
+      "kind": "data"
+    },
+    "gSnapshotContentBank": {
+      "address": 138156084,
+      "kind": "data"
+    },
+    "gSequenceSources": {
+      "address": 137969752,
+      "kind": "data"
+    },
+    "gSequenceMetadata": {
+      "address": 137969776,
+      "kind": "data"
+    },
+    "gPaletteDestination": {
+      "address": 50346272,
+      "kind": "data"
+    },
+    "gClearRoutine": {
+      "address": 137811128,
+      "kind": "data"
+    },
+    "gCopyRoutine": {
+      "address": 137811132,
+      "kind": "data"
+    },
+    "AllocateSnapshot": {
+      "address": 134359105,
+      "kind": "thumb"
+    },
+    "CallClear": {
+      "address": 135537229,
+      "kind": "thumb"
+    },
+    "CallCopy": {
+      "address": 135537233,
+      "kind": "thumb"
+    },
+    "LoadSnapshotContent": {
+      "address": 134239001,
+      "kind": "thumb"
+    },
+    "GetPaletteBank": {
+      "address": 135051965,
+      "kind": "thumb"
+    },
+    "QueueDmaCopy32": {
+      "address": 134220509,
+      "kind": "thumb"
+    },
+    "QueueDmaSequence16": {
+      "address": 134220717,
+      "kind": "thumb"
+    },
+    "StageDmaChannelTransfer": {
+      "address": 134221129,
+      "kind": "thumb"
+    }
+  }
+}

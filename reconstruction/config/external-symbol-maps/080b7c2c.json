@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ReadPrimaryActionFlags": {
+      "address": 134955749,
+      "kind": "thumb"
+    },
+    "ReadAlternateActionFlags": {
+      "address": 134956013,
+      "kind": "thumb"
+    }
+  }
+}

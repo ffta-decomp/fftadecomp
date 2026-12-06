@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "IsCallbackSlotEmpty": {
+      "address": 134257061,
+      "kind": "thumb"
+    },
+    "InitializeMenuRowPolicy": {
+      "address": 134543689,
+      "kind": "thumb"
+    },
+    "RefreshMenuModeContent": {
+      "address": 134541965,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "InitializeTextContext": {
+      "address": 134296873,
+      "kind": "thumb"
+    },
+    "InitializeTextContextWithByteFields": {
+      "address": 134296945,
+      "kind": "thumb"
+    },
+    "AdvanceTextContextPointerByStoredStride": {
+      "address": 134297017,
+      "kind": "thumb"
+    },
+    "AdjustTextContextOffset": {
+      "address": 134297385,
+      "kind": "thumb"
+    },
+    "SetTextContextColorStyle": {
+      "address": 134297537,
+      "kind": "thumb"
+    },
+    "ClearManagedSelectionTextCells": {
+      "address": 134298249,
+      "kind": "thumb"
+    },
+    "AdjustDialogSelector": {
+      "address": 134298285,
+      "kind": "thumb"
+    },
+    "ReadTextMetricForPrefix": {
+      "address": 134301561,
+      "kind": "thumb"
+    },
+    "FindTextMarkerByOpcode": {
+      "address": 134303505,
+      "kind": "thumb"
+    },
+    "RenderDialogRecord": {
+      "address": 134304765,
+      "kind": "thumb"
+    },
+    "ConfigureDialogText": {
+      "address": 134307953,
+      "kind": "thumb"
+    },
+    "ExpandDialogTableToken": {
+      "address": 134308429,
+      "kind": "thumb"
+    },
+    "UsesExtendedStreamProfile": {
+      "address": 134317117,
+      "kind": "thumb"
+    },
+    "IsStreamProfileNine": {
+      "address": 134317169,
+      "kind": "thumb"
+    },
+    "UsesAlternateStreamSurface": {
+      "address": 134317189,
+      "kind": "thumb"
+    },
+    "IsAlternateStreamProfile": {
+      "address": 134317265,
+      "kind": "thumb"
+    },
+    "DispatchTextCallback": {
+      "address": 134319341,
+      "kind": "thumb"
+    },
+    "PlayDialogCue": {
+      "address": 135533889,
+      "kind": "thumb"
+    },
+    "_call_via_r2": {
+      "address": 135537229,
+      "kind": "thumb"
+    },
+    "gRuntimeDialogFields": {
+      "address": 33554432,
+      "kind": "data"
+    },
+    "gDialogSharedFields": {
+      "address": 33562832,
+      "kind": "data"
+    },
+    "gDialogRowFieldValues": {
+      "address": 137811504,
+      "kind": "data"
+    },
+    "gDialogBufferInitializer": {
+      "address": 137811128,
+      "kind": "data"
+    }
+  }
+}

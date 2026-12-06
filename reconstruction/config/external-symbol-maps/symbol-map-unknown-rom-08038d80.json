@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "CopyEncodedText": {
+      "address": 134319141,
+      "kind": "thumb"
+    }
+  }
+}

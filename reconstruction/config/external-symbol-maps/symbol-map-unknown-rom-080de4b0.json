@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "CreateTaskInCurrentGroup": {
+      "address": 134241133,
+      "kind": "thumb"
+    },
+    "DefinitionRecordCallback": {
+      "address": 135125653,
+      "kind": "thumb"
+    }
+  }
+}

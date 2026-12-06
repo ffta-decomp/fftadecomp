@@ -1,0 +1,65 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "CreateTask": {
+      "address": 134241133,
+      "kind": "thumb"
+    },
+    "CreateOpening": {
+      "address": 135136249,
+      "kind": "thumb"
+    },
+    "PollOpening": {
+      "address": 135136733,
+      "kind": "thumb"
+    },
+    "PollTask": {
+      "address": 135136541,
+      "kind": "thumb"
+    },
+    "CreatePalette": {
+      "address": 135087877,
+      "kind": "thumb"
+    },
+    "PollPalette": {
+      "address": 135087989,
+      "kind": "thumb"
+    },
+    "CountTargets": {
+      "address": 135104601,
+      "kind": "thumb"
+    },
+    "GetTarget": {
+      "address": 135124133,
+      "kind": "thumb"
+    },
+    "PollTargets": {
+      "address": 135136625,
+      "kind": "thumb"
+    },
+    "RunService": {
+      "address": 135084213,
+      "kind": "thumb"
+    },
+    "gOpeningDefinition": {
+      "address": 137981404,
+      "kind": "data"
+    },
+    "gPreludeEntry": {
+      "address": 135155377,
+      "kind": "data"
+    },
+    "gSecondEntry": {
+      "address": 135156497,
+      "kind": "data"
+    },
+    "gTargetEntry": {
+      "address": 135156793,
+      "kind": "data"
+    },
+    "gPaletteDefinition": {
+      "address": 143961516,
+      "kind": "data"
+    }
+  }
+}

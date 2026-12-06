@@ -1,0 +1,25 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "UpdateObjectCoordinates": {
+      "address": 134803405,
+      "kind": "thumb"
+    },
+    "VisitBattleRecords": {
+      "address": 135036097,
+      "kind": "thumb"
+    },
+    "VisitRecordOwner": {
+      "address": 134851561,
+      "kind": "thumb"
+    },
+    "UpdateBattleRecordObject": {
+      "address": 134840069,
+      "kind": "thumb"
+    },
+    "_call_via_r2": {
+      "address": 135537229,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "CoreFrontier_0001E458": {
+      "address": 134341721,
+      "kind": "thumb"
+    },
+    "func_0804CA8C": {
+      "address": 134531725,
+      "kind": "thumb"
+    },
+    "QueueDmaFixedSource16": {
+      "address": 134220577,
+      "kind": "thumb"
+    },
+    "func_080CBA3C": {
+      "address": 135051837,
+      "kind": "thumb"
+    },
+    "CoreFrontier_000CBA84": {
+      "address": 135051909,
+      "kind": "thumb"
+    },
+    "func_08148318": {
+      "address": 135562009,
+      "kind": "thumb"
+    },
+    "data_0836D4BC": {
+      "address": 137811132,
+      "kind": "data"
+    },
+    "data_03000942": {
+      "address": 50334018,
+      "kind": "data"
+    },
+    "data_02000000": {
+      "address": 33554432,
+      "kind": "data"
+    },
+    "data_03003860": {
+      "address": 50346080,
+      "kind": "data"
+    },
+    "data_03000E60": {
+      "address": 50335328,
+      "kind": "data"
+    },
+    "data_03000E80": {
+      "address": 50335360,
+      "kind": "data"
+    },
+    "data_030008B0": {
+      "address": 50333872,
+      "kind": "data"
+    },
+    "data_03000990": {
+      "address": 50334096,
+      "kind": "data"
+    },
+    "data_0841B280": {
+      "address": 138523264,
+      "kind": "data"
+    },
+    "data_0841BD60": {
+      "address": 138526048,
+      "kind": "data"
+    },
+    "data_0841A780": {
+      "address": 138520448,
+      "kind": "data"
+    }
+  }
+}

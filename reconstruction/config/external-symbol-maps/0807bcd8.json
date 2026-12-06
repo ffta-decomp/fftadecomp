@@ -1,0 +1,21 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "glyph": {
+      "address": 134789349,
+      "kind": "thumb"
+    },
+    "label": {
+      "address": 134789057,
+      "kind": "thumb"
+    },
+    "decode": {
+      "address": 134239001,
+      "kind": "thumb"
+    },
+    "copy": {
+      "address": 135534701,
+      "kind": "thumb"
+    }
+  }
+}

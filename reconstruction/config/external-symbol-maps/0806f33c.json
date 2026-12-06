@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "CopyNativeShopTileRectangle": {
+      "address": 134395049,
+      "kind": "thumb"
+    }
+  }
+}

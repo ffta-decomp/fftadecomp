@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "count": {
+      "address": 134314833,
+      "kind": "thumb"
+    },
+    "mark": {
+      "address": 134393045,
+      "kind": "thumb"
+    }
+  }
+}

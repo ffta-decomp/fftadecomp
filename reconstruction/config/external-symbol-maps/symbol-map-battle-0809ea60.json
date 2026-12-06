@@ -1,0 +1,21 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ClearEffectSequence": {
+      "address": 137811128,
+      "kind": "data"
+    },
+    "GetRandomSeedAddress": {
+      "address": 134228017,
+      "kind": "thumb"
+    },
+    "ReadSaveByte": {
+      "address": 135042473,
+      "kind": "thumb"
+    },
+    "_call_via_r2": {
+      "address": 135537229,
+      "kind": "thumb"
+    }
+  }
+}

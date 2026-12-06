@@ -1,0 +1,69 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "FreeSnapshotAllocation": {
+      "address": 134359125,
+      "kind": "thumb"
+    },
+    "CreateRowTrack": {
+      "address": 134815965,
+      "kind": "thumb"
+    },
+    "WriteRowTrack": {
+      "address": 134815877,
+      "kind": "thumb"
+    },
+    "ActivateRowTrack": {
+      "address": 134815901,
+      "kind": "thumb"
+    },
+    "DeactivateRowTrack": {
+      "address": 134815933,
+      "kind": "thumb"
+    },
+    "QueueRestoreTransfer": {
+      "address": 134816273,
+      "kind": "thumb"
+    },
+    "GetBattleContext": {
+      "address": 134835581,
+      "kind": "thumb"
+    },
+    "FindPreferredBattleNode": {
+      "address": 134846061,
+      "kind": "thumb"
+    },
+    "ReadMapCellPrimaryByte": {
+      "address": 134335513,
+      "kind": "thumb"
+    },
+    "BeginBattleCoordinateTransition": {
+      "address": 134836029,
+      "kind": "thumb"
+    },
+    "PollBattleCoordinateTransition": {
+      "address": 134836093,
+      "kind": "thumb"
+    },
+    "DispatchEnabledDefinition": {
+      "address": 135533857,
+      "kind": "thumb"
+    },
+    "DisableDmaChannel": {
+      "address": 134221201,
+      "kind": "thumb"
+    },
+    "DivideSigned": {
+      "address": 135538361,
+      "kind": "thumb"
+    },
+    "AppendTransformedSpritesToActiveOamBank": {
+      "address": 134225717,
+      "kind": "thumb"
+    },
+    "gNullSnapshotDefinition": {
+      "address": 716,
+      "kind": "data"
+    }
+  }
+}

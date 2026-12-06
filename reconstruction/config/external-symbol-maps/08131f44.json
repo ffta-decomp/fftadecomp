@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "SetUnitFlagEA08": {
+      "address": 135061937,
+      "kind": "thumb"
+    },
+    "SetUnitFieldE6": {
+      "address": 135062665,
+      "kind": "thumb"
+    }
+  }
+}

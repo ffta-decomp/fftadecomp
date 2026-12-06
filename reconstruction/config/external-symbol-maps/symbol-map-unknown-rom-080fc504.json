@@ -1,0 +1,153 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "PrepareSource": {
+      "address": 135124093,
+      "kind": "thumb"
+    },
+    "ReadSequenceDirection": {
+      "address": 135117961,
+      "kind": "thumb"
+    },
+    "CreateInitialSequence": {
+      "address": 135136249,
+      "kind": "thumb"
+    },
+    "AdvanceCurrentSequenceState": {
+      "address": 135084213,
+      "kind": "thumb"
+    },
+    "PollInitialSequence": {
+      "address": 135136733,
+      "kind": "thumb"
+    },
+    "CountSequenceTargets": {
+      "address": 135124117,
+      "kind": "thumb"
+    },
+    "CreatePositionSequence": {
+      "address": 135126889,
+      "kind": "thumb"
+    },
+    "CopySequenceBytes": {
+      "address": 135545853,
+      "kind": "thumb"
+    },
+    "ReadSequencePosition": {
+      "address": 135118281,
+      "kind": "thumb"
+    },
+    "SetSequenceObjectState": {
+      "address": 135088637,
+      "kind": "thumb"
+    },
+    "CreateSequenceActor": {
+      "address": 135088997,
+      "kind": "thumb"
+    },
+    "SetSequenceActorMode": {
+      "address": 134266277,
+      "kind": "thumb"
+    },
+    "SetSequenceActorMirror": {
+      "address": 134266385,
+      "kind": "thumb"
+    },
+    "SequenceMask": {
+      "address": 134231465,
+      "kind": "thumb"
+    },
+    "CreateSequenceResource": {
+      "address": 135085725,
+      "kind": "thumb"
+    },
+    "CreateSecondarySequence": {
+      "address": 135134605,
+      "kind": "thumb"
+    },
+    "QueueSequenceTargets": {
+      "address": 135104805,
+      "kind": "thumb"
+    },
+    "InitializeSequenceMotion": {
+      "address": 135136777,
+      "kind": "thumb"
+    },
+    "IsSequenceMotionFinished": {
+      "address": 135136913,
+      "kind": "thumb"
+    },
+    "AdvanceSequenceMotion": {
+      "address": 135136845,
+      "kind": "thumb"
+    },
+    "SetSequenceActorPosition": {
+      "address": 134265865,
+      "kind": "thumb"
+    },
+    "PollSequenceChildren": {
+      "address": 135136625,
+      "kind": "thumb"
+    },
+    "ReadSequenceTarget": {
+      "address": 135124133,
+      "kind": "thumb"
+    },
+    "CreateOppositePhaseTask": {
+      "address": 134241133,
+      "kind": "thumb"
+    },
+    "SpawnTargetChild": {
+      "address": 135251013,
+      "kind": "thumb"
+    },
+    "PollSequenceResource": {
+      "address": 135085833,
+      "kind": "thumb"
+    },
+    "ReleaseSequenceActor": {
+      "address": 135089429,
+      "kind": "thumb"
+    },
+    "InitialResources": {
+      "address": 138007432,
+      "kind": "data"
+    },
+    "InitialParameters": {
+      "address": 138007440,
+      "kind": "data"
+    },
+    "ActorResources": {
+      "address": 138007492,
+      "kind": "data"
+    },
+    "ActorParameters": {
+      "address": 138007500,
+      "kind": "data"
+    },
+    "PositionSequenceData": {
+      "address": 138007524,
+      "kind": "data"
+    },
+    "SecondarySequenceData": {
+      "address": 138007528,
+      "kind": "data"
+    },
+    "SequenceResourceData": {
+      "address": 143973008,
+      "kind": "data"
+    },
+    "HorizontalOffsets": {
+      "address": 135568768,
+      "kind": "data"
+    },
+    "VerticalOffsets": {
+      "address": 135568772,
+      "kind": "data"
+    },
+    "SequenceDisplayShadow": {
+      "address": 50334016,
+      "kind": "data"
+    }
+  }
+}

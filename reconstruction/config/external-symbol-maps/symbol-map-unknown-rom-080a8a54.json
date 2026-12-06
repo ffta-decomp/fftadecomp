@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "AppendActionResultEntries": {
+      "address": 134904449,
+      "kind": "thumb"
+    }
+  }
+}

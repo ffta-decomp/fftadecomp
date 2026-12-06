@@ -1,0 +1,73 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ProjectRecord": {
+      "address": 135118281,
+      "kind": "thumb"
+    },
+    "ReadLowMask": {
+      "address": 134231505,
+      "kind": "thumb"
+    },
+    "ReadHighMask": {
+      "address": 134231465,
+      "kind": "thumb"
+    },
+    "InitializeRamp": {
+      "address": 135136777,
+      "kind": "thumb"
+    },
+    "AdvanceRamp": {
+      "address": 135136845,
+      "kind": "thumb"
+    },
+    "RampComplete": {
+      "address": 135136913,
+      "kind": "thumb"
+    },
+    "CreateObject": {
+      "address": 135113605,
+      "kind": "thumb"
+    },
+    "SetChildFlag": {
+      "address": 135109545,
+      "kind": "thumb"
+    },
+    "ConfigureResource": {
+      "address": 135098913,
+      "kind": "thumb"
+    },
+    "CreateAux": {
+      "address": 135085725,
+      "kind": "thumb"
+    },
+    "ConfigureAux": {
+      "address": 135085957,
+      "kind": "thumb"
+    },
+    "CreateSequence": {
+      "address": 135087877,
+      "kind": "thumb"
+    },
+    "RefreshChild": {
+      "address": 135114237,
+      "kind": "thumb"
+    },
+    "ApplyWindow": {
+      "address": 135113857,
+      "kind": "thumb"
+    },
+    "PollChild": {
+      "address": 135109477,
+      "kind": "thumb"
+    },
+    "PollAux": {
+      "address": 135085833,
+      "kind": "thumb"
+    },
+    "PollSequence": {
+      "address": 135087989,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "include": "vendor/agbcc/libgcc/fp-bit-base.c",
+    "repository": "https://github.com/pret/agbcc",
+    "revision": "da598c1d918402c42c0c0d7128ba14567f3175e9",
+    "sha256": "9aa27be26b945edde2c6ef81d0289724d1d9ca1e756a1a98230ab58de46091eb"
+  },
+  {
+    "include": "vendor/sa2-sdk/src/lib/agb_flash/agb_flash.c",
+    "repository": "https://github.com/SAT-R/sa2",
+    "revision": "393357f7c9d46b5c10b6c41a57b80fe3b58f3c8d",
+    "sha256": "6fed5e499bb2dc2fdc38fd920473df472017af6486a563923c27c77c3f408d1d"
+  },
+  {
+    "include": "vendor/sa2-sdk/src/lib/agb_flash/agb_flash_512k.c",
+    "repository": "https://github.com/SAT-R/sa2",
+    "revision": "393357f7c9d46b5c10b6c41a57b80fe3b58f3c8d",
+    "sha256": "cc95d6af06556c0cf3fac2d2f0b7229fa88d8022d9eb4dc31ab02b3b30023d0b"
+  },
+  {
+    "include": "vendor/sa2-sdk/src/lib/agb_flash/agb_flash_le_512k.c",
+    "repository": "https://github.com/SAT-R/sa2",
+    "revision": "393357f7c9d46b5c10b6c41a57b80fe3b58f3c8d",
+    "sha256": "9aada8b698c938d8ec5ddfd96de41a849ac6f7bc4553a3bf9dad93d404d9522d"
+  },
+  {
+    "include": "vendor/sa2-sdk/src/lib/agb_flash/agb_flash_mx_512k.c",
+    "repository": "https://github.com/SAT-R/sa2",
+    "revision": "393357f7c9d46b5c10b6c41a57b80fe3b58f3c8d",
+    "sha256": "bc08543547800146acf110e4995a901a0c3baafce4344929787fa81d740b8892"
+  },
+  {
+    "include": "vendor/shubshub_fftadecomp/include/ffta.h",
+    "repository": "https://github.com/shubshub/fftadecomp",
+    "revision": "c9e042201cbff2afeb0108cda849e8eb036ee382",
+    "sha256": "0c7e3625daf34fe6f9521daf0e30924d91b83d5cd648e350136b132034205f73"
+  }
+]

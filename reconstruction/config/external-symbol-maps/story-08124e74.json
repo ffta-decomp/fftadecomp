@@ -1,0 +1,21 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ResolveSceneUnitIdentifier": {
+      "address": 135404725,
+      "kind": "thumb"
+    },
+    "FindUnitBySlot": {
+      "address": 135037901,
+      "kind": "thumb"
+    },
+    "GetSceneActionContextBase": {
+      "address": 134835581,
+      "kind": "thumb"
+    },
+    "FindSceneEntity": {
+      "address": 134845793,
+      "kind": "thumb"
+    }
+  }
+}

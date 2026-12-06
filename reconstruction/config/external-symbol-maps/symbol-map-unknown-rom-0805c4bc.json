@@ -1,0 +1,29 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "MenuContext": {
+      "address": 33616936,
+      "kind": "data"
+    },
+    "FirstA": {
+      "address": 138553784,
+      "kind": "data"
+    },
+    "FirstB": {
+      "address": 138530460,
+      "kind": "data"
+    },
+    "SecondA": {
+      "address": 138553492,
+      "kind": "data"
+    },
+    "SecondB": {
+      "address": 138530380,
+      "kind": "data"
+    },
+    "RetailCall_0802b3a8": {
+      "address": 134394793,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "EffectResolutionCall_0812F2CC": {
+      "address": 135459533,
+      "kind": "thumb"
+    },
+    "EffectResolutionCall_0812F124": {
+      "address": 135459109,
+      "kind": "thumb"
+    },
+    "EffectResolutionCall_08133A58": {
+      "address": 135477849,
+      "kind": "thumb"
+    },
+    "BattleRecordProperty_080CCD50": {
+      "address": 135056721,
+      "kind": "thumb"
+    },
+    "RetailCall_0812e6a4": {
+      "address": 135456421,
+      "kind": "thumb"
+    },
+    "RetailCall_0812f0e4": {
+      "address": 135459045,
+      "kind": "thumb"
+    },
+    "UnitStateEAHasBit1": {
+      "address": 135060069,
+      "kind": "thumb"
+    },
+    "GetItemProperty": {
+      "address": 135047077,
+      "kind": "thumb"
+    },
+    "CompilerCallViaR1": {
+      "address": 135537225,
+      "kind": "thumb"
+    },
+    "BattleEffectRateCallbacks": {
+      "address": 138053240,
+      "kind": "data"
+    }
+  }
+}

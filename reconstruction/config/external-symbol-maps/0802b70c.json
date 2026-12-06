@@ -1,0 +1,45 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gUnitTaskContext": {
+      "address": 33616960,
+      "kind": "data"
+    },
+    "PrepareUnitTaskDisplay": {
+      "address": 134359845,
+      "kind": "thumb"
+    },
+    "TakeUnitTaskRingRecord": {
+      "address": 134396425,
+      "kind": "thumb"
+    },
+    "ApplyUnitTaskVisualBuffer": {
+      "address": 134395305,
+      "kind": "thumb"
+    },
+    "ReadTaskState": {
+      "address": 134241197,
+      "kind": "thumb"
+    },
+    "WriteTaskState": {
+      "address": 134241193,
+      "kind": "thumb"
+    },
+    "InvokeTaskCallback": {
+      "address": 134241285,
+      "kind": "thumb"
+    },
+    "CreateTaskNode": {
+      "address": 134240597,
+      "kind": "thumb"
+    },
+    "PrimaryUnitTask": {
+      "address": 134402225,
+      "kind": "thumb"
+    },
+    "SecondaryUnitTask": {
+      "address": 134403409,
+      "kind": "thumb"
+    }
+  }
+}

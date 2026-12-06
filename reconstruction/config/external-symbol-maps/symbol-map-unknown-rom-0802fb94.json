@@ -1,0 +1,61 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "BattlePairContextCell": {
+      "address": 33616964,
+      "kind": "data"
+    },
+    "BattlePairWorkRam": {
+      "address": 33554432,
+      "kind": "data"
+    },
+    "PairAssetA": {
+      "address": 137959228,
+      "kind": "data"
+    },
+    "PairAssetB": {
+      "address": 137959254,
+      "kind": "data"
+    },
+    "PairAssetC": {
+      "address": 137959274,
+      "kind": "data"
+    },
+    "ClearPairContextCell": {
+      "address": 137811128,
+      "kind": "data"
+    },
+    "CompactPendingRecords_080CC2B4": {
+      "address": 135054005,
+      "kind": "thumb"
+    },
+    "AllocatePairContext_08022840": {
+      "address": 134359105,
+      "kind": "thumb"
+    },
+    "CountPendingRecords_080CCA80": {
+      "address": 135056001,
+      "kind": "thumb"
+    },
+    "CountPairUnitRecords_0802D764": {
+      "address": 134403941,
+      "kind": "thumb"
+    },
+    "SetPairCursorDescriptor_08017FA8": {
+      "address": 134315945,
+      "kind": "thumb"
+    },
+    "RequestPairService_08141540": {
+      "address": 135533889,
+      "kind": "thumb"
+    },
+    "SetupPairDisplay_0802F27C": {
+      "address": 134410877,
+      "kind": "thumb"
+    },
+    "_call_via_r2": {
+      "address": 135537229,
+      "kind": "thumb"
+    }
+  }
+}

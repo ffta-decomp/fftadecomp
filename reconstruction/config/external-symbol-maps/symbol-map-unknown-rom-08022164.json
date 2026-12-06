@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ReadNodeRecord": {
+      "address": 135035765,
+      "kind": "thumb"
+    },
+    "InsertOrderedRecord": {
+      "address": 135035573,
+      "kind": "thumb"
+    }
+  }
+}

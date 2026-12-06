@@ -1,0 +1,109 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "CreateVariantInitial": {
+      "address": 135136249,
+      "kind": "thumb"
+    },
+    "CleanupVariantInputs": {
+      "address": 135084213,
+      "kind": "thumb"
+    },
+    "PollVariantInitial": {
+      "address": 135136733,
+      "kind": "thumb"
+    },
+    "StartVariantCue": {
+      "address": 135087569,
+      "kind": "thumb"
+    },
+    "IsVariantRecordBlocked": {
+      "address": 135084885,
+      "kind": "thumb"
+    },
+    "GetVariantFirstActor": {
+      "address": 135124093,
+      "kind": "thumb"
+    },
+    "IsVariantTargetEligible": {
+      "address": 135104601,
+      "kind": "thumb"
+    },
+    "TouchVariantTarget": {
+      "address": 135118845,
+      "kind": "thumb"
+    },
+    "IsVariantActionBusy": {
+      "address": 135105357,
+      "kind": "thumb"
+    },
+    "GetVariantTargetCell": {
+      "address": 135124133,
+      "kind": "thumb"
+    },
+    "ProjectVariantCell": {
+      "address": 135124809,
+      "kind": "thumb"
+    },
+    "StartVariantPositionCue": {
+      "address": 135098913,
+      "kind": "thumb"
+    },
+    "CreateVariantSequence": {
+      "address": 135087877,
+      "kind": "thumb"
+    },
+    "CreateVariantAuxiliary": {
+      "address": 135085725,
+      "kind": "thumb"
+    },
+    "CreateVariantProjected": {
+      "address": 135094425,
+      "kind": "thumb"
+    },
+    "CreateVariantMotion": {
+      "address": 135122917,
+      "kind": "thumb"
+    },
+    "VariantRecordChild": {
+      "address": 135214989,
+      "kind": "thumb"
+    },
+    "CreateVariantTask": {
+      "address": 134241133,
+      "kind": "thumb"
+    },
+    "CreateVariantStage": {
+      "address": 135134605,
+      "kind": "thumb"
+    },
+    "PollVariantProjected": {
+      "address": 135094581,
+      "kind": "thumb"
+    },
+    "PollVariantAuxiliary": {
+      "address": 135085833,
+      "kind": "thumb"
+    },
+    "PollVariantSequence": {
+      "address": 135087989,
+      "kind": "thumb"
+    },
+    "GetVariantDisplayMask": {
+      "address": 134231465,
+      "kind": "thumb"
+    },
+    "PollVariantMotion": {
+      "address": 135117405,
+      "kind": "thumb"
+    },
+    "VariantSequenceNear": {
+      "address": 143957320,
+      "kind": "data"
+    },
+    "VariantSequenceFar": {
+      "address": 143957952,
+      "kind": "data"
+    }
+  }
+}

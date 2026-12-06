@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "CheckAbilityItemOverride": {
+      "address": 134956173,
+      "kind": "thumb"
+    },
+    "GetAbilityProperty": {
+      "address": 135056721,
+      "kind": "thumb"
+    }
+  }
+}

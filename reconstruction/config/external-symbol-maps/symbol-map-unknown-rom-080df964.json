@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "SceneActionDependency_00005BFC": {
+      "address": 134241277,
+      "kind": "thumb"
+    }
+  }
+}

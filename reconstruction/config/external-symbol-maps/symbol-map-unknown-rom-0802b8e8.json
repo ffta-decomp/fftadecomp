@@ -1,0 +1,33 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "SceneBaseGraphics": {
+      "address": 138143412,
+      "kind": "data"
+    },
+    "SceneFlagGraphics": {
+      "address": 138145544,
+      "kind": "data"
+    },
+    "SceneRuntime": {
+      "address": 33616784,
+      "kind": "data"
+    },
+    "SceneResourceRoot": {
+      "address": 33616960,
+      "kind": "data"
+    },
+    "CopySceneWords": {
+      "address": 135534697,
+      "kind": "thumb"
+    },
+    "ReadGameFlag": {
+      "address": 135042369,
+      "kind": "thumb"
+    },
+    "RefreshSceneTiles": {
+      "address": 134399789,
+      "kind": "thumb"
+    }
+  }
+}

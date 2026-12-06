@@ -1,0 +1,21 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "SelectionPhaseDurations": {
+      "address": 137811572,
+      "kind": "data"
+    },
+    "SelectionPhaseSteps": {
+      "address": 137811524,
+      "kind": "data"
+    },
+    "SelectionWidgetUnsignedRemainder": {
+      "address": 135539497,
+      "kind": "thumb"
+    },
+    "DispatchSelectionWidget": {
+      "address": 135537225,
+      "kind": "thumb"
+    }
+  }
+}

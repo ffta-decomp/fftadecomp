@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "GetManagedWidgetWidth": {
+      "address": 134314997,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gMovementWorkQueue": {
+      "address": 50356016,
+      "kind": "data"
+    },
+    "QueryBattleObjectStateFour": {
+      "address": 135566185,
+      "kind": "thumb"
+    }
+  }
+}

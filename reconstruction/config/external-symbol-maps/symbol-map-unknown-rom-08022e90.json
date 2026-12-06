@@ -1,0 +1,33 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gNativeMenuTransition": {
+      "address": 33616784,
+      "kind": "data"
+    },
+    "gNativePaletteShadow": {
+      "address": 50346080,
+      "kind": "data"
+    },
+    "gNativeClearBytes": {
+      "address": 137811128,
+      "kind": "data"
+    },
+    "CaptureNativeMenuTransitionSnapshot": {
+      "address": 134360613,
+      "kind": "thumb"
+    },
+    "InitializeNativeTransitionStep": {
+      "address": 134247969,
+      "kind": "thumb"
+    },
+    "_call_via_r2": {
+      "address": 135537229,
+      "kind": "thumb"
+    },
+    "_call_via_r3": {
+      "address": 135537233,
+      "kind": "thumb"
+    }
+  }
+}

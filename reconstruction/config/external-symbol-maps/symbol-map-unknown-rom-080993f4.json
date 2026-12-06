@@ -1,0 +1,37 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ReleaseManagedTaskWorkBuffer": {
+      "address": 134805453,
+      "kind": "thumb"
+    },
+    "ReleasePoolAllocation": {
+      "address": 134246769,
+      "kind": "thumb"
+    },
+    "DestroyActorQueueLists": {
+      "address": 134355665,
+      "kind": "thumb"
+    },
+    "ClearFirstWord": {
+      "address": 134246797,
+      "kind": "thumb"
+    },
+    "DestroyTreeContainer": {
+      "address": 135035145,
+      "kind": "thumb"
+    },
+    "VisitLinkedNodes": {
+      "address": 135036097,
+      "kind": "thumb"
+    },
+    "ReleaseRegistryNodePayload": {
+      "address": 134851365,
+      "kind": "thumb"
+    },
+    "ClearBattleObjectStateFlag": {
+      "address": 135566365,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "CopyTiles": {
+      "address": 135534701,
+      "kind": "thumb"
+    },
+    "DrawRecordIndicators": {
+      "address": 134561545,
+      "kind": "thumb"
+    }
+  }
+}

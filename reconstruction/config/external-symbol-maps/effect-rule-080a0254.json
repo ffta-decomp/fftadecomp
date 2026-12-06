@@ -1,0 +1,33 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ReadValidatedGridHeight": {
+      "address": 134862749,
+      "kind": "thumb"
+    },
+    "IsGridCellPopulated": {
+      "address": 134335613,
+      "kind": "thumb"
+    },
+    "ReadGridFlags": {
+      "address": 134335753,
+      "kind": "thumb"
+    },
+    "GetAbilityProperty": {
+      "address": 135056721,
+      "kind": "thumb"
+    },
+    "CheckWeaponTargetRange": {
+      "address": 134872817,
+      "kind": "thumb"
+    },
+    "ReadAbilityTargetShape": {
+      "address": 134970449,
+      "kind": "thumb"
+    },
+    "ReadGridHeight": {
+      "address": 134335513,
+      "kind": "thumb"
+    }
+  }
+}

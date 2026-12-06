@@ -1,0 +1,12 @@
+.global live_save
+.set live_save,0x02000000
+.global controller
+.set controller,0x0200f450
+.global PollDisplayCompletion
+.thumb_set PollDisplayCompletion,0x08011861
+.global GetConfirmation
+.thumb_set GetConfirmation,0x08013381
+.global ClearConfirmation
+.thumb_set ClearConfirmation,0x08013365
+.global GetStoredSelectedRecord
+.thumb_set GetStoredSelectedRecord,0x08066115

@@ -1,0 +1,45 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gInputState": {
+      "address": 50331648,
+      "kind": "data"
+    },
+    "ResetInputRepeat": {
+      "address": 134226897,
+      "kind": "thumb"
+    },
+    "QueryClampedRow": {
+      "address": 134314857,
+      "kind": "thumb"
+    },
+    "GetDataEndRaw": {
+      "address": 134314985,
+      "kind": "thumb"
+    },
+    "GetVisibleCount": {
+      "address": 134314833,
+      "kind": "thumb"
+    },
+    "CanShiftSelection": {
+      "address": 134314641,
+      "kind": "thumb"
+    },
+    "MarkMenuRow": {
+      "address": 134548465,
+      "kind": "thumb"
+    },
+    "MoveMenuCursor": {
+      "address": 134548109,
+      "kind": "thumb"
+    },
+    "MoveMenuPage": {
+      "address": 134548213,
+      "kind": "thumb"
+    },
+    "RequestMenuFeedback": {
+      "address": 135533889,
+      "kind": "thumb"
+    }
+  }
+}

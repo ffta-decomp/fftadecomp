@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gSceneContext": {
+      "address": 50341904,
+      "kind": "data"
+    },
+    "ResolveMenuSelection": {
+      "address": 134314857,
+      "kind": "thumb"
+    }
+  }
+}

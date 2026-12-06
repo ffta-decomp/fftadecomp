@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "TestUnitC84C0": {
+      "address": 135038145,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "IsMenuTaskFinished": {
+      "address": 134257061,
+      "kind": "thumb"
+    },
+    "ReleaseMenuResource": {
+      "address": 134241089,
+      "kind": "thumb"
+    }
+  }
+}

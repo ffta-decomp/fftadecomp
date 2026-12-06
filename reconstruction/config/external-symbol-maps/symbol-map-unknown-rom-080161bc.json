@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ReadChoiceTextMetric": {
+      "address": 134301561,
+      "kind": "thumb"
+    },
+    "RoundUpChoiceMetric": {
+      "address": 134298561,
+      "kind": "thumb"
+    }
+  }
+}

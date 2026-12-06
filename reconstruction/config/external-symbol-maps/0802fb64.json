@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ContentStateBase": {
+      "address": 33554432,
+      "kind": "data"
+    },
+    "CheckCurrentContentMode": {
+      "address": 135064925,
+      "kind": "thumb"
+    }
+  }
+}

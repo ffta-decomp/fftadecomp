@@ -1,0 +1,45 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "MissionHasRuleBit4": {
+      "address": 135081593,
+      "kind": "thumb"
+    },
+    "ResolveProgressChoiceCode": {
+      "address": 134599105,
+      "kind": "thumb"
+    },
+    "ShowChoiceDialogue": {
+      "address": 134616421,
+      "kind": "thumb"
+    },
+    "CloseMessage": {
+      "address": 134296421,
+      "kind": "thumb"
+    },
+    "PlayChoiceSound": {
+      "address": 135533889,
+      "kind": "thumb"
+    },
+    "PlayChoiceSoundGroup": {
+      "address": 135533937,
+      "kind": "thumb"
+    },
+    "SetMessageChoice": {
+      "address": 134290225,
+      "kind": "thumb"
+    },
+    "gMissionContext": {
+      "address": 33616968,
+      "kind": "data"
+    },
+    "gGameContext": {
+      "address": 33562832,
+      "kind": "data"
+    },
+    "gKeys": {
+      "address": 50331648,
+      "kind": "data"
+    }
+  }
+}

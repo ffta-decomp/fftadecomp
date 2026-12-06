@@ -1,0 +1,97 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "RetailCall_0809d6bc": {
+      "address": 134862525,
+      "kind": "thumb"
+    },
+    "RetailCall_080b7dc8": {
+      "address": 134970825,
+      "kind": "thumb"
+    },
+    "RetailCall_080a12fc": {
+      "address": 134877949,
+      "kind": "thumb"
+    },
+    "RetailCall_0812ee98": {
+      "address": 135458457,
+      "kind": "thumb"
+    },
+    "RetailCall_080a05c4": {
+      "address": 134874565,
+      "kind": "thumb"
+    },
+    "RetailCall_08099c1c": {
+      "address": 134847517,
+      "kind": "thumb"
+    },
+    "RetailCall_08099d08": {
+      "address": 134847753,
+      "kind": "thumb"
+    },
+    "RetailCall_08099d34": {
+      "address": 134847797,
+      "kind": "thumb"
+    },
+    "RetailCall_080b7c50": {
+      "address": 134970449,
+      "kind": "thumb"
+    },
+    "RetailCall_080c8280": {
+      "address": 135037569,
+      "kind": "thumb"
+    },
+    "RetailCall_080cdcec": {
+      "address": 135060717,
+      "kind": "thumb"
+    },
+    "RetailCall_08002804": {
+      "address": 134227973,
+      "kind": "thumb"
+    },
+    "RetailCall_08142950": {
+      "address": 135539025,
+      "kind": "thumb"
+    },
+    "RetailCall_080b4a1c": {
+      "address": 134957597,
+      "kind": "thumb"
+    },
+    "RetailCall_080b4c90": {
+      "address": 134958225,
+      "kind": "thumb"
+    },
+    "RetailCall_080c8298": {
+      "address": 135037593,
+      "kind": "thumb"
+    },
+    "RetailCall_0812e470": {
+      "address": 135455857,
+      "kind": "thumb"
+    },
+    "RetailCall_080a3778": {
+      "address": 134887289,
+      "kind": "thumb"
+    },
+    "RetailCall_080a3848": {
+      "address": 134887497,
+      "kind": "thumb"
+    },
+    "RetailCall_0801cc18": {
+      "address": 134335513,
+      "kind": "thumb"
+    },
+    "RetailCall_08099644": {
+      "address": 134846021,
+      "kind": "thumb"
+    },
+    "_call_via_r3": {
+      "address": 135537233,
+      "kind": "thumb"
+    },
+    "gCopyRecordMemory": {
+      "address": 137811132,
+      "kind": "data"
+    }
+  }
+}

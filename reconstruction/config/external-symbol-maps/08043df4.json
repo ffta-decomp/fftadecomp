@@ -1,0 +1,25 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gChoiceIds": {
+      "address": 135567788,
+      "kind": "data"
+    },
+    "gChoiceContents": {
+      "address": 139814896,
+      "kind": "data"
+    },
+    "gChoiceHeaderContent": {
+      "address": 139617920,
+      "kind": "data"
+    },
+    "CopyChoiceBytes": {
+      "address": 135545853,
+      "kind": "thumb"
+    },
+    "gChoiceTable_0852A13E": {
+      "address": 139632958,
+      "kind": "data"
+    }
+  }
+}

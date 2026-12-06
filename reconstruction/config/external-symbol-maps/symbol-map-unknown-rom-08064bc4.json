@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ContextPtr": {
+      "address": 33616976,
+      "kind": "data"
+    },
+    "MenuDescriptor": {
+      "address": 50333872,
+      "kind": "data"
+    },
+    "UpdateCurrencyPanel": {
+      "address": 134389321,
+      "kind": "thumb"
+    }
+  }
+}

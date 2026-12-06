@@ -1,0 +1,25 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "NativeGlyphBitmaps": {
+      "address": 138621744,
+      "kind": "data"
+    },
+    "NativeGlyphWidths": {
+      "address": 139028144,
+      "kind": "data"
+    },
+    "NativeTextState": {
+      "address": 33562832,
+      "kind": "data"
+    },
+    "NativeGlyphCopySlot": {
+      "address": 137811132,
+      "kind": "data"
+    },
+    "_call_via_r3": {
+      "address": 135537233,
+      "kind": "thumb"
+    }
+  }
+}

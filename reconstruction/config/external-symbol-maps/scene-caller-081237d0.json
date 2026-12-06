@@ -1,0 +1,25 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gScenePopulationContext": {
+      "address": 33562832,
+      "kind": "data"
+    },
+    "PopulateSceneUnitsAtUniquePositions": {
+      "address": 135416757,
+      "kind": "thumb"
+    },
+    "PopulateSceneUnitBank": {
+      "address": 135419605,
+      "kind": "thumb"
+    },
+    "ReadCurrentContentIndex": {
+      "address": 134258713,
+      "kind": "thumb"
+    },
+    "ReadSaveByte": {
+      "address": 135042473,
+      "kind": "thumb"
+    }
+  }
+}

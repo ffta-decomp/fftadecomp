@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ReadRandomValue": {
+      "address": 134227973,
+      "kind": "thumb"
+    },
+    "DirectionFromCoordinateDelta": {
+      "address": 134862525,
+      "kind": "thumb"
+    }
+  }
+}

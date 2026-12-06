@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "FreeRemainingListNodes": {
+      "address": 135036361,
+      "kind": "thumb"
+    },
+    "ReleaseHeadAllocation": {
+      "address": 134246769,
+      "kind": "thumb"
+    }
+  }
+}

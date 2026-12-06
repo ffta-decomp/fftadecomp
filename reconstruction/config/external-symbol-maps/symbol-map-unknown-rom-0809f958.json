@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gUnitStatusScaleByStep": {
+      "address": 137970520,
+      "kind": "data"
+    }
+  }
+}

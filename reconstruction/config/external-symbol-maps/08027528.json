@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "RetailCall_08096d7c": {
+      "address": 134835581,
+      "kind": "thumb"
+    },
+    "CollectBattleTurnUnitPointers_0809F78C": {
+      "address": 134870925,
+      "kind": "thumb"
+    }
+  }
+}

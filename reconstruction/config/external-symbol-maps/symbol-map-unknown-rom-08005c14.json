@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "InitializeTaskPool": {
+      "address": 134246601,
+      "kind": "thumb"
+    },
+    "AllocateTaskPoolBytes": {
+      "address": 134246713,
+      "kind": "thumb"
+    }
+  }
+}

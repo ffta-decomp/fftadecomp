@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gUnitClearFunction": {
+      "address": 137811128,
+      "kind": "data"
+    },
+    "ReadUnitField": {
+      "address": 135036581,
+      "kind": "thumb"
+    }
+  }
+}

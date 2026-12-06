@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ReadMissionProperty": {
+      "address": 135062749,
+      "kind": "thumb"
+    },
+    "MapMissionCategory": {
+      "address": 135051725,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ActionStageRootCell": {
+      "address": 33616952,
+      "kind": "data"
+    },
+    "ActionStageScratch": {
+      "address": 33569968,
+      "kind": "data"
+    },
+    "ActionStageSource": {
+      "address": 138514196,
+      "kind": "data"
+    },
+    "DecodeActionStage_0800543C": {
+      "address": 134239293,
+      "kind": "thumb"
+    },
+    "CreateActionChoice_080280F4": {
+      "address": 134381813,
+      "kind": "thumb"
+    },
+    "SoundActionStage_08141540": {
+      "address": 135533889,
+      "kind": "thumb"
+    },
+    "MoveActionChoice_080292A0": {
+      "address": 134386337,
+      "kind": "thumb"
+    },
+    "DrawActionChoice_080292E0": {
+      "address": 134386401,
+      "kind": "thumb"
+    },
+    "HandleActionChoice_08029350": {
+      "address": 134386513,
+      "kind": "thumb"
+    },
+    "UpdateActionWidget_08017C68": {
+      "address": 134315113,
+      "kind": "thumb"
+    }
+  }
+}

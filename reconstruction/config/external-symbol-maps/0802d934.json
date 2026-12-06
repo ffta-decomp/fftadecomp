@@ -1,0 +1,29 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gUnits": {
+      "address": 33554560,
+      "kind": "data"
+    },
+    "GetGameFlag": {
+      "address": 135042369,
+      "kind": "thumb"
+    },
+    "Check8348": {
+      "address": 135037769,
+      "kind": "thumb"
+    },
+    "Check82D8": {
+      "address": 135037657,
+      "kind": "thumb"
+    },
+    "Check8364": {
+      "address": 135037797,
+      "kind": "thumb"
+    },
+    "Check832C": {
+      "address": 135037741,
+      "kind": "thumb"
+    }
+  }
+}

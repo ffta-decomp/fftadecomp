@@ -1,0 +1,25 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "TestE86": {
+      "address": 135059757,
+      "kind": "thumb"
+    },
+    "TestE97": {
+      "address": 135059973,
+      "kind": "thumb"
+    },
+    "TestEA7": {
+      "address": 135060189,
+      "kind": "thumb"
+    },
+    "TestEB2": {
+      "address": 135060261,
+      "kind": "thumb"
+    },
+    "TestEC1": {
+      "address": 135060045,
+      "kind": "thumb"
+    }
+  }
+}

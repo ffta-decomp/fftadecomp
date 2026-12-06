@@ -1,0 +1,29 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "Cancel": {
+      "address": 135124529,
+      "kind": "thumb"
+    },
+    "Get": {
+      "address": 135124165,
+      "kind": "thumb"
+    },
+    "Update": {
+      "address": 135127309,
+      "kind": "thumb"
+    },
+    "Pending": {
+      "address": 135124561,
+      "kind": "thumb"
+    },
+    "Start": {
+      "address": 135116857,
+      "kind": "thumb"
+    },
+    "Moving": {
+      "address": 135105357,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "NativeRowBufferWorkspace": {
+      "address": 50333872,
+      "kind": "data"
+    },
+    "NativeRowTextRoot": {
+      "address": 33616936,
+      "kind": "data"
+    },
+    "RetailCall_08017b9c": {
+      "address": 134314909,
+      "kind": "thumb"
+    },
+    "RetailCall_08013a88": {
+      "address": 134298249,
+      "kind": "thumb"
+    },
+    "RetailCall_08015110": {
+      "address": 134304017,
+      "kind": "thumb"
+    }
+  }
+}

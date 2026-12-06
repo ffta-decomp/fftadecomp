@@ -1,0 +1,53 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gDirectionFrames": {
+      "address": 135569260,
+      "kind": "data"
+    },
+    "gDirectionAnimations": {
+      "address": 135569264,
+      "kind": "data"
+    },
+    "gObjectResource": {
+      "address": 139470176,
+      "kind": "data"
+    },
+    "ResolveRecordPosition": {
+      "address": 135124809,
+      "kind": "thumb"
+    },
+    "CopyMemory": {
+      "address": 135545853,
+      "kind": "thumb"
+    },
+    "ReadActionPosition": {
+      "address": 135105373,
+      "kind": "thumb"
+    },
+    "ProjectActor": {
+      "address": 135118201,
+      "kind": "thumb"
+    },
+    "CreatePositionedObject": {
+      "address": 135093441,
+      "kind": "thumb"
+    },
+    "SetObjectAnimation": {
+      "address": 134287641,
+      "kind": "thumb"
+    },
+    "CreateRecordEffect": {
+      "address": 135133669,
+      "kind": "thumb"
+    },
+    "PollObject": {
+      "address": 134288517,
+      "kind": "thumb"
+    },
+    "PollRecordEffect": {
+      "address": 135117405,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "RetailQueryPaletteIndex": {
+      "address": 135051677,
+      "kind": "thumb"
+    },
+    "RetailCopyHalfwords": {
+      "address": 135534701,
+      "kind": "thumb"
+    },
+    "RetailTransferIndexedDefinition": {
+      "address": 135095765,
+      "kind": "thumb"
+    },
+    "RetailCreateTask": {
+      "address": 134241133,
+      "kind": "thumb"
+    },
+    "RetailCreateKindTwoDefinition": {
+      "address": 134288201,
+      "kind": "thumb"
+    },
+    "gPaletteData": {
+      "address": 50346592,
+      "kind": "data"
+    },
+    "gIndexedDefinition": {
+      "address": 137974968,
+      "kind": "data"
+    }
+  }
+}

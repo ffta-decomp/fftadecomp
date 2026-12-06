@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "InitializeSavedOptionsWorkingCopy": {
+      "address": 134252569,
+      "kind": "thumb"
+    }
+  }
+}

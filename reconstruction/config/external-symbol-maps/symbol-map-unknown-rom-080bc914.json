@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "AllocateGlobalPoolBytes": {
+      "address": 134359105,
+      "kind": "thumb"
+    },
+    "InitializeBattlePhaseRecord": {
+      "address": 134986673,
+      "kind": "thumb"
+    }
+  }
+}

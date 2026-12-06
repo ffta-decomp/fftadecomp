@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gPendingBattleEffectSequence": {
+      "address": 33617776,
+      "kind": "data"
+    },
+    "InitializeBattleEffectSequence": {
+      "address": 134867553,
+      "kind": "thumb"
+    }
+  }
+}

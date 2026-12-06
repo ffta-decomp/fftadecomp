@@ -1,0 +1,41 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gCopyRoutine": {
+      "address": 137811132,
+      "kind": "data"
+    },
+    "gToggleSequence": {
+      "address": 137975320,
+      "kind": "data"
+    },
+    "CallCopy": {
+      "address": 135537233,
+      "kind": "thumb"
+    },
+    "CreateAuxiliary": {
+      "address": 135085725,
+      "kind": "thumb"
+    },
+    "PollAuxiliary": {
+      "address": 135085833,
+      "kind": "thumb"
+    },
+    "SetRecordVisibility": {
+      "address": 135124913,
+      "kind": "thumb"
+    },
+    "SetSelectedVisibility": {
+      "address": 135125001,
+      "kind": "thumb"
+    },
+    "SetRecordFlag": {
+      "address": 135118517,
+      "kind": "thumb"
+    },
+    "SetSelectedFlag": {
+      "address": 135118549,
+      "kind": "thumb"
+    }
+  }
+}

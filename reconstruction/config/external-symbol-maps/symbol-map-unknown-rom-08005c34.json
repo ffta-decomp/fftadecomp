@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ReleasePoolAllocation": {
+      "address": 134246769,
+      "kind": "thumb"
+    },
+    "ClearFirstWord": {
+      "address": 134246797,
+      "kind": "thumb"
+    }
+  }
+}

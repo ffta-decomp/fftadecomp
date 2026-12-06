@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "QueryDefinitionEffectReadiness": {
+      "address": 135105357,
+      "kind": "thumb"
+    },
+    "CreateManagedTaskChild": {
+      "address": 135101041,
+      "kind": "thumb"
+    },
+    "PollAndReleaseEffectFollowup": {
+      "address": 135101117,
+      "kind": "thumb"
+    }
+  }
+}

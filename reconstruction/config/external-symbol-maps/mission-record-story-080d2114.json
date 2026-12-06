@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gRewardItemDefinitions": {
+      "address": 139579776,
+      "kind": "data"
+    },
+    "gRewardProgressState": {
+      "address": 33554432,
+      "kind": "data"
+    },
+    "RewardSignedRemainder": {
+      "address": 135539025,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "CreateDefinitionEffectTask": {
+      "address": 135136249,
+      "kind": "thumb"
+    },
+    "FinishDefinitionSequence": {
+      "address": 135084213,
+      "kind": "thumb"
+    },
+    "PollDefinitionEffectTask": {
+      "address": 135136733,
+      "kind": "thumb"
+    },
+    "CountDefinitionTargets": {
+      "address": 135104601,
+      "kind": "thumb"
+    },
+    "PollDefinitionTaskArray": {
+      "address": 135136625,
+      "kind": "thumb"
+    },
+    "GetDefinitionTargetRecord": {
+      "address": 135124133,
+      "kind": "thumb"
+    },
+    "ReadDefinitionTargetRowCount": {
+      "address": 135124117,
+      "kind": "thumb"
+    },
+    "CreateProjectedAuthoredSequence": {
+      "address": 135196241,
+      "kind": "thumb"
+    },
+    "CreateAuthoredOwnerOpening": {
+      "address": 135196401,
+      "kind": "thumb"
+    },
+    "IsActionEffectChildAtState258": {
+      "address": 135196465,
+      "kind": "thumb"
+    },
+    "PollAndReleaseAuthoredOperation": {
+      "address": 135196525,
+      "kind": "thumb"
+    },
+    "CreateDefinitionTask": {
+      "address": 134241133,
+      "kind": "thumb"
+    },
+    "gOpeningSequence": {
+      "address": 137991548,
+      "kind": "data"
+    },
+    "gChildEntry": {
+      "address": 135192569,
+      "kind": "data"
+    }
+  }
+}

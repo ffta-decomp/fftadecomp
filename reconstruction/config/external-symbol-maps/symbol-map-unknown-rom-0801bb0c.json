@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "CoordinateTransition": {
+      "address": 33587008,
+      "kind": "data"
+    },
+    "InitializeCoordinateCurve": {
+      "address": 134247885,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "MissionInventoryContext": {
+      "address": 33682760,
+      "kind": "data"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "SetActorDirectionSequence": {
+      "address": 135127569,
+      "kind": "thumb"
+    }
+  }
+}

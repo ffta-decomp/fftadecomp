@@ -1,0 +1,101 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gSceneDisplay": {
+      "address": 50334016,
+      "kind": "data"
+    },
+    "gScenePalette": {
+      "address": 50346080,
+      "kind": "data"
+    },
+    "gSceneWindowTicks": {
+      "address": 135569288,
+      "kind": "data"
+    },
+    "gSceneWindowValues": {
+      "address": 135569293,
+      "kind": "data"
+    },
+    "RetailCall_080035A8": {
+      "address": 134231465,
+      "kind": "thumb"
+    },
+    "RetailCall_080035D0": {
+      "address": 134231505,
+      "kind": "thumb"
+    },
+    "RetailCall_0801A42C": {
+      "address": 134325293,
+      "kind": "thumb"
+    },
+    "RetailCall_0801E1B8": {
+      "address": 134341049,
+      "kind": "thumb"
+    },
+    "RetailCall_0801E6D4": {
+      "address": 134342357,
+      "kind": "thumb"
+    },
+    "RetailCall_080D35D8": {
+      "address": 135083481,
+      "kind": "thumb"
+    },
+    "RetailCall_080D3904": {
+      "address": 135084293,
+      "kind": "thumb"
+    },
+    "RetailCall_080D39F0": {
+      "address": 135084529,
+      "kind": "thumb"
+    },
+    "RetailCall_080D45D0": {
+      "address": 135087569,
+      "kind": "thumb"
+    },
+    "RetailCall_080D6098": {
+      "address": 135094425,
+      "kind": "thumb"
+    },
+    "RetailCall_080D6134": {
+      "address": 135094581,
+      "kind": "thumb"
+    },
+    "RetailCall_080D74E0": {
+      "address": 135099617,
+      "kind": "thumb"
+    },
+    "RetailCall_080D7A70": {
+      "address": 135101041,
+      "kind": "thumb"
+    },
+    "RetailCall_080D7ABC": {
+      "address": 135101117,
+      "kind": "thumb"
+    },
+    "RetailCall_080D8A58": {
+      "address": 135105113,
+      "kind": "thumb"
+    },
+    "RetailCall_080D8A98": {
+      "address": 135105177,
+      "kind": "thumb"
+    },
+    "RetailCall_080D8AEC": {
+      "address": 135105261,
+      "kind": "thumb"
+    },
+    "RetailCall_080DFD8C": {
+      "address": 135134605,
+      "kind": "thumb"
+    },
+    "RetailCall_0814186C": {
+      "address": 135534701,
+      "kind": "thumb"
+    },
+    "RetailCall_081443FC": {
+      "address": 135545853,
+      "kind": "thumb"
+    }
+  }
+}

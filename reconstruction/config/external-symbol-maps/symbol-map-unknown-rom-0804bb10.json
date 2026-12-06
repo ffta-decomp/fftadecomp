@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gContextChoiceRows": {
+      "address": 137961024,
+      "kind": "data"
+    }
+  }
+}

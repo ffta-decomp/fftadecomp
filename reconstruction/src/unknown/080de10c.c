@@ -1,0 +1,12 @@
+#include "engine/tasks/task_tree.h"
+
+typedef signed char s8;
+typedef signed short s16;
+
+extern void *DefinitionRecordIdentity(void *);
+extern void ApplyDefinitionRecordSignedValue(void *,u16,s8);
+void ApplyDefinitionRecordCurrentValue(void *record, u16 value)
+{
+    void *view = DefinitionRecordIdentity(record);
+    ApplyDefinitionRecordSignedValue(record, value, ((const s8 *)view)[31]);
+}

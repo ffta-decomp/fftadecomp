@@ -1,0 +1,29 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gNativeWindowLayerA": {
+      "address": 50333872,
+      "kind": "data"
+    },
+    "gNativeWindowLayerB": {
+      "address": 50334096,
+      "kind": "data"
+    },
+    "ConfigureNativeManagedWindow": {
+      "address": 134312997,
+      "kind": "thumb"
+    },
+    "SetNativeManagedWindowData": {
+      "address": 134308369,
+      "kind": "thumb"
+    },
+    "BiosCpuSet": {
+      "address": 135534701,
+      "kind": "thumb"
+    },
+    "AdvanceNativeManagedWindow": {
+      "address": 134311057,
+      "kind": "thumb"
+    }
+  }
+}

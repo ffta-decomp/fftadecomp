@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "GetMenuTaskPayload": {
+      "address": 134241277,
+      "kind": "thumb"
+    },
+    "EnablePrimaryMenuCursor": {
+      "address": 134549045,
+      "kind": "thumb"
+    },
+    "RefreshModeOneSelection": {
+      "address": 134549077,
+      "kind": "thumb"
+    }
+  }
+}

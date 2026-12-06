@@ -1,0 +1,49 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "CollectBattleActors": {
+      "address": 134847709,
+      "kind": "thumb"
+    },
+    "HasUnitStatus12": {
+      "address": 135037593,
+      "kind": "thumb"
+    },
+    "AllocateGridCandidates": {
+      "address": 134359105,
+      "kind": "thumb"
+    },
+    "ReleaseGridCandidates": {
+      "address": 134359125,
+      "kind": "thumb"
+    },
+    "ReadMovementValue": {
+      "address": 135046125,
+      "kind": "thumb"
+    },
+    "NextRandom15": {
+      "address": 134227973,
+      "kind": "thumb"
+    },
+    "IsGridPositionAvailable": {
+      "address": 134848433,
+      "kind": "thumb"
+    },
+    "ClassifyFacing": {
+      "address": 134862525,
+      "kind": "thumb"
+    },
+    "__divsi3": {
+      "address": 135538361,
+      "kind": "thumb"
+    },
+    "__udivsi3": {
+      "address": 135539377,
+      "kind": "thumb"
+    },
+    "__modsi3": {
+      "address": 135539025,
+      "kind": "thumb"
+    }
+  }
+}

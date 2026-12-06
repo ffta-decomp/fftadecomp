@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gNativeMenuRoot": {
+      "address": 33616972,
+      "kind": "data"
+    },
+    "NativeMenuPayloadTaskCallback": {
+      "address": 134614577,
+      "kind": "thumb"
+    },
+    "CreateTaskNode_08005954": {
+      "address": 134240597,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "NativeDualPanelContext": {
+      "address": 50341912,
+      "kind": "data"
+    },
+    "NativeDualPanelWorkspace": {
+      "address": 50341696,
+      "kind": "data"
+    },
+    "NativeDualPanelLayouts": {
+      "address": 50334176,
+      "kind": "data"
+    },
+    "NativeDualPanelUpperMap": {
+      "address": 143981340,
+      "kind": "data"
+    },
+    "NativeDualPanelLowerMap": {
+      "address": 143981592,
+      "kind": "data"
+    },
+    "RetailCall_0808a268": {
+      "address": 134783593,
+      "kind": "thumb"
+    },
+    "RetailCall_0814186c": {
+      "address": 135534701,
+      "kind": "thumb"
+    },
+    "RetailCall_0808b8e4": {
+      "address": 134789349,
+      "kind": "thumb"
+    },
+    "RetailCall_0808b7c0": {
+      "address": 134789057,
+      "kind": "thumb"
+    }
+  }
+}

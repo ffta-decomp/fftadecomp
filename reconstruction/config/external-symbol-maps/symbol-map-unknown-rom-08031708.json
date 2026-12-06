@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gSharedPanelState": {
+      "address": 50341796,
+      "kind": "data"
+    }
+  }
+}

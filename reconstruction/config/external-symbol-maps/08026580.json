@@ -1,0 +1,41 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "GetSelectedIndex": {
+      "address": 135062545,
+      "kind": "thumb"
+    },
+    "CollectStageBytes": {
+      "address": 135041545,
+      "kind": "thumb"
+    },
+    "GetJobProperty": {
+      "address": 135038321,
+      "kind": "thumb"
+    },
+    "SelectedPredicateOne": {
+      "address": 135060405,
+      "kind": "thumb"
+    },
+    "SelectedPredicateTwo": {
+      "address": 135059805,
+      "kind": "thumb"
+    },
+    "ContentMetric": {
+      "address": 134308285,
+      "kind": "thumb"
+    },
+    "gContextSlot_0200F438": {
+      "address": 33616952,
+      "kind": "data"
+    },
+    "gContentBytes_08527244": {
+      "address": 139620932,
+      "kind": "data"
+    },
+    "gContentPointers_085567F0": {
+      "address": 139814896,
+      "kind": "data"
+    }
+  }
+}

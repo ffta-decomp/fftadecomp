@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gBattleState": {
+      "address": 50334016,
+      "kind": "data"
+    },
+    "FreeSavedState": {
+      "address": 134359125,
+      "kind": "thumb"
+    }
+  }
+}

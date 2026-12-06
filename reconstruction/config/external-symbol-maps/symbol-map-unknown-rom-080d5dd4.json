@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "CreateKindTwoDefinition": {
+      "address": 134288201,
+      "kind": "thumb"
+    },
+    "SetDefinitionOption": {
+      "address": 134287673,
+      "kind": "thumb"
+    }
+  }
+}

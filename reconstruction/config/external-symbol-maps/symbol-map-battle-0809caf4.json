@@ -1,0 +1,29 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "BattleCoordinateProgress": {
+      "address": 33617728,
+      "kind": "data"
+    },
+    "ProjectBattleCoordinate": {
+      "address": 134334745,
+      "kind": "thumb"
+    },
+    "GetBattleCoordinateAngle": {
+      "address": 135534689,
+      "kind": "thumb"
+    },
+    "DivideBattleCoordinate": {
+      "address": 135538361,
+      "kind": "thumb"
+    },
+    "AdvanceBattleCoordinateInterpolation": {
+      "address": 134249169,
+      "kind": "thumb"
+    },
+    "PublishBattleCoordinates": {
+      "address": 134342113,
+      "kind": "thumb"
+    }
+  }
+}

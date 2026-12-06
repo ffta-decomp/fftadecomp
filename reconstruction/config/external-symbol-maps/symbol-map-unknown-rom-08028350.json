@@ -1,0 +1,21 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "PollManagedSelectionInput": {
+      "address": 134312321,
+      "kind": "thumb"
+    },
+    "UpdateManagedSelectionState": {
+      "address": 134372809,
+      "kind": "thumb"
+    },
+    "GetManagedUnitTaskHandle": {
+      "address": 134403885,
+      "kind": "thumb"
+    },
+    "QueueManagedUnitTaskTransition": {
+      "address": 134396053,
+      "kind": "thumb"
+    }
+  }
+}

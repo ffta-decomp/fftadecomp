@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "AllocateGlobalPoolBytes": {
+      "address": 134359105,
+      "kind": "thumb"
+    },
+    "CreateTaskGroup": {
+      "address": 134241301,
+      "kind": "thumb"
+    },
+    "CallClearViaR2": {
+      "address": 135537229,
+      "kind": "thumb"
+    }
+  }
+}

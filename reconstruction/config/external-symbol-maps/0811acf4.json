@@ -1,0 +1,29 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ReadChannels": {
+      "address": 134342161,
+      "kind": "thumb"
+    },
+    "SetChannelMode": {
+      "address": 135089497,
+      "kind": "thumb"
+    },
+    "SetChannels": {
+      "address": 135089569,
+      "kind": "thumb"
+    },
+    "InitializeRamp": {
+      "address": 135136777,
+      "kind": "thumb"
+    },
+    "AdvanceRamp": {
+      "address": 135136845,
+      "kind": "thumb"
+    },
+    "RampComplete": {
+      "address": 135136913,
+      "kind": "thumb"
+    }
+  }
+}

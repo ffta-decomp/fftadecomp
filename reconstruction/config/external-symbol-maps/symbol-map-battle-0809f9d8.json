@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ActorEA7": {
+      "address": 135060189,
+      "kind": "thumb"
+    },
+    "ActorE83": {
+      "address": 135059685,
+      "kind": "thumb"
+    },
+    "ActorE91": {
+      "address": 135059829,
+      "kind": "thumb"
+    }
+  }
+}

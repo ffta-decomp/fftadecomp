@@ -1,0 +1,69 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ResetMenuTransition": {
+      "address": 134365137,
+      "kind": "thumb"
+    },
+    "PrepareMenuTransition": {
+      "address": 134359017,
+      "kind": "thumb"
+    },
+    "InitializeTransitionGroup": {
+      "address": 134244989,
+      "kind": "thumb"
+    },
+    "SetTransitionCallback": {
+      "address": 134245085,
+      "kind": "thumb"
+    },
+    "TransitionPrimaryCallback": {
+      "address": 134361561,
+      "kind": "thumb"
+    },
+    "TransitionSecondaryCallback": {
+      "address": 135403785,
+      "kind": "thumb"
+    },
+    "FillTransitionTiles": {
+      "address": 135534701,
+      "kind": "thumb"
+    },
+    "StartTransitionDisplay": {
+      "address": 134805325,
+      "kind": "thumb"
+    },
+    "PollMenuTransition": {
+      "address": 134361165,
+      "kind": "thumb"
+    },
+    "AdvanceTransitionGroup": {
+      "address": 134244853,
+      "kind": "thumb"
+    },
+    "AdvanceMenuController": {
+      "address": 134365621,
+      "kind": "thumb"
+    },
+    "CompleteTransitionCleanup": {
+      "address": 134365449,
+      "kind": "thumb"
+    },
+    "gTransitionGroup": {
+      "address": 50341648,
+      "kind": "data"
+    },
+    "gTransitionWorkspace": {
+      "address": 50341920,
+      "kind": "data"
+    },
+    "gTransitionNode": {
+      "address": 50335296,
+      "kind": "data"
+    },
+    "gTransitionMode": {
+      "address": 33616784,
+      "kind": "data"
+    }
+  }
+}

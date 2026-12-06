@@ -1,0 +1,21 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "NextRandom": {
+      "address": 134227973,
+      "kind": "thumb"
+    },
+    "ExcludedUnitStateA": {
+      "address": 135037569,
+      "kind": "thumb"
+    },
+    "ExcludedUnitStateB": {
+      "address": 135059757,
+      "kind": "thumb"
+    },
+    "DirectionFromDeltas": {
+      "address": 134862525,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "Import_080CF51C_RuntimeView": {
+      "address": 33554432,
+      "kind": "data"
+    },
+    "Import_080CF51C_NodePool": {
+      "address": 33564104,
+      "kind": "data"
+    },
+    "Import_080CF51C_Definitions": {
+      "address": 139832908,
+      "kind": "data"
+    }
+  }
+}

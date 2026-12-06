@@ -1,0 +1,41 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gMenuOwner": {
+      "address": 33682760,
+      "kind": "data"
+    },
+    "InitializeModeEight": {
+      "address": 134542781,
+      "kind": "thumb"
+    },
+    "WaitForMenuOpening": {
+      "address": 134541161,
+      "kind": "thumb"
+    },
+    "MenuReadyForInput": {
+      "address": 134549013,
+      "kind": "thumb"
+    },
+    "ProcessModeEightInput": {
+      "address": 134543173,
+      "kind": "thumb"
+    },
+    "ReleaseFinishedMenuResources": {
+      "address": 134541201,
+      "kind": "thumb"
+    },
+    "ResetMenuResourceRequest": {
+      "address": 134549245,
+      "kind": "thumb"
+    },
+    "BeginMenuClosing": {
+      "address": 134548969,
+      "kind": "thumb"
+    },
+    "UpdateMenuMarkerWidgets": {
+      "address": 134543525,
+      "kind": "thumb"
+    }
+  }
+}

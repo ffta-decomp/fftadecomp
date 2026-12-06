@@ -1,0 +1,69 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "RefreshPreviewWindowFrame": {
+      "address": 134312321,
+      "kind": "thumb"
+    },
+    "InitializePreviewPool": {
+      "address": 134246601,
+      "kind": "thumb"
+    },
+    "CreatePreviewOwner": {
+      "address": 134355517,
+      "kind": "thumb"
+    },
+    "ClearPreviewWord": {
+      "address": 137811128,
+      "kind": "data"
+    },
+    "_call_via_r2": {
+      "address": 135537229,
+      "kind": "thumb"
+    },
+    "CreatePreviewGroup": {
+      "address": 134355741,
+      "kind": "thumb"
+    },
+    "RemovePreviewRecord": {
+      "address": 134355925,
+      "kind": "thumb"
+    },
+    "CreatePreviewRecord": {
+      "address": 134354457,
+      "kind": "thumb"
+    },
+    "UpdatePreviewFlags": {
+      "address": 134356473,
+      "kind": "thumb"
+    },
+    "SetPreviewSequenceCursor": {
+      "address": 134356521,
+      "kind": "thumb"
+    },
+    "DrawPreviewQuantity": {
+      "address": 134389065,
+      "kind": "thumb"
+    },
+    "AdvancePreviewOwner": {
+      "address": 134356605,
+      "kind": "thumb"
+    },
+    "ReadPreviewSelectorValue": {
+      "address": 134352981,
+      "kind": "thumb"
+    },
+    "DrawPreviewRecord": {
+      "address": 134356761,
+      "kind": "thumb"
+    },
+    "DrawPreviewSpriteList": {
+      "address": 134225717,
+      "kind": "thumb"
+    },
+    "SetPreviewWindowMode": {
+      "address": 134313225,
+      "kind": "thumb"
+    }
+  }
+}

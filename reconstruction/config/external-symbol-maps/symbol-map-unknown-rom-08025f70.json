@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "GetBattleActionRegistry": {
+      "address": 134835581,
+      "kind": "thumb"
+    },
+    "FindPrimaryActor": {
+      "address": 134845793,
+      "kind": "thumb"
+    }
+  }
+}

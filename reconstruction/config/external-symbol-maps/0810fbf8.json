@@ -1,0 +1,61 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "data_083A2D64": {
+      "address": 138030436,
+      "kind": "data"
+    },
+    "CreateDefinitionEffect": {
+      "address": 135136249,
+      "kind": "thumb"
+    },
+    "ReadCurrentCoordinates": {
+      "address": 134342385,
+      "kind": "thumb"
+    },
+    "ResetSequenceDisplay": {
+      "address": 135084213,
+      "kind": "thumb"
+    },
+    "PollDefinitionEffect": {
+      "address": 135136733,
+      "kind": "thumb"
+    },
+    "CreateSequenceTimer": {
+      "address": 135134569,
+      "kind": "thumb"
+    },
+    "PollSequenceTimer": {
+      "address": 135134937,
+      "kind": "thumb"
+    },
+    "CreateSequenceChild": {
+      "address": 134241133,
+      "kind": "thumb"
+    },
+    "AdvanceFirstSequenceChild": {
+      "address": 135326329,
+      "kind": "thumb"
+    },
+    "AdvanceSecondSequenceChild": {
+      "address": 135327501,
+      "kind": "thumb"
+    },
+    "AdvanceThirdSequenceChild": {
+      "address": 135330553,
+      "kind": "thumb"
+    },
+    "PollSequenceChild": {
+      "address": 135136541,
+      "kind": "thumb"
+    },
+    "CreateRecordEffect": {
+      "address": 135355109,
+      "kind": "thumb"
+    },
+    "PollRecordEffect": {
+      "address": 135355201,
+      "kind": "thumb"
+    }
+  }
+}

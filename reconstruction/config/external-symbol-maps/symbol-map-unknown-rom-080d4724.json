@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "AdvanceDefinitionPaletteTask": {
+      "address": 135087261,
+      "kind": "thumb"
+    },
+    "CreateTaskInCurrentGroup": {
+      "address": 134241133,
+      "kind": "thumb"
+    },
+    "SetDefinitionPaletteParameter": {
+      "address": 135088161,
+      "kind": "thumb"
+    }
+  }
+}

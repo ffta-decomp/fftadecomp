@@ -1,0 +1,29 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gLivePayloadSource": {
+      "address": 33554432,
+      "kind": "data"
+    },
+    "gBattlePayloadScratch": {
+      "address": 33642848,
+      "kind": "data"
+    },
+    "gBattlePayloadContext": {
+      "address": 33642676,
+      "kind": "data"
+    },
+    "gCopyBytesRoutine": {
+      "address": 137811132,
+      "kind": "data"
+    },
+    "CallCopyRoutine": {
+      "address": 135537233,
+      "kind": "thumb"
+    },
+    "InitializePayloadOperation": {
+      "address": 135028065,
+      "kind": "thumb"
+    }
+  }
+}

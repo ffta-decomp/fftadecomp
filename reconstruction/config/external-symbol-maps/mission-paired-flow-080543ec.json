@@ -1,0 +1,73 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gContent167Flow": {
+      "address": 33616936,
+      "kind": "data"
+    },
+    "gContent167Supervisor": {
+      "address": 33616784,
+      "kind": "data"
+    },
+    "gContent167Display": {
+      "address": 50333872,
+      "kind": "data"
+    },
+    "gContent167SecondaryDisplay": {
+      "address": 50334096,
+      "kind": "data"
+    },
+    "gContent167Clear": {
+      "address": 137811128,
+      "kind": "data"
+    },
+    "_call_via_r2": {
+      "address": 135537229,
+      "kind": "thumb"
+    },
+    "AllocateContent167Flow": {
+      "address": 134359105,
+      "kind": "thumb"
+    },
+    "FreeContent167Flow": {
+      "address": 134359125,
+      "kind": "thumb"
+    },
+    "ConfigureContent167Tasks": {
+      "address": 134244989,
+      "kind": "thumb"
+    },
+    "AttachContent167Task": {
+      "address": 134245085,
+      "kind": "thumb"
+    },
+    "RunContent167Tasks": {
+      "address": 134244853,
+      "kind": "thumb"
+    },
+    "StepContent167Choice": {
+      "address": 134563429,
+      "kind": "thumb"
+    },
+    "ConfigureContent167Window": {
+      "address": 134389321,
+      "kind": "thumb"
+    },
+    "SetContent167Transition": {
+      "address": 134395197,
+      "kind": "thumb"
+    },
+    "TickContent167Transition": {
+      "address": 134393173,
+      "kind": "thumb"
+    },
+    "ActivateContent167": {
+      "address": 134257405,
+      "kind": "thumb"
+    },
+    "CommitContent167": {
+      "address": 134258641,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "BeginController": {
+      "address": 135083885,
+      "kind": "thumb"
+    },
+    "ControllerReady": {
+      "address": 135084025,
+      "kind": "thumb"
+    },
+    "PollControllerFirst": {
+      "address": 135084465,
+      "kind": "thumb"
+    },
+    "BeginControllerFinal": {
+      "address": 135083949,
+      "kind": "thumb"
+    },
+    "PollControllerFinal": {
+      "address": 135083973,
+      "kind": "thumb"
+    },
+    "CreateControllerCommand": {
+      "address": 135083273,
+      "kind": "thumb"
+    },
+    "CommandReady": {
+      "address": 135084153,
+      "kind": "thumb"
+    },
+    "ReleaseCommand": {
+      "address": 135084133,
+      "kind": "thumb"
+    },
+    "SetUnitState": {
+      "address": 135061441,
+      "kind": "thumb"
+    },
+    "ApplyOwnerState": {
+      "address": 134841197,
+      "kind": "thumb"
+    }
+  }
+}

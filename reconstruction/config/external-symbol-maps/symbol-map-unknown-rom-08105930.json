@@ -1,0 +1,169 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "CopyBytes": {
+      "address": 135545853,
+      "kind": "thumb"
+    },
+    "CreateInitialSequence": {
+      "address": 135136249,
+      "kind": "thumb"
+    },
+    "CopyCountedPaletteGroupsToShadow": {
+      "address": 135087569,
+      "kind": "thumb"
+    },
+    "AdvanceCurrentSequenceState": {
+      "address": 135084213,
+      "kind": "thumb"
+    },
+    "PollInitialSequence": {
+      "address": 135136733,
+      "kind": "thumb"
+    },
+    "CountSourceTargets": {
+      "address": 135124117,
+      "kind": "thumb"
+    },
+    "GetRecordNestedPointer": {
+      "address": 135124093,
+      "kind": "thumb"
+    },
+    "ConfigureNestedTransition": {
+      "address": 135127309,
+      "kind": "thumb"
+    },
+    "CreateReadyTransition": {
+      "address": 135128241,
+      "kind": "thumb"
+    },
+    "ReadNestedCoordinates": {
+      "address": 135118281,
+      "kind": "thumb"
+    },
+    "CreatePositionedDefinitionTask": {
+      "address": 135094425,
+      "kind": "thumb"
+    },
+    "CreateSecondarySequence": {
+      "address": 135134605,
+      "kind": "thumb"
+    },
+    "PollPositionedDefinition": {
+      "address": 135094581,
+      "kind": "thumb"
+    },
+    "ReadSourceProperty": {
+      "address": 135124633,
+      "kind": "thumb"
+    },
+    "ReadNestedUnitIndex": {
+      "address": 135124089,
+      "kind": "thumb"
+    },
+    "ReadUnitField": {
+      "address": 135036581,
+      "kind": "thumb"
+    },
+    "CreateSpriteDefinition": {
+      "address": 135093441,
+      "kind": "thumb"
+    },
+    "PollSpriteDefinition": {
+      "address": 134288517,
+      "kind": "thumb"
+    },
+    "SetDefinitionMode": {
+      "address": 135117125,
+      "kind": "thumb"
+    },
+    "QueryDefinitionReadiness": {
+      "address": 135105357,
+      "kind": "thumb"
+    },
+    "CreateOppositePhaseTask": {
+      "address": 134241133,
+      "kind": "thumb"
+    },
+    "ReleaseReadyTransition": {
+      "address": 135117393,
+      "kind": "thumb"
+    },
+    "CheckSourceStage": {
+      "address": 135104601,
+      "kind": "thumb"
+    },
+    "PollAndReleaseSequenceArray": {
+      "address": 135136625,
+      "kind": "thumb"
+    },
+    "ReadSequenceTarget": {
+      "address": 135124133,
+      "kind": "thumb"
+    },
+    "PollAndReleaseChild": {
+      "address": 135136541,
+      "kind": "thumb"
+    },
+    "InitialSequenceData": {
+      "address": 138017752,
+      "kind": "data"
+    },
+    "FollowupSequences": {
+      "address": 138017800,
+      "kind": "data"
+    },
+    "VariantPaletteRecords": {
+      "address": 138018148,
+      "kind": "data"
+    },
+    "DefaultObjectPalette": {
+      "address": 143563888,
+      "kind": "data"
+    },
+    "SpecialObjectPalette": {
+      "address": 143566876,
+      "kind": "data"
+    },
+    "PaletteSelectors": {
+      "address": 138018180,
+      "kind": "data"
+    },
+    "PositionedData": {
+      "address": 138017992,
+      "kind": "data"
+    },
+    "SecondaryData": {
+      "address": 138018256,
+      "kind": "data"
+    },
+    "OptionalSecondaryData": {
+      "address": 138018288,
+      "kind": "data"
+    },
+    "SpriteResource": {
+      "address": 139453480,
+      "kind": "data"
+    },
+    "DescriptorSelectors": {
+      "address": 135568980,
+      "kind": "data"
+    },
+    "InitializeDescriptor": {
+      "address": 137811128,
+      "kind": "data"
+    },
+    "LeadingActorCallback": {
+      "address": 135288453,
+      "kind": "thumb"
+    },
+    "RepeatedActorCallback": {
+      "address": 135288717,
+      "kind": "thumb"
+    },
+    "_call_via_r2": {
+      "address": 135537229,
+      "kind": "thumb"
+    }
+  }
+}

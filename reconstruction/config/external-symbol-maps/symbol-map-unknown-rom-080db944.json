@@ -1,0 +1,29 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "AllocateCurrentGamePool": {
+      "address": 134260309,
+      "kind": "thumb"
+    },
+    "FreeCurrentGamePool": {
+      "address": 134260329,
+      "kind": "thumb"
+    },
+    "CollectSceneGroupObjects": {
+      "address": 135122185,
+      "kind": "thumb"
+    },
+    "ProjectBattlePoint": {
+      "address": 134334745,
+      "kind": "thumb"
+    },
+    "SignedDivide": {
+      "address": 135534705,
+      "kind": "thumb"
+    },
+    "RequestFixedPositionTransition": {
+      "address": 135105321,
+      "kind": "thumb"
+    }
+  }
+}

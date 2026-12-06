@@ -1,0 +1,21 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gMenuHeapStart": {
+      "address": 33642960,
+      "kind": "data"
+    },
+    "gMenuHeap": {
+      "address": 33616948,
+      "kind": "data"
+    },
+    "ClearMenuHeapMemory": {
+      "address": 137811128,
+      "kind": "data"
+    },
+    "InitializeMenuHeapPool": {
+      "address": 134246601,
+      "kind": "thumb"
+    }
+  }
+}

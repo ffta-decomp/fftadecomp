@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "QueryBattleHandleProgress": {
+      "address": 134356061,
+      "kind": "thumb"
+    }
+  }
+}

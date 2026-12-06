@@ -1,0 +1,45 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "InitCurve": {
+      "address": 135136777,
+      "kind": "thumb"
+    },
+    "TickCurve": {
+      "address": 135136845,
+      "kind": "thumb"
+    },
+    "CurveDone": {
+      "address": 135136913,
+      "kind": "thumb"
+    },
+    "SetupLayer": {
+      "address": 135099617,
+      "kind": "thumb"
+    },
+    "LayerMask": {
+      "address": 134231465,
+      "kind": "thumb"
+    },
+    "SetLayerY": {
+      "address": 134231385,
+      "kind": "thumb"
+    },
+    "CreateAux": {
+      "address": 135134605,
+      "kind": "thumb"
+    },
+    "CreateObject": {
+      "address": 135093441,
+      "kind": "thumb"
+    },
+    "SetPosition": {
+      "address": 134285269,
+      "kind": "thumb"
+    },
+    "DestroyObject": {
+      "address": 134288425,
+      "kind": "thumb"
+    }
+  }
+}

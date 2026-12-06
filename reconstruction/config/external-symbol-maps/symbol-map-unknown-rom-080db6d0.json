@@ -1,0 +1,41 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "StartRange": {
+      "address": 135559889,
+      "kind": "thumb"
+    },
+    "ReleaseCompletedRange": {
+      "address": 135562445,
+      "kind": "thumb"
+    },
+    "CreateDefinitionAuxiliary": {
+      "address": 135085725,
+      "kind": "thumb"
+    },
+    "ConfigureDefinitionAuxiliary": {
+      "address": 135085957,
+      "kind": "thumb"
+    },
+    "SetDefinitionRecordFlag": {
+      "address": 135118517,
+      "kind": "thumb"
+    },
+    "PollDefinitionAuxiliary": {
+      "address": 135085833,
+      "kind": "thumb"
+    },
+    "GetDisplayLayerMask": {
+      "address": 134231465,
+      "kind": "thumb"
+    },
+    "LayerExitDefinition": {
+      "address": 143972932,
+      "kind": "data"
+    },
+    "DisplayControlShadow": {
+      "address": 50334016,
+      "kind": "data"
+    }
+  }
+}

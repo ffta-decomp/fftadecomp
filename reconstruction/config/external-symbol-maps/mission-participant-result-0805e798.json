@@ -1,0 +1,45 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gMissionOperation": {
+      "address": 33616968,
+      "kind": "data"
+    },
+    "gMissionSave": {
+      "address": 33554432,
+      "kind": "data"
+    },
+    "gMissionRuntime": {
+      "address": 50333872,
+      "kind": "data"
+    },
+    "ResetSelectedMission": {
+      "address": 134602085,
+      "kind": "thumb"
+    },
+    "ResolveCurrentSceneSelector": {
+      "address": 134439761,
+      "kind": "thumb"
+    },
+    "EnumerateMissionOperations": {
+      "address": 135071121,
+      "kind": "thumb"
+    },
+    "ConfigureMissionRuntime": {
+      "address": 134389321,
+      "kind": "thumb"
+    },
+    "SetMissionDisplayOptions": {
+      "address": 134390465,
+      "kind": "thumb"
+    },
+    "OpenMissionChooser": {
+      "address": 134607949,
+      "kind": "thumb"
+    },
+    "SetMissionChooserEntries": {
+      "address": 134608193,
+      "kind": "thumb"
+    }
+  }
+}

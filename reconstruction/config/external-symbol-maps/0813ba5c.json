@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "PrimarySummaryRecords": {
+      "address": 139868784,
+      "kind": "data"
+    },
+    "SecondarySummaryRecords": {
+      "address": 139871856,
+      "kind": "data"
+    }
+  }
+}

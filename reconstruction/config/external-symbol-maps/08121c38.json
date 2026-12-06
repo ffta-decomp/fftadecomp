@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gSceneBattleWork": {
+      "address": 33642956,
+      "kind": "data"
+    },
+    "StepBattleWorkset": {
+      "address": 134861561,
+      "kind": "thumb"
+    }
+  }
+}

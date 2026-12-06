@@ -1,0 +1,37 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gBattleActionWorkspace": {
+      "address": 33618408,
+      "kind": "data"
+    },
+    "ReleaseWorkspaceAllocation": {
+      "address": 134246769,
+      "kind": "thumb"
+    },
+    "RemoveWorkspaceListEntry": {
+      "address": 134355925,
+      "kind": "thumb"
+    },
+    "DestroyWorkspaceList": {
+      "address": 134355797,
+      "kind": "thumb"
+    },
+    "ClearWorkspaceRecordList": {
+      "address": 135035317,
+      "kind": "thumb"
+    },
+    "FreeWorkspaceRecordTree": {
+      "address": 135035361,
+      "kind": "thumb"
+    },
+    "DestroyWorkspaceRecordContainer": {
+      "address": 135035145,
+      "kind": "thumb"
+    },
+    "NotifyWorkspaceOwner": {
+      "address": 134403861,
+      "kind": "thumb"
+    }
+  }
+}

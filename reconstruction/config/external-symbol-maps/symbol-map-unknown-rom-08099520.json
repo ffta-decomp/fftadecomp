@@ -1,0 +1,13 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "FindLowestEligibleUnitRecord": {
+      "address": 134836457,
+      "kind": "thumb"
+    },
+    "SetUnitStateEDBit3": {
+      "address": 135062257,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "SelectionValueForIndex": {
+      "address": 134611285,
+      "kind": "thumb"
+    }
+  }
+}

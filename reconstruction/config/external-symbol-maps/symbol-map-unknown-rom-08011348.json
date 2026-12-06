@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "RetailCreateDefinitionObject": {
+      "address": 134285629,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "PrepareSelectionControl": {
+      "address": 134311269,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gSaveData": {
+      "address": 33554432,
+      "kind": "data"
+    },
+    "NextRandom15": {
+      "address": 134227973,
+      "kind": "thumb"
+    },
+    "SignedModulo": {
+      "address": 135539025,
+      "kind": "thumb"
+    },
+    "ClearSavedInventorySlot": {
+      "address": 134448761,
+      "kind": "thumb"
+    },
+    "CompactPendingHalfwordRecords": {
+      "address": 135054005,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "Allocate": {
+      "address": 135404389,
+      "kind": "thumb"
+    },
+    "Release": {
+      "address": 135404409,
+      "kind": "thumb"
+    },
+    "CopyBytes": {
+      "address": 135545853,
+      "kind": "thumb"
+    },
+    "ReadFlag": {
+      "address": 135042369,
+      "kind": "thumb"
+    },
+    "WriteFlag": {
+      "address": 135042421,
+      "kind": "thumb"
+    },
+    "OpenDialog": {
+      "address": 134289229,
+      "kind": "thumb"
+    },
+    "PollDialog": {
+      "address": 134289505,
+      "kind": "thumb"
+    },
+    "StartCopy": {
+      "address": 134220577,
+      "kind": "thumb"
+    },
+    "DisplayShadow": {
+      "address": 50334016,
+      "kind": "data"
+    },
+    "GameData": {
+      "address": 33554432,
+      "kind": "data"
+    },
+    "DialogState": {
+      "address": 50333872,
+      "kind": "data"
+    },
+    "SecondaryDialogState": {
+      "address": 50334096,
+      "kind": "data"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "UnitField": {
+      "address": 135036581,
+      "kind": "thumb"
+    },
+    "SaveByte": {
+      "address": 135042473,
+      "kind": "thumb"
+    },
+    "StatusBit15": {
+      "address": 135037505,
+      "kind": "thumb"
+    },
+    "MissionPercentage": {
+      "address": 135080949,
+      "kind": "thumb"
+    },
+    "__divsi3": {
+      "address": 135538361,
+      "kind": "thumb"
+    }
+  }
+}

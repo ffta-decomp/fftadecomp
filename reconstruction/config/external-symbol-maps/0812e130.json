@@ -1,0 +1,25 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gAbilityProperties": {
+      "address": 139621228,
+      "kind": "data"
+    },
+    "UnitPredicate_000C8298": {
+      "address": 135037593,
+      "kind": "thumb"
+    },
+    "CheckAbilityState": {
+      "address": 135478077,
+      "kind": "thumb"
+    },
+    "ReadRandomValue": {
+      "address": 134227973,
+      "kind": "thumb"
+    },
+    "EvaluateRandomValue": {
+      "address": 135539025,
+      "kind": "thumb"
+    }
+  }
+}

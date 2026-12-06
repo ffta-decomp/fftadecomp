@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gLayer2": {
+      "address": 50333872,
+      "kind": "data"
+    },
+    "gLayer3": {
+      "address": 50334096,
+      "kind": "data"
+    },
+    "FillTileRectangle": {
+      "address": 134310553,
+      "kind": "thumb"
+    }
+  }
+}

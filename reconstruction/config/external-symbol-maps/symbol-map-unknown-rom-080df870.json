@@ -1,0 +1,21 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "ResolveActor": {
+      "address": 135123793,
+      "kind": "thumb"
+    },
+    "ApplyMappedActorDefaultAction": {
+      "address": 135127869,
+      "kind": "thumb"
+    },
+    "ReadActorFlag15": {
+      "address": 135124797,
+      "kind": "thumb"
+    },
+    "RefreshActorDirectionForFlags": {
+      "address": 135127673,
+      "kind": "thumb"
+    }
+  }
+}

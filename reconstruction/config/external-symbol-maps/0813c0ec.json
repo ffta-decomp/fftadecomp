@@ -1,0 +1,269 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "scene_palette_buffer": {
+      "address": 50346080,
+      "kind": "data"
+    },
+    "Cue": {
+      "address": 134228005,
+      "kind": "thumb"
+    },
+    "RemoveHook": {
+      "address": 134221201,
+      "kind": "thumb"
+    },
+    "ReleaseSceneTask": {
+      "address": 134245277,
+      "kind": "thumb"
+    },
+    "ReadSceneFlag": {
+      "address": 135042369,
+      "kind": "thumb"
+    },
+    "RequestSceneWorkspace": {
+      "address": 135512261,
+      "kind": "thumb"
+    },
+    "ReleaseSceneWorkspace": {
+      "address": 135512281,
+      "kind": "thumb"
+    },
+    "SetAuthoredSelector": {
+      "address": 135517345,
+      "kind": "thumb"
+    },
+    "RefreshSceneAux": {
+      "address": 135517465,
+      "kind": "thumb"
+    },
+    "AdvanceSceneCue": {
+      "address": 135517857,
+      "kind": "thumb"
+    },
+    "QueueTransition": {
+      "address": 135518973,
+      "kind": "thumb"
+    },
+    "AdvanceRectangle": {
+      "address": 135519045,
+      "kind": "thumb"
+    },
+    "AdvanceCoordinateCue": {
+      "address": 135519577,
+      "kind": "thumb"
+    },
+    "ConfigureOwnerMotion": {
+      "address": 135520733,
+      "kind": "thumb"
+    },
+    "DrawOwner": {
+      "address": 135521097,
+      "kind": "thumb"
+    },
+    "BeginCueObject": {
+      "address": 135522805,
+      "kind": "thumb"
+    },
+    "AdvanceCueObject": {
+      "address": 135523029,
+      "kind": "thumb"
+    },
+    "AdvanceTransition": {
+      "address": 135523173,
+      "kind": "thumb"
+    },
+    "InitializeRectangle": {
+      "address": 135523265,
+      "kind": "thumb"
+    },
+    "ConfigureRectangle": {
+      "address": 135523333,
+      "kind": "thumb"
+    },
+    "BindRectangle": {
+      "address": 135523369,
+      "kind": "thumb"
+    },
+    "SetRectangleActive": {
+      "address": 135523421,
+      "kind": "thumb"
+    },
+    "ReadRectangle": {
+      "address": 135523429,
+      "kind": "thumb"
+    },
+    "SetOwnerMode": {
+      "address": 135523865,
+      "kind": "thumb"
+    },
+    "InitializeOwner": {
+      "address": 135523873,
+      "kind": "thumb"
+    },
+    "BindOwnerSequence": {
+      "address": 135524089,
+      "kind": "thumb"
+    },
+    "SetOwnerState": {
+      "address": 135524141,
+      "kind": "thumb"
+    },
+    "SetOwnerActive": {
+      "address": 135524149,
+      "kind": "thumb"
+    },
+    "SetOwnerRectangle": {
+      "address": 135524153,
+      "kind": "thumb"
+    },
+    "InitializeCueObject": {
+      "address": 135524645,
+      "kind": "thumb"
+    },
+    "StopCueObject": {
+      "address": 135524653,
+      "kind": "thumb"
+    },
+    "InitializeTransition": {
+      "address": 135524661,
+      "kind": "thumb"
+    },
+    "SetTransitionMode": {
+      "address": 135524669,
+      "kind": "thumb"
+    },
+    "ConfigureTransition": {
+      "address": 135524673,
+      "kind": "thumb"
+    },
+    "ShowSceneText": {
+      "address": 135534301,
+      "kind": "thumb"
+    },
+    "ReadSceneConnection": {
+      "address": 135534605,
+      "kind": "thumb"
+    },
+    "CopyHalfwords": {
+      "address": 135534701,
+      "kind": "thumb"
+    },
+    "CallClearViaR2": {
+      "address": 135537229,
+      "kind": "thumb"
+    },
+    "BeginTransitionVariant": {
+      "address": 135559805,
+      "kind": "thumb"
+    },
+    "BeginTransition": {
+      "address": 135559889,
+      "kind": "thumb"
+    },
+    "BeginSavedTransition": {
+      "address": 135560493,
+      "kind": "thumb"
+    },
+    "ResetSceneResources": {
+      "address": 135562561,
+      "kind": "thumb"
+    },
+    "ActivateTransition": {
+      "address": 135562753,
+      "kind": "thumb"
+    },
+    "SceneOperation_13f438": {
+      "address": 135525433,
+      "kind": "thumb"
+    },
+    "SceneOperation_13f794": {
+      "address": 135526293,
+      "kind": "thumb"
+    },
+    "SceneOperation_13fc24": {
+      "address": 135527461,
+      "kind": "thumb"
+    },
+    "SceneOperation_13fc8c": {
+      "address": 135527565,
+      "kind": "thumb"
+    },
+    "SceneOperation_1457fc": {
+      "address": 135550973,
+      "kind": "thumb"
+    },
+    "SceneOperation_13f22c": {
+      "address": 135524909,
+      "kind": "thumb"
+    },
+    "SceneOperation_13f604": {
+      "address": 135525893,
+      "kind": "thumb"
+    },
+    "SceneOperation_13fcf0": {
+      "address": 135527665,
+      "kind": "thumb"
+    },
+    "SceneOperation_13f898": {
+      "address": 135526553,
+      "kind": "thumb"
+    },
+    "SceneOperation_13f934": {
+      "address": 135526709,
+      "kind": "thumb"
+    },
+    "SceneOperation_13f9f8": {
+      "address": 135526905,
+      "kind": "thumb"
+    },
+    "SceneOperation_13faa0": {
+      "address": 135527073,
+      "kind": "thumb"
+    },
+    "scene_workspace": {
+      "address": 33616816,
+      "kind": "data"
+    },
+    "clear_callback": {
+      "address": 137811128,
+      "kind": "data"
+    },
+    "scene_mode": {
+      "address": 33616784,
+      "kind": "data"
+    },
+    "local_exit_flag": {
+      "address": 50341900,
+      "kind": "data"
+    },
+    "pressed_keys": {
+      "address": 50331650,
+      "kind": "data"
+    },
+    "cue_table": {
+      "address": 138055420,
+      "kind": "data"
+    },
+    "cue_selectors": {
+      "address": 138056216,
+      "kind": "data"
+    },
+    "cue_timestamps": {
+      "address": 138056256,
+      "kind": "data"
+    },
+    "scene_buffers": {
+      "address": 50335328,
+      "kind": "data"
+    },
+    "scene_buffers_second": {
+      "address": 50335360,
+      "kind": "data"
+    },
+    "scene_input_state": {
+      "address": 50331648,
+      "kind": "data"
+    }
+  }
+}

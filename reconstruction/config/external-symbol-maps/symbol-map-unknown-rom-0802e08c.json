@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "PairContext": {
+      "address": 33616964,
+      "kind": "data"
+    },
+    "StyleEnabledAsset": {
+      "address": 137959274,
+      "kind": "data"
+    },
+    "StyleDisabledAsset": {
+      "address": 137959282,
+      "kind": "data"
+    }
+  }
+}

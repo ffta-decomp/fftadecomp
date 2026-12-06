@@ -1,0 +1,17 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "AbilityUnitHasBit12": {
+      "address": 135037593,
+      "kind": "thumb"
+    },
+    "SelectUnitAbilityEntries": {
+      "address": 135056993,
+      "kind": "thumb"
+    },
+    "AbilityIndexIsAvailable": {
+      "address": 135058785,
+      "kind": "thumb"
+    }
+  }
+}

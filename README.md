@@ -22,6 +22,10 @@ Consumers can explicitly select [optional source/resource build extensions](docs
 without editing vendored toolkit code. Extended outputs are separate from
 original-ROM recovery results and cannot earn matching credit.
 
+## Refactored source snapshot
+
+Browse the [current reconstructed code and address indexes](reconstruction/README.md) or the [unmatched C candidates](undone/index.json). The December 3 integration snapshot contains 5,371 C and 104 mixed modules verified across their full retail ranges. The earlier public build and its dated coverage report remain available below.
+
 ## Published source progress
 
 The [verified publication snapshot](data/completed-build-validation.json) contains

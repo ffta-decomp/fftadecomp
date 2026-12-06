@@ -1,0 +1,21 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "gNativeShopCurrencyRam": {
+      "address": 33554432,
+      "kind": "data"
+    },
+    "FormatNativeCurrencyTiles": {
+      "address": 134389205,
+      "kind": "thumb"
+    },
+    "QueueNativeDisplayDefinition": {
+      "address": 135533937,
+      "kind": "thumb"
+    },
+    "CopyNativeCurrencyTiles": {
+      "address": 135534701,
+      "kind": "thumb"
+    }
+  }
+}

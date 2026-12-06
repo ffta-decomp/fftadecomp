@@ -1,0 +1,49 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "live_save": {
+      "address": 33554432,
+      "kind": "data"
+    },
+    "controller": {
+      "address": 33616976,
+      "kind": "data"
+    },
+    "scene_status": {
+      "address": 50335440,
+      "kind": "data"
+    },
+    "graphics_context": {
+      "address": 50333872,
+      "kind": "data"
+    },
+    "palette_context": {
+      "address": 50334096,
+      "kind": "data"
+    },
+    "ReleaseOwnedBuffer": {
+      "address": 135033965,
+      "kind": "thumb"
+    },
+    "ResetSceneHardware": {
+      "address": 134237249,
+      "kind": "thumb"
+    },
+    "Allocate": {
+      "address": 134359105,
+      "kind": "thumb"
+    },
+    "InitializeSceneDisplay": {
+      "address": 134289229,
+      "kind": "thumb"
+    },
+    "SetSceneDisplayFlags": {
+      "address": 134296477,
+      "kind": "thumb"
+    },
+    "SetSceneDisplayBounds": {
+      "address": 134390465,
+      "kind": "thumb"
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "schema": "ffta-external-symbol-map-v1",
+  "symbols": {
+    "NativeDialogueRoot": {
+      "address": 33591692,
+      "kind": "data"
+    },
+    "RetailCall_08014b84": {
+      "address": 134302597,
+      "kind": "thumb"
+    },
+    "RetailCall_0801843c": {
+      "address": 134317117,
+      "kind": "thumb"
+    },
+    "RetailCall_08018484": {
+      "address": 134317189,
+      "kind": "thumb"
+    },
+    "RetailCall_08013528": {
+      "address": 134296873,
+      "kind": "thumb"
+    },
+    "RetailCall_08013570": {
+      "address": 134296945,
+      "kind": "thumb"
+    },
+    "RetailCall_080137c0": {
+      "address": 134297537,
+      "kind": "thumb"
+    },
+    "RetailCall_08013a88": {
+      "address": 134298249,
+      "kind": "thumb"
+    }
+  }
+}
